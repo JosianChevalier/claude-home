@@ -15,7 +15,7 @@ Work file of the migration. OpenCode is out of scope for now: Claude Code only. 
   - [x] 3.1 `CLAUDE.md` replaced; its OpenCode section dropped.
   - [ ] 3.2 Philosophy. Each old note explains what the weights already hold; the new file names it and keeps only what the user brings on top. The MO for step 3 below is read whole before the first message. **← current**
     - [x] `session-state-in-documents` landed 2026-10-10, to review.
-    - [ ] Backlog `old-claude/rationale/`, 15 files, each with an old counterpart to import. Four already have wikilinks pointing at them from `philosophy/`: `compounding-decisions`, `model-expressions`, `shape-and-substance`, `workflow-rhythm`.
+    - [ ] Left from the old notes (`old-claude/rationale/` and `old-claude/philosophy/` empty): the line under `study-making` below.
       - [x] `shape-and-substance` landed 2026-10-11: the belt test projected onto documents.
       - [x] `model-expressions` landed 2026-10-11.
       - DDD cluster, `ddd` tag on each: `model-phenomenology` (what a model is), `model-expressions` (where it exists), `aggregates` (its consistency boundary); `rules/design-first` hangs off them in 3.3. A later file on what a model is, if any, points at `model-phenomenology`.

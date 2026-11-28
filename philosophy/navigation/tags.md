@@ -42,6 +42,7 @@ What each tag in `philosophy/*.md` gathers in this corpus, to choose which tag t
 | determinism | Removing agent decisions by turning them into scripts, hooks, tools or defaults. |
 | domain-modeling | Shaping and expressing the domain model, and where its boundaries fall. |
 | error-handling | Pricing a failure: in the types when someone must react, propagated when no one can. |
+| exploration | Searching a corpus for a caller: how scouts spread, stop and report. |
 | elephant-carpaccio | The thinnest increment of value that reaches production to test its hypothesis. |
 | feedback-loops | Nested loops, each testing a change against something more real, from the compiler to the domain. |
 | functional-programming | Functional style in the code: immutable values, pure functions, pipelines, closures. |
