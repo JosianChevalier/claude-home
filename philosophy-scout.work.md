@@ -43,4 +43,5 @@ A run is counted from the task notification (tokens, tool uses, duration) and fr
 - [ ] Angles step, the pull-request question: three runs today returned `zoom-levels` and `compounding-decisions` every time and `model-tiers` never, which a judge rated off the question. Drop the step, or its criterion becomes the two.
   > My agent keeps forcing itself to find feedback in pull requests. What do I do? (an agent asked to review a PR always produces findings, inventing nitpicks when there is nothing real). Files I already know bear on it: attractors.
 - [ ] Kaizen group to take or drop: the guide showed the scout's whole haul, ideas off the reader's case included.
+- [ ] Align on `philosophy/exploring.md`, Carry light: the guide sends a sub-question without the user's question it serves, and the scout's return drops what speaks only to the question's subject; the scout needs the situation to bring back opportunities beyond its sub-question.
 - Parked: `harness-design` is 21 files, 13k words, never a dump unit; a sub-tag cut only if a scout is seen dumping it whole.
