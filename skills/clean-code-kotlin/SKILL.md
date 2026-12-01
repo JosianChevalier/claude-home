@@ -1,6 +1,6 @@
 ---
 name: clean-code-kotlin
-description: Writing or reviewing Kotlin code. Clean code: functions at one level of abstraction reading like English, states as types.
+description: Use whenever writing or refactoring Kotlin code.
 ---
 
 # Clean code (Kotlin)
@@ -14,7 +14,7 @@ description: Writing or reviewing Kotlin code. Clean code: functions at one leve
 - Idiomatic Kotlin: the collection pipeline, extended to `Result` and the safe-call chain, carries the flow; partial application hides the syntax.
 - Tell, don't ask: behaviour lives on the object that owns the data; a collection with domain meaning is a class.
 - Illegal states are unrepresentable: a state is a type, a transition returns the next state's type.
-- Everything is immutable: `val`, read-only collections, a change returns a new instance.
+- Prefer immutable values: use `val` and read-only collections, and represent a change by returning a new instance.
 - Object Calisthenics, loosely.
 
 ## Know-how
@@ -22,7 +22,7 @@ description: Writing or reviewing Kotlin code. Clean code: functions at one leve
 ### Composition
 
 - Read aloud: "filter, reduce, for" is implementation, "remove inactive, sum totals" is intent.
-- A comment separating sections, or an "and" in the description, names the functions to extract. Bodies of one to five lines.
+- Extract until each method’s name fully describes its content and its body reads at one level of abstraction. A majority of very short methods (down to one line) is normal and expected
 - Early return over nesting; inside a `Result` pipeline the chain short-circuits instead.
 
 ```kotlin
@@ -72,7 +72,7 @@ private fun notCoveredBy(covered: Set<Instant>): (Instant) -> Boolean =
 
 ### Placement
 
-- A service is a closure: context captured once, one behaviour returned. Several closures over the same context, calling each other or evolving together, are a class, the repository shape being the archetype.
+- For domain services, prefer an instantiated class unless it really adds noise; closures remain valid for context-bound operations. Capture context (dependencies, configuration) once, in the constructor or closure, and expose cohesive behaviour that is composable, testable, and injectable.
 - A function using the object's state or part of its public API is a member; a pure helper is a `private` top-level function below the class, the file being the privacy boundary.
 
 ```kotlin
@@ -109,4 +109,4 @@ fun processOrder(order: OrderReady): ProcessOrderOutput = ...
 - Errors: a sealed hierarchy for outcomes the caller decides on, `Result` for recoverable flows, local try-catch for local recovery, `throw` for the unrecoverable.
 - Comments: [clean-code-kotlin:comments](comments/SKILL.md).
 
-Rationale: φservices-closures-first, φtypestate, φimmutability, φnominal-value-objects, φerror-ladder, φubiquitous-language
+Rationale: φtypestate, φimmutability, φnominal-value-objects, φerror-ladder, φubiquitous-language

@@ -1,6 +1,6 @@
 ---
 name: clean-code-python
-description: Writing or reviewing Python code. Clean code: functional flows, idiomatic implementation, behaviour packaged with its data, states as types.
+description: Use whenever writing or refactoring Python code.
 ---
 
 # Clean code (Python)
@@ -16,7 +16,7 @@ description: Writing or reviewing Python code. Clean code: functional flows, idi
 - Pythonic: the comprehension and the generator carry the flow, the data model's protocols carry the syntax. A fluent chain exists where a domain object offers one, never rebuilt from `map`, `filter` and `lambda`.
 - Tell, don't ask: behaviour lives on the object that owns the data; a collection with domain meaning is a class.
 - Illegal states are unrepresentable: a state is a type, a transition returns the next state's type. The type checker, strict, is the compiler.
-- Everything is immutable: a change returns a new instance.
+- Prefer immutable values: represent a change by returning a new instance.
 - Object Calisthenics, loosely.
 
 ## Know-how
@@ -27,7 +27,7 @@ description: Writing or reviewing Python code. Clean code: functional flows, idi
 - A query is pure and returns; a command returns `None` and is named by its effect. A function that mutates its argument and returns it is split.
 - Time, randomness and configuration enter as arguments, read once at the edge.
 - Read aloud: "filter, sum, for" is implementation, "remove inactive, sum totals" is intent.
-- A comment separating sections, or an "and" in the description, names the functions to extract. Bodies of one to five lines.
+- Extract until each method’s name fully describes its content and its body reads at one level of abstraction. A majority of very short methods (down to one line) is normal and expected
 - Early return over nesting.
 
 ```python
@@ -65,7 +65,10 @@ def process(customer_id: CustomerId) -> None:
 
 ```python
 def missing_timestamps(expected: Timestamps, covered: frozenset[Instant], unit: Unit) -> tuple[Missing, ...]:
-    return tuple(as_missing(timestamp, unit) for timestamp in expected if timestamp not in covered)
+    def not_covered(timestamp: Instant) -> bool:
+        return timestamp not in covered
+
+    return tuple(as_missing(timestamp, unit) for timestamp in expected if not_covered(timestamp))
 ```
 
 - A generator expression feeds a reducer directly, `sum`, `any`, `all`, `max`, `min`; no intermediate list, no accumulator loop.
@@ -101,7 +104,7 @@ orders.pending().total()
 ```
 
 - A function using the object's state or part of its public API is a method; a pure helper is a module-level function below the class, underscore-prefixed, the module being the privacy boundary.
-- A service is a closure: context captured once, one behaviour returned. Several closures over the same context, calling each other or evolving together, are a class, the repository shape being the archetype. Never a module of unrelated functions, never a class of static methods.
+- For domain services, prefer a stateless function when no context is captured, a closure for one context-bound operation, and an instantiated class for related operations sharing context. Capture context (dependencies, configuration) once and expose cohesive behaviour that is composable, testable, and injectable. Never a module of unrelated functions, never a class of static methods.
 - A dependency is a `Protocol`, declared by the consumer, in the consumer's words.
 - A state is a frozen dataclass in a union. The transition a state lacks does not type-check; a consumer demands the one state it handles; a `match` over the union is exhaustive, closed by `assert_never`.
 
@@ -134,4 +137,4 @@ def process_order(order: OrderReady) -> ProcessOrderOutput: ...
 - Absence is modelled, `Price | None`, handled once by an early return or a `match`; never a sentinel value, never a required field filtered upstream.
 - Errors: a union of outcome types for outcomes the caller decides on, matched exhaustively; a local `try`/`except` for local recovery, on the narrowest exception; `raise` for the unrecoverable. A project that already has a `Result` type uses it for recoverable flows.
 
-Rationale: φservices-closures-first, φtypestate, φimmutability, φnominal-value-objects, φerror-ladder, φubiquitous-language
+Rationale: φtypestate, φimmutability, φnominal-value-objects, φerror-ladder, φubiquitous-language
