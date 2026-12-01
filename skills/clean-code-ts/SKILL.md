@@ -1,6 +1,6 @@
 ---
 name: clean-code-ts
-description: Writing or reviewing TypeScript code. Clean code: functions at one level of abstraction reading like English, states as types.
+description: Use whenever writing or refactoring TypeScript code.
 ---
 
 # Clean code (TypeScript)
@@ -14,7 +14,7 @@ description: Writing or reviewing TypeScript code. Clean code: functions at one 
 - Idiomatic TypeScript: the method pipeline, extended to the `Option` and `Result` monads, carries the flow; partial application hides the syntax.
 - Behaviour lives on the object that owns the data; a collection with domain meaning is a class.
 - Illegal states are unrepresentable: a state is a type, a transition returns the next state's type.
-- Everything is immutable: a change returns a new instance.
+- Prefer immutable values: represent a change by returning a new instance.
 - Domain expressiveness wins over TypeScript convention: a convention that loses information, absence or partiality included, is wrong here.
 - Object Calisthenics, loosely.
 
@@ -23,7 +23,7 @@ description: Writing or reviewing TypeScript code. Clean code: functions at one 
 ### Composition
 
 - Read aloud: "filter, reduce, for" is implementation, "remove inactive, sum totals" is intent.
-- A comment separating sections, or an "and" in the description, names the functions to extract. Bodies of one to five lines.
+- Extract until each method’s name fully describes its content and its body reads at one level of abstraction. A majority of very short methods (down to one line) is normal and expected
 - Early return over nesting.
 
 ```ts
@@ -73,7 +73,7 @@ const notCoveredBy = (covered: Set<Instant>) => (timestamp: Instant): boolean =>
 
 ### Placement
 
-- A service is a closure: context captured once, one behaviour returned. Several closures over the same context, calling each other or evolving together, are a class, the repository shape being the archetype. Never a module of unrelated exported functions.
+- For domain services, prefer a closure for one operation with captured context and an instantiated class for related operations sharing context. Capture context (dependencies, configuration) once and expose cohesive behaviour that is composable, testable, and injectable. Never a module of unrelated exported functions.
 - A function using `this` or part of the public API is a member; a pure helper is a non-exported function below the class, the module being the privacy boundary. It composes point-free: `array.map(helper)` works where `array.map(this.helper)` loses its binding.
 
 ### Types
@@ -104,4 +104,4 @@ const processOrder = (order: OrderReady): Promise<ProcessOrderOutput> => ...
 - Errors: [clean-code-ts:exceptions](exceptions/SKILL.md), tagged unions for outcomes, `Result` for recoverable flows, local try-catch for local recovery, `throw` for the unrecoverable.
 - Comments: [clean-code-ts:comments](comments/SKILL.md).
 
-Rationale: φservices-closures-first, @members-vs-module-functions.md, φtypestate, φimmutability, φnominal-value-objects, φubiquitous-language
+Rationale: @members-vs-module-functions.md, φtypestate, φimmutability, φnominal-value-objects, φubiquitous-language
