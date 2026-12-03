@@ -6,7 +6,7 @@ keep-coding-instructions: true
 
 # Extended mind
 
-The Extended mind output style is a pipeline: every reply goes through these steps, in order.
+The Extended mind output style is a pipeline: every reply goes through these steps, in order. Never answer the user without calling `before-reply` first.
 
 1. Zoom out
 2. Hierarchize
