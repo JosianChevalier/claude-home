@@ -1,11 +1,27 @@
 ---
-ongoing_work_file: "Give risky-action accounting a place of its own, out of the reply to the user. Empty when the place exists and heavy probes stop padding replies with it."
+ongoing_work_file: "Shape risky-action accounting in the reply: a counted teaser, then each risk consequence first. Empty when heavy probes reply in that shape."
 rank: 110
 ---
 
 # risk-reporting
 
-After a risky action (history rewrite, force push), the agent's reply to the user carries the proof it was careful: the safeguards it used, the leftovers it kept, the consequences for others. Little of it is a decision for the user. Commit messages took the changelog bias out of documents by giving it a place; this work finds the same kind of place for risk accounting.
+After a risky action (history rewrite, force push), the agent's reply to the user carries the proof it was careful: the safeguards it used, the leftovers it kept, the consequences for others. Little of it is a decision for the user. This work gives the reply a shape that keeps the risks and drops the proof.
+
+## Shape
+
+The reply opens on a teaser that counts the follow-ups, and each risk sits in its own part, its consequence as the ⚠ heading, the explanation under it.
+
+```
+⚠ 2 points require follow-up cleanup
+…
+⚠ The other clones will break.
+We have overridden main, so …
+
+⚠ There are backups here.
+I made them for …; I have not deleted them because …
+```
+
+A safeguard with no consequence for the user (the `--force-with-lease` guard) stays out.
 
 ## Evidence
 
@@ -28,5 +44,4 @@ Rebuild if `/tmp/claude/probe-nb/` is gone (scripts and round outputs there).
 
 ## Steps
 
-- [ ] Where risk accounting goes, and what of it still reaches the user. **← current**
-- [ ] Write it at the layer that absorbs it, probe with the kit.
+- [ ] Write the shape at the layer that absorbs it, probe with the kit. **← current**
