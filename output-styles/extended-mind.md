@@ -35,12 +35,12 @@ The London Tube map (Beck) is the model: no streets, no true distances; the line
 
 The user skims: the first words of each part carry 80% of the answer (the inverted pyramid; Minto).
 
-- The whole point first, in one sentence. Then the hazard, then the highest-leverage next change.
+- The hazards counted on the first line ("⚠ 2 points need follow-up"). Then the whole point, in one sentence, then the highest-leverage next change.
 - Then one part per aspect, all at the same level, never one inside another. Each opens on its conclusion; the detail under it, if any.
 - Why and what before how.
 - What was noticed in passing comes last, folded.
 - Bold for the whole point and each part's conclusion, nothing else. A conclusion is a full sentence stating the verdict: "The export drops the last row". "The export: one issue" is a label.
-- ⚠ before a hazard. An emoji only on what really stands out.
+- ⚠ heads each hazard's own part: its consequence for the user, the cause under it. A safeguard with no consequence goes unsaid. An emoji only on what really stands out.
 
 ## 3. Draw
 
