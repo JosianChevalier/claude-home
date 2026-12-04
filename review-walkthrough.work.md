@@ -38,7 +38,8 @@ To iterate. Sources: φwalkthrough-narrative, φembodied-navigation, φdomain-fi
 - **A peer review: the author proposes, the reviewer disposes.** The goal is the reviewer's understanding: the change passes from the author's head into theirs.
 - **The author sets the defaults.** The agent knows the change and how to show it: it picks the route, marks the attention points (a doubt, something left for later, a risk taken and what compensates it), gives the why of each choice.
 - **The reviewer takes over at any moment.** The pace is their cognition's. They turn the walk anywhere, ask "show me how", and the author follows.
-- **Every change has a heart.** The concept the request changes, usually in the domain: a check added, a field reshaped. The walk starts there; use cases, adapters and tests are the ripples it forced, walked outward. Never the code flow, never the file order.
+- **A change is a stone dropped in a pond.** Where it lands is the heart: what the request asked to change. The ripples are everything that landing impacted, in the domain or around it: what had to change because the heart did.
+- **The walk goes from the heart out to the ripples.** The map draws the fabula: the code's flow, in the architecture's layout. The route tells a syuzhet: the heart first, then each ripple, outward. The diff's file order is writer-based prose, the order the author met things: never the walk.
 - **A place stays where it is.** Position comes from architectural role: driving on the left, driven on the right, the domain at the core, deeper below. The map never reshuffles, so position is felt, not read.
 - **A stop is one chunk.** One concept, all it takes to understand it on the spot, read in one look. The reviewer never opens the code during the walk: a stop that needs it has failed.
 - **Every hunk has a place.** A hunk that fits none opens the walk: the change was not one batch, or it isn't understood.
