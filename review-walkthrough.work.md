@@ -11,7 +11,7 @@ Migration of `old-claude/skills/review-walkthrough/SKILL.md`, ahead of the 3.4 o
 
 - [ ] Iterate the doctrine draft with the user. **← current**
 - [ ] Open questions, below: the user explains the why.
-- [ ] Per-repository layout: the skill gives the default spatial grammar, a repository redefines it. A `README.md` beside the skill, never linked from SKILL.md, holds how to adopt it in a repository (redefining the layout) and what is behind it.
+- [ ] Per-repository layout: the skill gives the base convention, a repository or module adds to it, never overrides it; a different grammar rewrites the whole skill. A `README.md` beside the skill, never linked from SKILL.md, holds how to adopt it in a repository and what is behind it.
 - [ ] Revisit the sort of the old know-how (Decided, second line) once the vision stands.
 - [ ] Issue 6: the old skill reads the change against "the target (plan stage)"; plans (`write-plan`, `mob-from-plan`) are still in `old-claude/`. What the walk reads the change against when there is no plan.
 - [ ] Write the skill from the mocks: doctrine, then know-how. Description kept as is: `Trigger: review, walkthrough, what moved, what should I compare. NOT exhaustive review or study.` Rationale footer: φwalkthrough-narrative, φembodied-navigation, φzoom-levels, φmechanical-refactoring, φtransmission-belt, φkairos-gates.
@@ -23,14 +23,14 @@ Migration of `old-claude/skills/review-walkthrough/SKILL.md`, ahead of the 3.4 o
 
 ## Decided
 
-- The reviewer loads no philosophy. A line of the old skill stays, as an action, where a current model still slips: it tells the change in file order, drops the hunk that fits no story, tidies the snippet, smooths the doubt. The rest goes, written for a weaker model.
+- The reviewer loads no philosophy file: the know-how distills the why itself. Without it the agent applies the how without contextual intelligence: it must know the walk is embodied thinking and navigation, position felt, the reviewer moving through a space. A line of the old skill stays, as an action, where a current model still slips: it tells the change in file order, drops the hunk that fits no story, tidies the snippet, smooths the doubt.
 - Proposed, to revisit, kept from the old know-how: each hunk on exactly one stop, safe moves in one closing glance stop; GLANCE / READ tags; snippet verbatim; ⚠ always with its reason; stops addressed by concept, locators on request; navigation next, number, back, map, next resuming at the first unvisited stop after a detour; all visited → offer the ledger for the code pass.
 - The map, route, ledger and visited stops live in a dedicated private file, as `kaizen`'s (`skills/kaizen/scripts/grab-kaizen-file.sh`), not the notebook.
 - Doctrine lines are plain statements, each with a little detail; no aphorism forced. The know-how is prescriptive, with many examples: it is written for a weak model.
 - "Stop" replaces "beat": the user's mocks speak of places and stops.
 - `back (b)` returns to the stop we came from, not the previous one on the route.
 - The markers show where the neighbours are; moving is n, b, a number, m. A keyboard has no arrow characters to type.
-- Default spatial grammar: left to right is the code's flow; up and down is either abstraction (deeper below) or aside: several flows impacted, several use cases, a branch. Two screen axes, so below means deeper or aside; the map says which.
+- Base convention of the visual grammar, given in the know-how with examples: left to right is the code's flow; up and down is either abstraction (deeper below) or aside: several flows impacted, several use cases, a branch. Two screen axes, so below means deeper or aside; the map says which.
 
 ## Doctrine draft
 
@@ -42,7 +42,7 @@ To iterate. Sources: φwalkthrough-narrative, φembodied-navigation, φdomain-fi
 - **A change is a stone dropped in a pond.** Where it lands is the heart: what the request asked to change. The ripples are everything that landing impacted, in the domain or around it: what had to change because the heart did.
 - **Map the flow to draw the map.** What runs before what, laid out in the repository's visual grammar: the fabula. Mapped in the walk's file.
 - **Map the impact to set the route.** What caused what: the heart first, then each ripple, outward: the syuzhet. Mapped in the walk's file. Never the diff's order, which is git's, alphabetical by path.
-- **A place stays where it is.** Position comes from architectural role: driving on the left, driven on the right, the domain at the core, deeper below. The map never reshuffles, so position is felt, not read.
+- **A place stays where it is.** The map follows one visual grammar: the base convention, plus what the repository and its modules add to it. It holds from session to session, so position is felt, not read.
 - **A stop is one chunk.** One concept, all it takes to understand it on the spot, read in one look. The reviewer never opens the code during the walk: a stop that needs it has failed.
 - **Every hunk has a place.** A hunk that fits none opens the walk: the change was not one batch, or it isn't understood.
 - **The cliff always renders.** Doubt shows at every scale with its reason; the code is shown verbatim, never tidied.
