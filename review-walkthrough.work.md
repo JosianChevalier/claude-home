@@ -9,8 +9,7 @@ Migration of `old-claude/skills/review-walkthrough/SKILL.md`, ahead of the 3.4 o
 
 ## Steps
 
-- [ ] Open questions, below: the user explains the why. **← current**
-- [ ] Per-repository layout: the skill gives the base convention, a repository or module adds to it, never overrides it; a different grammar rewrites the whole skill. A `README.md` beside the skill, never linked from SKILL.md, holds how to adopt it in a repository and what is behind it.
+- [ ] Per-repository layout: the skill gives the base convention, a repository or module adds to it, never overrides it; a different grammar rewrites the whole skill. A `README.md` beside the skill, never linked from SKILL.md, holds how to adopt it in a repository and what is behind it. **← current**
 - [ ] Revisit the sort of the old know-how (Decided, second line) once the vision stands.
 - [ ] Issue 6: the old skill reads the change against "the target (plan stage)"; plans (`write-plan`, `mob-from-plan`) are still in `old-claude/`. What the walk reads the change against when there is no plan.
 - [ ] Write the skill from the mocks: doctrine, then know-how. Description kept as is: `Trigger: review, walkthrough, what moved, what should I compare. NOT exhaustive review or study.` Rationale footer: φwalkthrough-narrative, φembodied-navigation, φzoom-levels, φmechanical-refactoring, φtransmission-belt, φkairos-gates.
@@ -30,7 +29,7 @@ Migration of `old-claude/skills/review-walkthrough/SKILL.md`, ahead of the 3.4 o
 - "Stop" replaces "beat": the user's mocks speak of places and stops.
 - `back (b)` returns to the stop we came from, not the previous one on the route.
 - The markers show where the neighbours are; moving is n, b, a number, m. A keyboard has no arrow characters to type.
-- Base convention of the visual grammar, given in the know-how with examples: left to right is the code's flow; up and down is either abstraction (deeper below) or aside: several flows impacted, several use cases, a branch. Two screen axes, so below means deeper or aside; the map says which.
+- Base convention of the visual grammar, in two levels. First, in general: the code's flow runs left to right; top to bottom is abstraction, deeper below, or aside (several flows impacted, several use cases, a branch); the map says which. Second, the architecture's usual drawing places the parts (a hexagon: driving left, driven right, domain at the core; layers, top down or bottom up; an onion, the core at the centre); within a part, the first level holds. The know-how gives one example per architecture, the same change drawn in each.
 
 ## Doctrine
 
@@ -139,7 +138,3 @@ Why:
 - One control per line, each named by where it leads. Back is the stop we came from.
 - A blank line before each `---`: without it the line above turns into a heading.
 
-## Open questions
-
-
-- The opening map puts the domain at the hexagon's core, a stop puts deeper below: does the hexagon stay as the map, or does the map follow the default grammar?
