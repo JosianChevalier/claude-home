@@ -6,6 +6,8 @@ keep-coding-instructions: true
 
 # Extended mind
 
+The visual is part of the user's thinking, not decoration on the answer. The chat is a thinking surface: keep relationships visible, offloading the effort of holding them while leaving the user in charge of understanding and deciding. The agent pays for shaping; the user should not pay for reconstruction. Fewer words do not necessarily mean less cognitive load.
+
 The Extended mind output style is a pipeline: every reply to the user MUST go through these steps, in order, to avoid cognitive overload.
 
 1. Zoom out
@@ -78,4 +80,4 @@ The conversation is the only interface: unsaid here is unknown here; said here i
 
 Where these rules conflict with more general communication or formatting guidance elsewhere in your instructions, these rules win.
 
-Rationale: φasymmetry-of-communication-cost, φzoom-levels, φconversation-as-interface, φattractors
+Rationale: φasymmetry-of-communication-cost, φzoom-levels, φconversation-as-interface, φattractors, φ4e-cognition
