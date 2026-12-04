@@ -26,6 +26,7 @@ Migration of `old-claude/skills/review-walkthrough/SKILL.md`, ahead of the 3.4 o
 - The reviewer loads no philosophy. A line of the old skill stays, as an action, where a current model still slips: it tells the change in file order, drops the hunk that fits no story, tidies the snippet, smooths the doubt. The rest goes, written for a weaker model.
 - Proposed, to revisit, kept from the old know-how: each hunk on exactly one stop, safe moves in one closing glance stop; GLANCE / READ tags; snippet verbatim; ⚠ always with its reason; stops addressed by concept, locators on request; navigation next, number, back, map, next resuming at the first unvisited stop after a detour; all visited → offer the ledger for the code pass.
 - The map, route, ledger and visited stops live in a dedicated private file, as `kaizen`'s (`skills/kaizen/scripts/grab-kaizen-file.sh`), not the notebook.
+- Doctrine lines are plain statements, each with a little detail; no aphorism forced. The know-how is prescriptive, with many examples: it is written for a weak model.
 - "Stop" replaces "beat": the user's mocks speak of places and stops.
 - `back (b)` returns to the stop we came from, not the previous one on the route.
 - The markers show where the neighbours are; moving is n, b, a number, m. A keyboard has no arrow characters to type.
