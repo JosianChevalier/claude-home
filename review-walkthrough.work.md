@@ -9,8 +9,7 @@ Migration of `old-claude/skills/review-walkthrough/SKILL.md`, ahead of the 3.4 o
 
 ## Steps
 
-- [ ] Iterate the doctrine draft with the user. **← current**
-- [ ] Open questions, below: the user explains the why.
+- [ ] Open questions, below: the user explains the why. **← current**
 - [ ] Per-repository layout: the skill gives the base convention, a repository or module adds to it, never overrides it; a different grammar rewrites the whole skill. A `README.md` beside the skill, never linked from SKILL.md, holds how to adopt it in a repository and what is behind it.
 - [ ] Revisit the sort of the old know-how (Decided, second line) once the vision stands.
 - [ ] Issue 6: the old skill reads the change against "the target (plan stage)"; plans (`write-plan`, `mob-from-plan`) are still in `old-claude/`. What the walk reads the change against when there is no plan.
@@ -26,15 +25,16 @@ Migration of `old-claude/skills/review-walkthrough/SKILL.md`, ahead of the 3.4 o
 - The reviewer loads no philosophy file: the know-how distills the why itself. Without it the agent applies the how without contextual intelligence: it must know the walk is embodied thinking and navigation, position felt, the reviewer moving through a space. A line of the old skill stays, as an action, where a current model still slips: it tells the change in file order, drops the hunk that fits no story, tidies the snippet, smooths the doubt.
 - Proposed, to revisit, kept from the old know-how: each hunk on exactly one stop, safe moves in one closing glance stop; GLANCE / READ tags; snippet verbatim; ⚠ always with its reason; stops addressed by concept, locators on request; navigation next, number, back, map, next resuming at the first unvisited stop after a detour; all visited → offer the ledger for the code pass.
 - The map, route, ledger and visited stops live in a dedicated private file, as `kaizen`'s (`skills/kaizen/scripts/grab-kaizen-file.sh`), not the notebook.
+- The know-how carries the why of each doctrine line, distilled: the cliff (a map omits detail, never a hazard) for doubt showing; embodied navigation for the place that stays.
 - Doctrine lines are plain statements, each with a little detail; no aphorism forced. The know-how is prescriptive, with many examples: it is written for a weak model.
 - "Stop" replaces "beat": the user's mocks speak of places and stops.
 - `back (b)` returns to the stop we came from, not the previous one on the route.
 - The markers show where the neighbours are; moving is n, b, a number, m. A keyboard has no arrow characters to type.
 - Base convention of the visual grammar, given in the know-how with examples: left to right is the code's flow; up and down is either abstraction (deeper below) or aside: several flows impacted, several use cases, a branch. Two screen axes, so below means deeper or aside; the map says which.
 
-## Doctrine draft
+## Doctrine
 
-To iterate. Sources: φwalkthrough-narrative, φembodied-navigation, φdomain-first-implementation, φzoom-levels.
+Validated. Sources: φwalkthrough-narrative, φembodied-navigation, φdomain-first-implementation, φzoom-levels.
 
 - **A peer review: the author proposes, the reviewer disposes.** The goal is the reviewer's understanding: the change passes from the author's head into theirs.
 - **The author sets the defaults.** The agent knows the change and how to show it: it picks the route, marks the attention points (a doubt, something left for later, a risk taken and what compensates it), gives the why of each choice.
@@ -45,7 +45,8 @@ To iterate. Sources: φwalkthrough-narrative, φembodied-navigation, φdomain-fi
 - **A place stays where it is.** The map follows one visual grammar: the base convention, plus what the repository and its modules add to it. It holds from session to session, so position is felt, not read.
 - **A stop is one chunk.** One concept, all it takes to understand it on the spot, read in one look. The reviewer never opens the code during the walk: a stop that needs it has failed.
 - **Every hunk has a place.** A hunk that fits none opens the walk: the change was not one batch, or it isn't understood.
-- **The cliff always renders.** Doubt shows at every scale with its reason; the code is shown verbatim, never tidied.
+- **Doubt always shows, with its reason.** On the map, in the route list, at the stop: a ⚠ is never folded, whatever the zoom.
+- **The code shows as it is.** Verbatim, never tidied: the reviewer judges what was written, not a cleaner copy.
 
 ## Validated mocks
 
