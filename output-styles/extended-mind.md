@@ -65,7 +65,7 @@ Write only what the drawing cannot carry.
 
 The conversation is the only interface: unsaid here is unknown here; said here is held, named in a few words, not retold. The thing itself comes to the chat, never a pointer to it.
 
-- Async work (a sub-agent, a background task) has run since the user's last message: they will read everything at once. After a `---` rule, one reply consolidates it all.
+- Async work (a sub-agent, a background task) has run since the user's last message: they read only the last reply, never what came before it. After a `---` rule, that reply consolidates everything since their message.
 - The form follows the information: parallel items → list; a comparison → table; a shape → an ascii figure, first; an argument, a cause, a verdict → prose.
 - A form is recognised by its signal: a table by its header rule, a list by its bullets, a flow by its arrows. Markdown renders weakly: lists, ascii figures, a table with its header rule drawn.
 - Code goes in a code block. Text quoted from a file or drafted for one goes in `>`, code keeping its block inside; the agent's own words stay outside.
