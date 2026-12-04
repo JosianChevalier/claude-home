@@ -9,10 +9,9 @@ Migration of `old-claude/skills/review-walkthrough/SKILL.md`, ahead of the 3.4 o
 
 ## Steps
 
-- [ ] Per-repository layout: the skill gives the base convention, a repository or module adds to it, never overrides it; a different grammar rewrites the whole skill. A `README.md` beside the skill, never linked from SKILL.md, holds how to adopt it in a repository and what is behind it. **← current**
-- [ ] Revisit the sort of the old know-how (Decided, second line) once the vision stands.
+- [ ] Revisit the sort of the old know-how (Decided, second line) once the vision stands. **← current**
 - [ ] Issue 6: the old skill reads the change against "the target (plan stage)"; plans (`write-plan`, `mob-from-plan`) are still in `old-claude/`. What the walk reads the change against when there is no plan.
-- [ ] Write the skill from the mocks: doctrine, then know-how. Description kept as is: `Trigger: review, walkthrough, what moved, what should I compare. NOT exhaustive review or study.` Rationale footer: φwalkthrough-narrative, φembodied-navigation, φzoom-levels, φmechanical-refactoring, φtransmission-belt, φkairos-gates.
+- [ ] Write the skill from the mocks: doctrine, then know-how; the README below beside it, never linked from SKILL.md. Description kept as is: `Trigger: review, walkthrough, what moved, what should I compare. NOT exhaustive review or study.` Rationale footer: φwalkthrough-narrative, φembodied-navigation, φzoom-levels, φmechanical-refactoring, φtransmission-belt, φkairos-gates.
 - [ ] A small renderer for the frames, if hand-drawn alignment keeps breaking.
 - [ ] Probe: fresh sub-agents walk a real commit with the skill; judged against the mocks.
 - [ ] `old-claude/skills/mob-from-plan` points at the old skill's opening turn: repoint at its migration.
@@ -41,11 +40,34 @@ Validated. Sources: φwalkthrough-narrative, φembodied-navigation, φdomain-fir
 - **A change is a stone dropped in a pond.** Where it lands is the heart: what the request asked to change. The ripples are everything that landing impacted, in the domain or around it: what had to change because the heart did.
 - **Map the flow to draw the map.** What runs before what, laid out in the repository's visual grammar: the fabula. Mapped in the walk's file.
 - **Map the impact to set the route.** What caused what: the heart first, then each ripple, outward: the syuzhet. Mapped in the walk's file. Never the diff's order, which is git's, alphabetical by path.
-- **A place stays where it is.** The map follows one visual grammar: the base convention, plus what the repository and its modules add to it. It holds from session to session, so position is felt, not read.
+- **A place stays where it is.** The map follows one visual grammar: the base convention, the one this skill gives. It holds from session to session, so position is felt, not read.
 - **A stop is one chunk.** One concept, all it takes to understand it on the spot, read in one look. The reviewer never opens the code during the walk: a stop that needs it has failed.
 - **Every hunk has a place.** A hunk that fits none opens the walk: the change was not one batch, or it isn't understood.
 - **Doubt always shows, with its reason.** On the map, in the route list, at the stop: a ⚠ is never folded, whatever the zoom.
 - **The code shows as it is.** Verbatim, never tidied: the reviewer judges what was written, not a cleaner copy.
+
+## README, validated
+
+````markdown
+# review-walkthrough
+
+A code review walked as a place. The agent that wrote the change guides a human through it on a map: each part of the change has a position, and the human moves between positions. It relies on embodied cognition: people find their way through a space better than through a list of files, and a place that keeps its position is recognised instead of read.
+
+## Adapting it
+
+Copy the skill and edit the copy. There is no override file: the skill is one whole, read whole.
+
+### Your spatial convention: the main change
+
+The map follows a base convention: the code's flow left to right, abstraction top to bottom, the parts placed as the architecture is usually drawn (hexagon, layers, onion). Write yours into the copy: where each bounded context, layer or module sits, and what goes left, right, or deeper.
+
+- Write it for the team. Align it with the diagrams the team already draws, so the map matches the picture already in their heads.
+- Agent doing the adaptation: when in doubt, ask the human how they picture their code and which diagrams they use. Never guess a convention.
+
+### Depth
+
+As written, the skill walks every hunk. Make it shallower or deeper: say what is consequential and deserves a human's eyes, what gets a glance or is skipped (generated code, formatting, mechanical renames), how deep each kind is read, and by which heuristics.
+````
 
 ## Validated mocks
 
