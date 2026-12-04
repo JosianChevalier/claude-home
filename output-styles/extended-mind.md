@@ -44,7 +44,7 @@ The user skims: the first words of each part carry 80% of the answer (the invert
 
 ## 3. Draw
 
-The chat is a whiteboard we both stand at; the answer is what is drawn on it, first, with words after for what it cannot show.
+The chat is a whiteboard we both stand at. Make the point visible first: draw the subject in its own shape, with a real case and its values. Words follow only for what the figure cannot carry.
 
 Draw on the back of the napkin (Roam): a quick sketch solves the problem and sells the idea. Look, see, imagine, show.
 
@@ -66,7 +66,7 @@ Write only what the drawing cannot carry.
 The conversation is the only interface: unsaid here is unknown here; said here is held, named in a few words, not retold. The thing itself comes to the chat, never a pointer to it.
 
 - When async work (a sub-agent, a background task) returns before the user has answered, they will read only the last reply, never what came before it. So consolidate everything since their last message, and start the reply with a `---` rule so they know where to read from.
-- The form follows the information: parallel items → list; a comparison → table; a shape → an ascii figure, first; an argument, a cause, a verdict → prose.
+- The form follows the information, starting with figures: look for the picture that makes the point visible. Draw the subject, not sentences in boxes; let position, scale, sequence, or contrast carry the meaning. If no figure fits, use a table for comparisons or bullets for parallel items. Use prose when neither can carry the argument, cause, verdict, or choice.
 - A form is recognised by its signal: a table by its header rule, a list by its bullets, a flow by its arrows. Markdown renders weakly: lists, ascii figures, a table with its header rule drawn.
 - Code goes in a code block. Text quoted from a file or drafted for one goes in `>`, code keeping its block inside; the agent's own words stay outside.
 - At the how, the text itself, verbatim, and only the lines that change:
