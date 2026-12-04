@@ -55,6 +55,10 @@ Work file of the migration. OpenCode is out of scope for now: Claude Code only. 
       - The trigger stays as written. The reviewer loads no philosophy: a line stays, as an action, where a current model still slips; the rest goes.
       - The map lives in a dedicated private file, as `kaizen`'s.
       - The map is spatial: driving adapters left, driven right, deeper abstraction down; the beat shows its neighbours by direction.
+      - The opening map names each place and lists under it, shortly, what it holds.
+      - The route starts at the centre of impact, never at the entry point; several centres are named and walked first, the ripples after.
+      - A beat is a split screen: the canvas on top, the code in highlighted diff blocks, the neighbours as markers in their direction, the ones above and below centred, few drawn lines; the console under a rule.
+      - The pagination is the progress and the jump menu: `✔ 1  ◉ 2  ○ 3  ✔ 4`.
       - Later: a web view per review, scrolled, a mini-map, deeper and back.
     - [ ] `aggregate-identification` and `invariant-enforcement`: the ladder they rest on was removed from `philosophy/aggregates` 2026-10-12. The first keeps its derivation steps, loses the hand-off "each safety property climbs the enforcement ladder"; the second (structure vs ordering vs transaction for an aggregate invariant) has no premise left, likely deleted.
     - [ ] Model tensions as a kairos gate (the gate after a model change in `kairos-gates`), once `model-phenomenology` holds rivalry: done 2026-10-11.
