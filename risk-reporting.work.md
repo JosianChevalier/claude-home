@@ -45,4 +45,4 @@ Rebuild if `/tmp/claude/probe-nb/` is gone (scripts and round outputs there).
 
 ## Steps
 
-- [ ] Probe the shape with the kit. **← current** The first round, with the teaser on the first line: 0 of 3 heavy runs in shape, the guard kept in all 3.
+- [ ] Probe the shape with the kit. **← current** Round 2, the hazards counted under the whole point: 1 of 3 heavy runs in shape; the guard kept in 2 (a bullet, a drawing). Candidate fix: name it, "goes unsaid in prose and in drawings (`--force-with-lease`)".
