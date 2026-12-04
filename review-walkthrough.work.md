@@ -28,6 +28,7 @@ Migration of `old-claude/skills/review-walkthrough/SKILL.md`, ahead of the 3.4 o
 - The map, route, ledger and visited stops live in a dedicated private file, as `kaizen`'s (`skills/kaizen/scripts/grab-kaizen-file.sh`), not the notebook.
 - "Stop" replaces "beat": the user's mocks speak of places and stops.
 - `back (b)` returns to the stop we came from, not the previous one on the route.
+- The markers show where the neighbours are; moving is n, b, a number, m. A keyboard has no arrow characters to type.
 - Default spatial grammar: left to right is the code's flow; up and down is either abstraction (deeper below) or aside: several flows impacted, several use cases, a branch. Two screen axes, so below means deeper or aside; the map says which.
 
 ## Doctrine draft
@@ -135,5 +136,5 @@ Why:
 
 ## Open questions
 
-- The first prototype moved by typing an arrow (`→` to the neighbour on the right); the validated mock only takes n, b, a number, m. Do the markers stay information only?
+
 - The opening map puts the domain at the hexagon's core, a stop puts deeper below: does the hexagon stay as the map, or does the map follow the default grammar?
