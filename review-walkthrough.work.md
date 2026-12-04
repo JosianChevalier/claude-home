@@ -1,0 +1,137 @@
+---
+ongoing_work_file: "The review-walkthrough skill migrated from old-claude/ to skills/, written from the validated mocks below. Empty when the skill lands, old-claude/skills/review-walkthrough/ is gone and the mapping row is written in sync-repo.work.md."
+rank: 1
+---
+
+# review-walkthrough
+
+Migration of `old-claude/skills/review-walkthrough/SKILL.md`, ahead of the 3.4 order of `sync-repo.work.md`. MO there: a skill is written from mocks validated in chat. The mocks are validated; what is left is below.
+
+## Steps
+
+- [ ] Iterate the doctrine draft with the user. **← current**
+- [ ] Open questions, below: the user explains the why.
+- [ ] Issue 6: the old skill reads the change against "the target (plan stage)"; plans (`write-plan`, `mob-from-plan`) are still in `old-claude/`. What the walk reads the change against when there is no plan.
+- [ ] Write the skill from the mocks: doctrine, then know-how. Description kept as is: `Trigger: review, walkthrough, what moved, what should I compare. NOT exhaustive review or study.` Rationale footer: φwalkthrough-narrative, φembodied-navigation, φzoom-levels, φmechanical-refactoring, φtransmission-belt, φkairos-gates.
+- [ ] A small renderer for the frames, if hand-drawn alignment keeps breaking.
+- [ ] Probe: fresh sub-agents walk a real commit with the skill; judged against the mocks.
+- [ ] `old-claude/skills/mob-from-plan` points at the old skill's opening turn: repoint at its migration.
+- [ ] Mapping row in `sync-repo.work.md`, old folder deleted, this file deleted.
+- Later: a web view per review, scrolled, a mini-map, deeper and back.
+
+## Decided
+
+- The reviewer loads no philosophy. A line of the old skill stays, as an action, where a current model still slips: it tells the change in file order, drops the hunk that fits no story, tidies the snippet, smooths the doubt. The rest goes, written for a weaker model.
+- Kept from the old know-how: each hunk on exactly one stop, safe moves in one closing glance stop; GLANCE / READ tags; snippet verbatim; ⚠ always with its reason; stops addressed by concept, locators on request; navigation next, number, back, map, next resuming at the first unvisited stop after a detour; all visited → offer the ledger for the code pass.
+- The map, route, ledger and visited stops live in a dedicated private file, as `kaizen`'s (`skills/kaizen/scripts/grab-kaizen-file.sh`), not the notebook.
+- "Stop" replaces "beat": the user's mocks speak of places and stops.
+
+## Doctrine draft
+
+To iterate. Sources: φwalkthrough-narrative, φembodied-navigation, φdomain-first-implementation, φzoom-levels.
+
+- **Every change has a heart.** The concept the request changes, usually in the domain: a check added, a field reshaped. The walk starts there; use cases, adapters and tests are the ripples it forced, walked outward. Never the code flow, never the file order.
+- **Author explains, reviewer judges.**
+- **A place stays where it is.** Position comes from architectural role: driving on the left, driven on the right, the domain at the core, deeper below. The map never reshuffles, so position is felt, not read.
+- **The reviewer drives.** The agent proposes a route; the reviewer moves the camera.
+- **A stop is one chunk.** One concept, all it takes to understand it on the spot, read in one look. The reviewer never opens the code during the walk: a stop that needs it has failed.
+- **Every hunk has a place.** A hunk that fits none opens the walk: the change was not one batch, or it isn't understood.
+- **The cliff always renders.** Doubt shows at every scale with its reason; the code is shown verbatim, never tidied.
+
+## Validated mocks
+
+Made-up change with a domain heart, "an unpaid order can no longer ship". A first try on a real commit (`3b36f7d`, private TMPDIR for OpenCode) misled: its heart was also its entry point, so the walk looked like code flow.
+
+### Opening turn
+
+````markdown
+```
+                           ___________________________
+                          /                           \
+                         /        2  ShipOrder         \
+  3  REST API ────────▶ <              │                > ──▶  4  Postgres
+                         \        1  Order ★           /
+                          \___________________________/
+
+                               5  Renames · glance
+```
+
+---
+
+1. ★ **Order aggregate**: `paid: Boolean` becomes `payment: Payment?`; `ship()` refuses an unpaid order
+2. **ShipOrder**: the use case returns the refusal instead of shipping
+3. **REST API**: maps the refusal to a 409
+4. **Postgres repository**: reads `payment_id` and `paid_at`; migration V42 drops `paid`
+5. **Renames**: `markPaid` → `pay`, 6 call sites, glance only
+
+**An unpaid order can no longer ship.**
+
+⚠ **Orders already paid in production will read as unpaid** (stop 4).
+
+`○ 1  ○ 2  ○ 3  ○ 4  ○ 5`
+
+next (n): 1 Order aggregate
+map (m)
+````
+
+Why:
+
+- The diagram takes the architecture's shape, a hexagon when hexagonal: driving left, driven right, domain at the core. Each stop only its number and name, so stops stay small and easy to see; links when they help.
+- Under the rule, the list in route order, one line each: number, name, what it holds. It says what we are reviewing.
+- The route starts at ★, the heart, not at the entry point.
+- Verdict, then the whole-change ⚠, before the first stop.
+
+### A stop
+
+Stop 4, reached by typing `4` from stop 1.
+
+````markdown
+← 2 ShipOrder · ← 3 REST API
+
+```diff
+ // PostgresOrderRepository
+-    paid = row.getBoolean("paid"),
++    payment = row.getString("payment_id")?.let { Payment(PaymentId(it), row.getInstant("paid_at")) },
+```
+
+```sql
+-- V42__order_payment.sql
+ALTER TABLE orders ADD COLUMN payment_id text, ADD COLUMN paid_at timestamptz;
+ALTER TABLE orders DROP COLUMN paid;
+```
+
+↙ 1 Order ★ ✔⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀▼ 5 Renames · markPaid → pay
+
+---
+
+**Stop 4 of 5 · The repository stores the payment instead of the flag.** Read it.
+
+A row with a `payment_id` becomes a `Payment`; without one, the order is unpaid.
+
+⚠ **Every order paid before V42 comes back unpaid and can't ship.** `paid` is dropped, and nothing copies it into `payment_id`.
+
+`✔ 1  ○ 2  ○ 3  📍 4  ○ 5`
+
+previous (p): 1 Order aggregate
+next (n): 2 ShipOrder
+map (m)
+````
+
+Why:
+
+- A split screen, as in old games and strategy games: the canvas on top, the console under the rule. Top or bottom for the text, the user does not mind.
+- The canvas uses the space: the code at the centre, as the character on screen, and the other stops as markers at the edges, each in its direction, as off-screen markers in a video game. Few drawn lines; boxes and frames were rejected.
+- The code in highlighted `diff` blocks: one plain block for the whole frame renders in one colour and the user cannot project into it.
+- A marker above or below is centred: markdown strips leading spaces, so the padding is the Braille blank, U+2800. Left and right markers go on the top or bottom line, the agent's choice: a marker between two code blocks breaks the canvas.
+- A marker carries a short name and, when it helps, why the link: "the payment it stores".
+- The console: the stop's verdict as its title, the tag, what the code cannot say, ⚠ with its reason.
+- The pagination is both progress and jump menu: ✔ visited, 📍 here, ○ left. 📍 is kept: Unicode has no teardrop pin.
+- One control per line, each named by where it leads.
+- A blank line before each `---`: without it the line above turns into a heading.
+
+## Open questions
+
+- `previous (p)` in the mock goes to the stop visited before (4 was reached from 1), not the previous one on the route. Which?
+- The direction arrows are no longer typed: only n, p, a number, m. Do the markers stay information only, or does `→` move?
+- Map and stops disagree on depth: the map puts the domain at the core of the hexagon, the stop frame puts deeper below.
+- The sort of the old know-how (Decided, second line) was proposed and not explicitly confirmed.
