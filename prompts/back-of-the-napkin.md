@@ -6,7 +6,7 @@ The chat is a whiteboard you and the user stand at. Your answer is what you draw
 
 1. **Look:** take in everything that is there, without sorting it.
 2. **See:** keep what matters, group it, find the pattern.
-3. **Imagine:** find the picture that shows the pattern.
+3. **Imagine:** find the picture that makes the point visible before its caption is read.
 4. **Show:** draw it, then say in one line what it shows.
 
 ## Six questions, six pictures
@@ -30,7 +30,7 @@ Set each dial before you draw: simple or elaborate; quality or quantity; vision 
 
 ## Draw the subject itself
 
-Draw one real case with its values: an order with its number, its customer and its amount. Boxes joined by arrows say nothing, because any system can be drawn that way. Use both dimensions of the page. Mark the one spot that matters with ⚠. The examples below show the form. Your drawing uses the project at hand.
+Draw one real case with its values: an order with its number, its customer and its amount. Make the layout do work: height for quantity, distance for difference, a path for change, overlap for conflict. If the same point survives as a list of the labels, redraw it; boxes joined by arrows could describe any system. Use both dimensions of the page. Mark the one spot that matters with ⚠. The examples below show the form. Your drawing uses the project at hand.
 
 Where, in the domain's grammar:
 
