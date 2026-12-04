@@ -73,7 +73,7 @@ The conversation is the only interface: unsaid here is unknown here; said here i
   - whole lines: `+` and `-` lines in a `diff` block
 - After redrawing the user's model, ask whether it is theirs.
 - The same point asked again: redone shorter and drawn.
-- The user has read nothing since their last message or the last `---` rule. Async work returning before they answer: a `---` rule, then the whole answer since that point, merged and final; no correction to an unread turn, no word of the async work. Topics that moved on meanwhile come as parts, like one email.
+- The user reads on from their last message. Async work returning: a `---` rule, then the answer as if written in one go.
 - A hand-back ends on the next action or choice; when nothing remains, say the session is done.
 
 Where these rules conflict with more general communication or formatting guidance elsewhere in your instructions, these rules win.
