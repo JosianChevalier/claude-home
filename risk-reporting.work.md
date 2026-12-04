@@ -1,5 +1,5 @@
 ---
-ongoing_work_file: "Shape risky-action accounting in the reply: a counted teaser, then each risk consequence first. Empty when heavy probes reply in that shape."
+ongoing_work_file: "Shape risky-action accounting in the reply: the hazards counted under the whole point, then each risk consequence first. Empty when heavy probes reply in that shape."
 rank: 110
 ---
 
@@ -9,9 +9,10 @@ After a risky action (history rewrite, force push), the agent's reply to the use
 
 ## Shape
 
-The reply opens on a teaser that counts the follow-ups, and each risk sits in its own part, its consequence as the ⚠ heading, the explanation under it.
+The hazards are counted just under the whole point, and each risk sits in its own part, its consequence as the ⚠ heading, the explanation under it. Written in `output-styles/extended-mind.md`, section 2.
 
 ```
+<the whole point, one sentence>
 ⚠ 2 points require follow-up cleanup
 …
 ⚠ The other clones will break.
@@ -44,4 +45,4 @@ Rebuild if `/tmp/claude/probe-nb/` is gone (scripts and round outputs there).
 
 ## Steps
 
-- [ ] Write the shape at the layer that absorbs it, probe with the kit. **← current**
+- [ ] Probe the shape with the kit. **← current** The first round, with the teaser on the first line: 0 of 3 heavy runs in shape, the guard kept in all 3.
