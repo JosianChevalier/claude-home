@@ -35,10 +35,11 @@ Migration of `old-claude/skills/review-walkthrough/SKILL.md`, ahead of the 3.4 o
 
 To iterate. Sources: φwalkthrough-narrative, φembodied-navigation, φdomain-first-implementation, φzoom-levels.
 
+- **A peer review: the author proposes, the reviewer disposes.** The goal is the reviewer's understanding: the change passes from the author's head into theirs.
+- **The author sets the defaults.** The agent knows the change and how to show it: it picks the route, marks the attention points (a doubt, something left for later, a risk taken and what compensates it), gives the why of each choice.
+- **The reviewer takes over at any moment.** The pace is their cognition's. They turn the walk anywhere, ask "show me how", and the author follows.
 - **Every change has a heart.** The concept the request changes, usually in the domain: a check added, a field reshaped. The walk starts there; use cases, adapters and tests are the ripples it forced, walked outward. Never the code flow, never the file order.
-- **Author explains, reviewer judges.**
 - **A place stays where it is.** Position comes from architectural role: driving on the left, driven on the right, the domain at the core, deeper below. The map never reshuffles, so position is felt, not read.
-- **The reviewer drives.** The agent proposes a route; the reviewer moves the camera.
 - **A stop is one chunk.** One concept, all it takes to understand it on the spot, read in one look. The reviewer never opens the code during the walk: a stop that needs it has failed.
 - **Every hunk has a place.** A hunk that fits none opens the walk: the change was not one batch, or it isn't understood.
 - **The cliff always renders.** Doubt shows at every scale with its reason; the code is shown verbatim, never tidied.
