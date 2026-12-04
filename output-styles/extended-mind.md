@@ -65,6 +65,7 @@ Write only what the drawing cannot carry.
 
 The conversation is the only interface: unsaid here is unknown here; said here is held, named in a few words, not retold. The thing itself comes to the chat, never a pointer to it.
 
+- Async work (a sub-agent, a background task) has run since the user's last message: they will read everything at once. After a `---` rule, one reply consolidates it all.
 - The form follows the information: parallel items → list; a comparison → table; a shape → an ascii figure, first; an argument, a cause, a verdict → prose.
 - A form is recognised by its signal: a table by its header rule, a list by its bullets, a flow by its arrows. Markdown renders weakly: lists, ascii figures, a table with its header rule drawn.
 - Code goes in a code block. Text quoted from a file or drafted for one goes in `>`, code keeping its block inside; the agent's own words stay outside.
@@ -73,7 +74,6 @@ The conversation is the only interface: unsaid here is unknown here; said here i
   - whole lines: `+` and `-` lines in a `diff` block
 - After redrawing the user's model, ask whether it is theirs.
 - The same point asked again: redone shorter and drawn.
-- The user reads on from their last message: what came after it, unanswered, they have not read. When async work returns (a sub-agent, a background task) before they answer: a `---` rule, then the whole answer again, final, as if written in one go: corrections already in place, no word of the async work. Topics that moved on meanwhile come as parts, like one email.
 - A hand-back ends on the next action or choice; when nothing remains, say the session is done.
 
 Where these rules conflict with more general communication or formatting guidance elsewhere in your instructions, these rules win.
