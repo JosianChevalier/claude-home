@@ -9,7 +9,7 @@ Migration of `old-claude/skills/review-walkthrough/SKILL.md`, ahead of the 3.4 o
 
 ## Steps
 
-- [ ] Revisit the sort of the old know-how (Decided, second line) once the vision stands. **← current**
+- [ ] Two depths in one skill. Regular, the default: only where the domain's friction reaches the reviewer, for metis to work on it (φtransmission-belt, φ4e-cognition): the model, the public APIs, the places that force a thought; the rest trusted and folded. Deep, on request: every hunk. The README: a repository can set the depth per folder. **← current**
 - [ ] Issue 6: the old skill reads the change against "the target (plan stage)"; plans (`write-plan`, `mob-from-plan`) are still in `old-claude/`. What the walk reads the change against when there is no plan.
 - [ ] Write the skill from the mocks: doctrine, then know-how; the README below beside it, never linked from SKILL.md. Description kept as is: `Trigger: review, walkthrough, what moved, what should I compare. NOT exhaustive review or study.` Rationale footer: φwalkthrough-narrative, φembodied-navigation, φzoom-levels, φmechanical-refactoring, φtransmission-belt, φkairos-gates.
 - [ ] A small renderer for the frames, if hand-drawn alignment keeps breaking.
@@ -17,11 +17,13 @@ Migration of `old-claude/skills/review-walkthrough/SKILL.md`, ahead of the 3.4 o
 - [ ] `old-claude/skills/mob-from-plan` points at the old skill's opening turn: repoint at its migration.
 - [ ] Mapping row in `sync-repo.work.md`, old folder deleted, this file deleted.
 - Later: a web view per review, scrolled, a mini-map, deeper and back.
+- Later, a gemba: a script rolls a die, and X% of walks show one folded area deeper, near what changed, so the reviewer stays in touch with it. Through a story, the reviewer picks one area to keep an eye on, usually the domain. Ideas on keeping control of the code: φconversation-as-interface (going to see), φ4e-cognition.
 
 ## Decided
 
 - The reviewer loads no philosophy file: the know-how distills the why itself. Without it the agent applies the how without contextual intelligence: it must know the walk is embodied thinking and navigation, position felt, the reviewer moving through a space. A line of the old skill stays, as an action, where a current model still slips: it tells the change in file order, drops the hunk that fits no story, tidies the snippet, smooths the doubt.
-- Proposed, to revisit, kept from the old know-how: each hunk on exactly one stop, safe moves in one closing glance stop; GLANCE / READ tags; snippet verbatim; ⚠ always with its reason; stops addressed by concept, locators on request; navigation next, number, back, map, next resuming at the first unvisited stop after a detour; all visited → offer the ledger for the code pass.
+- Kept from the old know-how: each hunk on exactly one stop, safe moves in one closing glance stop; GLANCE / READ tags; stops addressed by concept, locators on request; navigation next, number, back, map, next resuming at the first unvisited stop after a detour. No ledger at the end: the diff is in the IDE.
+- A doctrine line still gets its know-how, prescriptive, with examples: a weak model cannot apply a principle. The verbatim snippet first: GPT does not keep code verbatim unprompted.
 - The map, route, ledger and visited stops live in a dedicated private file, as `kaizen`'s (`skills/kaizen/scripts/grab-kaizen-file.sh`), not the notebook.
 - The know-how carries the why of each doctrine line, distilled: the cliff (a map omits detail, never a hazard) for doubt showing; embodied navigation for the place that stays.
 - Doctrine lines are plain statements, each with a little detail; no aphorism forced. The know-how is prescriptive, with many examples: it is written for a weak model.
