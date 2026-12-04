@@ -55,7 +55,7 @@ Work file of the migration. OpenCode is out of scope for now: Claude Code only. 
       - The trigger stays as written. The reviewer loads no philosophy: a line stays, as an action, where a current model still slips; the rest goes.
       - The map lives in a dedicated private file, as `kaizen`'s.
       - The map is spatial: driving adapters left, driven right, deeper abstraction down; the beat shows its neighbours by direction.
-      - The opening map names each place and lists under it, shortly, what it holds.
+      - The opening map: a diagram in the architecture's shape (a hexagon when hexagonal), each stop its number and name, links when they help; under the rule, the list in route order, one line each: number, name, what it holds.
       - The route starts at the centre of impact, never at the entry point; several centres are named and walked first, the ripples after.
       - A beat is a split screen: the canvas on top, the code in highlighted diff blocks, the neighbours as markers in their direction, the ones above and below centred, few drawn lines; the console under a rule.
       - No marker between code blocks: a neighbour left or right goes on the top or the bottom line, the agent's choice.
