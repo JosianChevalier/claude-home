@@ -11,7 +11,7 @@ Migration of `old-claude/skills/review-walkthrough/SKILL.md`, ahead of the 3.4 o
 
 - [ ] Iterate the doctrine draft with the user. **← current**
 - [ ] Open questions, below: the user explains the why.
-- [ ] Per-repository layout: the skill gives the default spatial grammar, a repository redefines it. Where the adoption instructions live (frontmatter metadata the model does not read, or a supporting file): pending the Claude Code docs.
+- [ ] Per-repository layout: the skill gives the default spatial grammar, a repository redefines it. Where the adoption instructions live: the documented `metadata:` frontmatter map (free-form, "Claude Code doesn't act on its contents"; whether the model sees it is undocumented), or a file beside the skill that SKILL.md never links. To decide.
 - [ ] Revisit the sort of the old know-how (Decided, second line) once the vision stands.
 - [ ] Issue 6: the old skill reads the change against "the target (plan stage)"; plans (`write-plan`, `mob-from-plan`) are still in `old-claude/`. What the walk reads the change against when there is no plan.
 - [ ] Write the skill from the mocks: doctrine, then know-how. Description kept as is: `Trigger: review, walkthrough, what moved, what should I compare. NOT exhaustive review or study.` Rationale footer: φwalkthrough-narrative, φembodied-navigation, φzoom-levels, φmechanical-refactoring, φtransmission-belt, φkairos-gates.
