@@ -11,6 +11,8 @@ Migration of `old-claude/skills/review-walkthrough/SKILL.md`, ahead of the 3.4 o
 
 - [ ] Iterate the doctrine draft with the user. **← current**
 - [ ] Open questions, below: the user explains the why.
+- [ ] Per-repository layout: the skill gives the default spatial grammar, a repository redefines it. Where the adoption instructions live (frontmatter metadata the model does not read, or a supporting file): pending the Claude Code docs.
+- [ ] Revisit the sort of the old know-how (Decided, second line) once the vision stands.
 - [ ] Issue 6: the old skill reads the change against "the target (plan stage)"; plans (`write-plan`, `mob-from-plan`) are still in `old-claude/`. What the walk reads the change against when there is no plan.
 - [ ] Write the skill from the mocks: doctrine, then know-how. Description kept as is: `Trigger: review, walkthrough, what moved, what should I compare. NOT exhaustive review or study.` Rationale footer: φwalkthrough-narrative, φembodied-navigation, φzoom-levels, φmechanical-refactoring, φtransmission-belt, φkairos-gates.
 - [ ] A small renderer for the frames, if hand-drawn alignment keeps breaking.
@@ -22,9 +24,11 @@ Migration of `old-claude/skills/review-walkthrough/SKILL.md`, ahead of the 3.4 o
 ## Decided
 
 - The reviewer loads no philosophy. A line of the old skill stays, as an action, where a current model still slips: it tells the change in file order, drops the hunk that fits no story, tidies the snippet, smooths the doubt. The rest goes, written for a weaker model.
-- Kept from the old know-how: each hunk on exactly one stop, safe moves in one closing glance stop; GLANCE / READ tags; snippet verbatim; ⚠ always with its reason; stops addressed by concept, locators on request; navigation next, number, back, map, next resuming at the first unvisited stop after a detour; all visited → offer the ledger for the code pass.
+- Proposed, to revisit, kept from the old know-how: each hunk on exactly one stop, safe moves in one closing glance stop; GLANCE / READ tags; snippet verbatim; ⚠ always with its reason; stops addressed by concept, locators on request; navigation next, number, back, map, next resuming at the first unvisited stop after a detour; all visited → offer the ledger for the code pass.
 - The map, route, ledger and visited stops live in a dedicated private file, as `kaizen`'s (`skills/kaizen/scripts/grab-kaizen-file.sh`), not the notebook.
 - "Stop" replaces "beat": the user's mocks speak of places and stops.
+- `back (b)` returns to the stop we came from, not the previous one on the route.
+- Default spatial grammar: left to right is the code's flow; up and down is either abstraction (deeper below) or aside: several flows impacted, several use cases, a branch. Two screen axes, so below means deeper or aside; the map says which.
 
 ## Doctrine draft
 
@@ -112,7 +116,7 @@ A row with a `payment_id` becomes a `Payment`; without one, the order is unpaid.
 
 `✔ 1  ○ 2  ○ 3  📍 4  ○ 5`
 
-previous (p): 1 Order aggregate
+back (b): 1 Order aggregate
 next (n): 2 ShipOrder
 map (m)
 ````
@@ -126,12 +130,10 @@ Why:
 - A marker carries a short name and, when it helps, why the link: "the payment it stores".
 - The console: the stop's verdict as its title, the tag, what the code cannot say, ⚠ with its reason.
 - The pagination is both progress and jump menu: ✔ visited, 📍 here, ○ left. 📍 is kept: Unicode has no teardrop pin.
-- One control per line, each named by where it leads.
+- One control per line, each named by where it leads. Back is the stop we came from.
 - A blank line before each `---`: without it the line above turns into a heading.
 
 ## Open questions
 
-- `previous (p)` in the mock goes to the stop visited before (4 was reached from 1), not the previous one on the route. Which?
-- The direction arrows are no longer typed: only n, p, a number, m. Do the markers stay information only, or does `→` move?
-- Map and stops disagree on depth: the map puts the domain at the core of the hexagon, the stop frame puts deeper below.
-- The sort of the old know-how (Decided, second line) was proposed and not explicitly confirmed.
+- The first prototype moved by typing an arrow (`→` to the neighbour on the right); the validated mock only takes n, b, a number, m. Do the markers stay information only?
+- The opening map puts the domain at the hexagon's core, a stop puts deeper below: does the hexagon stay as the map, or does the map follow the default grammar?
