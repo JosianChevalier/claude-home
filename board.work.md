@@ -30,11 +30,12 @@ A whiteboard beside the agent chat, where napkin drawing becomes the conversatio
 - `00-brief.md`: the idea as briefed.
 - `01`–`10`: 143 brainstormed ideas, one angle per file.
 - `11-index.md`: the ideas in 10 clusters, with 20 open decisions and 2 pins. Unranked.
-- `proto/`: the base-map web prototype (`open scratch/board-grammar/proto/index.html`). Its text box takes lines in the format `name [: depth] [< consumer, …]`. It also has drag-to-pin, link/unlink, a toggle to the core-downtown view, and a "play platform emergence" button. Thresholds for the reuse labels sit at the top of `app.js`.
+- `proto/`: the whiteboard prototype (`open scratch/board-grammar/proto/index.html`). The page is a full-window, hand-drawn canvas (rough.js, Kalam font). The agent writes `scene.js`, and the page re-reads it every second. In that file, each `--- title` opens a step, and its lines (`name [: depth] [< consumer, …]`, `- name`, `@ focus…`) add to what is already drawn. Between steps, the layout animates: neighbours step aside, the camera reframes, and what changed is highlighted. Prev/next sits at the bottom centre (← →). Reuse thresholds are at the top of `app.js`. The core-downtown toggle and drag-to-pin from the editor version are gone.
 
 ## Steps
 
 - [ ] Rebuild `proto/` as the agent-driven whiteboard: full-page canvas, no editing UI, scene written by the agent. The user judges the look; the agent cannot see it. ← next
+- [ ] Interaction mode, once the layout is approved: click a place on the board to point at it or validate it (sent to the agent), and a semantic zoom in and out of abstraction layers, inspired by C4 but without its fixed levels.
 - [ ] Take in the user's notes from the OpenCode plugin docs (panels, browser), then close the idea dump.
 - [ ] Sort `11-index.md` with the user, starting with the 20 open decisions. Bring each cluster or decision into the chat; the user doesn't open the files.
 
