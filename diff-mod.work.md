@@ -14,6 +14,7 @@ The Claude Code spike, `hooks/register.tsx` in `/tmp/claude/diff-mod-spike/`, wa
 - Nested `Text` gives two backgrounds on one line.
 - The colours are the theme's `diffAdded`, `diffRemoved`, `diffAddedWord`, `diffRemovedWord`.
 - Word highlights only on a `-` line directly followed by a `+` line.
+- The reply's Markdown is `e.props.text`. The theme also has `diffAddedDimmed` and `diffRemovedDimmed`. `claude plugin test` mounts the tree and catches refusals that `validate` misses.
 
 To try it: `claude --plugin-dir <spike folder>` from a trusted folder. Docs: code.claude.com/docs/en/plugins/mods/{overview,interface,reference}.md.
 
@@ -22,4 +23,4 @@ To try it: `claude --plugin-dir <spike folder>` from a trusted folder. Docs: cod
 - [ ] The opencode plugin.
 - [ ] Once adopted, the three diff lines of the chat section of `output-styles/extended-mind.md` become one: a change is shown in a `diff` block, the old line directly above the new one.
 - [ ] To weigh: colouring headings only, through the same kind of mod.
-- [ ] Second use: the map of `review-walkthrough.work.md`, drawn coloured from the walk's file, folded places dimmed. Two roads to weigh on screen: a pane beside the chat (hook `ui.render`, `$.ui.invalidate`, ≤45% width, stays visible) or this mod's redraw of each reply (hook `ui.render` on `AssistantMessage`).
+
