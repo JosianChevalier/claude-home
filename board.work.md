@@ -9,7 +9,8 @@ A whiteboard beside the agent chat, where napkin drawing becomes the conversatio
 
 ## What holds
 
-- **Hosts:** Claude Code and OpenCode, in Ghostty, OpenCode Desktop (which has a built-in browser and GUI plugins with panels), or a browser page beside any agent. The surface is still open.
+- **Surface:** a browser page filling the right half of a vertically split screen, the agent chat on the left. The web wins because one page serves Claude Code, OpenCode Desktop and JetBrains Air alike. A Claude Code mod pane, or drawing inside the chat, would be welcome but is not the target.
+- **Whiteboard, not editor:** the whole page is one canvas, sketch-like (Excalidraw-ish) yet laid out by the grammar, animated between steps (camera pans and zooms, boxes appear, grow, step aside). The agent drives it. The user has only next, previous, and "navigate here" (a click on a place, sent to the agent). The scope is much bigger than a base-map viewer.
 - **Grammar:** each project defines its own, not UML: its bounded contexts, which ones share a vertical slice, and a stable spatial layout. The project ships the rendering code. Each step, the agent writes only a few lines of *interface* (the text between agent and board), and those lines show that step and nothing else. Weaker OpenCode models have to manage this too.
 - **State:** a board section ("what is rendered now", never a log of moves) in the document the board serves: work file, study, plan, kaizen file or session notebook. A script reads the section and renders it. The board lives as long as that document does.
 - **Return channel:** a message bus (files or something else). On Claude Code, `Monitor` watches it and wakes the agent.
@@ -33,7 +34,7 @@ A whiteboard beside the agent chat, where napkin drawing becomes the conversatio
 
 ## Steps
 
-- [ ] Iterate on the base map with the user in `proto/`. The user judges the look; the agent cannot see it. ← next
+- [ ] Rebuild `proto/` as the agent-driven whiteboard: full-page canvas, no editing UI, scene written by the agent. The user judges the look; the agent cannot see it. ← next
 - [ ] Take in the user's notes from the OpenCode plugin docs (panels, browser), then close the idea dump.
 - [ ] Sort `11-index.md` with the user, starting with the 20 open decisions. Bring each cluster or decision into the chat; the user doesn't open the files.
-- [ ] Choose the surface: Claude Code pane, OpenCode panel, or browser page.
+
