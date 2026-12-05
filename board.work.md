@@ -34,7 +34,7 @@ A whiteboard beside the agent chat, where napkin drawing becomes the conversatio
 
 ## Steps
 
-- [ ] Rebuild `proto/` as the agent-driven whiteboard: full-page canvas, no editing UI, scene written by the agent. The user judges the look; the agent cannot see it. ← next
+- [ ] Walk large code in `proto/`: a mock review of files of about 300 lines, with a few changes scattered through each, so the board needs a way to navigate inside a large class, not just grow a box to fit one hunk. The user judges the look. The agent can check a render itself with headless Chrome (`--headless=new --screenshot`, `--virtual-time-budget` to let the scene load) and read the PNG. ← next
 - [ ] Interaction mode, once the layout is approved: click a place on the board to point at it or validate it (sent to the agent), and a semantic zoom in and out of abstraction layers, inspired by C4 but without its fixed levels.
 - [ ] Take in the user's notes from the OpenCode plugin docs (panels, browser), then close the idea dump.
 - [ ] Sort `11-index.md` with the user, starting with the 20 open decisions. Bring each cluster or decision into the chat; the user doesn't open the files.
