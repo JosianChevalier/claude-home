@@ -30,7 +30,7 @@ A whiteboard beside the agent chat, where napkin drawing becomes the conversatio
 - `00-brief.md`: the idea as briefed.
 - `01`–`10`: 143 brainstormed ideas, one angle per file.
 - `11-index.md`: the ideas in 10 clusters, with 20 open decisions and 2 pins. Unranked.
-- `proto/`: the whiteboard prototype (`open scratch/board-grammar/proto/index.html`). The page is a full-window canvas in plain SVG, styled only by CSS classes (the look comes later). The agent writes `scene.js`, and the page re-reads it every second. In that file, each `--- title` opens a step, and its lines (`name [: depth] [< consumer, …]`, `- name`, `@ focus…`) add to what is already drawn. Between steps, the layout animates: neighbours step aside, the camera reframes, and what changed is highlighted. Prev/next sits at the bottom centre (← →). Reuse thresholds are at the top of `app.js`. The core-downtown toggle and drag-to-pin from the editor version are gone.
+- `proto/`: the whiteboard prototype (`open scratch/board-grammar/proto/index.html`). The page is a full-window canvas in plain SVG, styled only by CSS classes (the look comes later). The agent writes `scene.js`, and the page re-reads it every second. Its scene is a mock review walk: tax pulled out of checkout, 4 hunks in 3 modules. In that file, each `--- title` opens a step. Map lines (`name [: depth] [< consumer, …]`, `diff name N, …` for hunk badges, `- name`) add to what is already drawn. `open name` with indented diff lines, and `@ name…`, hold for their step only: the box grows to show its hunk, the camera frames it, and what is not next to it fades. Between steps, rows resize, neighbours step aside, and the camera glides. Prev/next sits at the bottom centre (← →).
 
 ## Steps
 
