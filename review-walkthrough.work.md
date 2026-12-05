@@ -16,6 +16,7 @@ Migration of `old-claude/skills/review-walkthrough/SKILL.md`, ahead of the 3.4 o
 - [ ] Probe: fresh sub-agents walk a real commit with the skill; judged against the mocks.
 - [ ] `old-claude/skills/mob-from-plan` points at the old skill's opening turn: repoint at its migration.
 - [ ] Mapping row in `sync-repo.work.md`, old folder deleted, this file deleted.
+- Regular depth reads by kind of complexity. Essential (the domain, Brooks): shown, unless a part is really not needed. Accidental (self-inflicted): shown, to catch it before it causes problems. Obligatory (what any real system carries: persistence, HTTP, serialization; a colleague's term, no published source, defined here): folded while simple. Deciding when obligatory complexity is not simple is the hard part: the heuristics grow over time.
 - Later: a web view per review, scrolled, a mini-map, deeper and back.
 - Later, a gemba: a script rolls a die, and X% of walks show one folded area deeper, near what changed, so the reviewer stays in touch with it. Through a story, the reviewer picks one area to keep an eye on, usually the domain. Ideas on keeping control of the code: φconversation-as-interface (going to see), φ4e-cognition.
 
