@@ -30,11 +30,17 @@ A whiteboard beside the agent chat, where napkin drawing becomes the conversatio
 - `00-brief.md`: the idea as briefed.
 - `01`–`10`: 143 brainstormed ideas, one angle per file.
 - `11-index.md`: the ideas in 10 clusters, with 20 open decisions and 2 pins. Unranked.
-- `proto/`: the whiteboard prototype (`open scratch/board-grammar/proto/index.html`). The page is a full-window canvas in plain SVG, styled only by CSS classes (the look comes later). The agent writes `scene.js`, and the page re-reads it every second. Its scene is a mock review walk: tax pulled out of checkout, 4 hunks in 3 modules. In that file, each `--- title` opens a step. Map lines (`name [: depth] [< consumer, …]`, `diff name N, …` for hunk badges, `- name`) add to what is already drawn. `open name` with indented diff lines, and `@ name…`, hold for their step only: the box grows to show its hunk, the camera frames it, and what is not next to it fades. Between steps, rows resize, neighbours step aside, and the camera glides. Prev/next sits at the bottom centre (← →).
+- `proto/`: the whiteboard prototype (`open scratch/board-grammar/proto/index.html`; `#3` opens step 3, `#3f` its file, `#3m`/`#3c` a context box's menu/code). The page is a full-window canvas in plain SVG, styled only by CSS classes. The agent writes `scene.js`, and the page re-reads it every second. Its scene is a mock review walk: tax pulled out of checkout. `files.js` stands in for git: each file whole, in diff form (checkout and invoicing ~280 lines).
+  - The agent brings modules in one at a time: `name : depth role ~ symbol`. Role is heart (where the change means something, strong blue), ripple (changed because of it, light blue) or context (unchanged, dashed grey).
+  - Links only as written, each with its sentence: `from > to : what goes along`. No link without a label.
+  - `open name` with the core lines: the box shows only that core; a `⤢ N lines` button opens the whole file, GitHub style, scrolled to the core (found by matching, no line numbers).
+  - A click on a context box opens a menu inside it; `show code` opens the file on the agent's `~ symbol`.
+  - Code everywhere is GitHub style: syntax colours, red/green line backgrounds, the changed words of a paired -/+ line marked darker.
+
 
 ## Steps
 
-- [ ] Walk large code in `proto/`: a mock review of files of about 300 lines, with a few changes scattered through each, so the board needs a way to navigate inside a large class, not just grow a box to fit one hunk. The user judges the look. The agent can check a render itself with headless Chrome (`--headless=new --screenshot`, `--virtual-time-budget` to let the scene load) and read the PNG. ← next
+- [ ] Walk large code in `proto/`: built (see Material), the user judges the look. Open: link labels collide and sit on row guides, a link crosses a box (step 5); folded-file option A (unfold in place on the board) untried; `ask why` on context boxes needs the return channel. The agent checks renders with headless Chrome (`--headless=new --screenshot`, `--virtual-time-budget`). ← next
 - [ ] Interaction mode, once the layout is approved: click a place on the board to point at it or validate it (sent to the agent), and a semantic zoom in and out of abstraction layers, inspired by C4 but without its fixed levels.
 - [ ] Take in the user's notes from the OpenCode plugin docs (panels, browser), then close the idea dump.
 - [ ] Sort `11-index.md` with the user, starting with the 20 open decisions. Bring each cluster or decision into the chat; the user doesn't open the files.
