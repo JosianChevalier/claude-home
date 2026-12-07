@@ -49,8 +49,10 @@ A whiteboard beside the agent chat, where napkin drawing becomes the conversatio
 - `01`–`10`: 143 brainstormed ideas, one angle per file.
 - `11-index.md`: the ideas in 10 clusters, with 20 open decisions and 2 pins. Unranked.
 - `12-layout-modes.md`: alternative layout modes the setup wizard can propose.
-- `proto/`: the whiteboard prototype, its own git repo, one commit per increment (`open scratch/board-grammar/proto/index.html`; `#3` opens step 3, `#3f` its file, `#3m`/`#3c` a context box's menu/code). The page is a full-window canvas in plain SVG, styled only by CSS classes. The agent writes `scene.js` (its header documents the syntax), and the page re-reads it every second. `grammar.js` stands for the team's grammar: zones as rough wished points, the flow direction. Its scene is a mock review walk: tax pulled out of checkout. `files.js` stands in for git: each file whole, in diff form (checkout and invoicing ~280 lines).
-  - The agent brings modules in one at a time: `name : zone [lane L] [under M] role ~ symbol`, or `name @ x,y` to override. Role is heart (where the change means something, strong blue), ripple (changed because of it, light blue) or context (unchanged, dashed grey). Wishes come from zone and lane; `solve()` nudges overlapping boxes and labels apart.
+- `proto/`: the whiteboard prototype, its own git repo, one commit per increment (`open scratch/board-grammar/proto/index.html`; `#0` or no hash is the map, `#3` opens step 3, `#3f` its file, `#3m`/`#3c` a context box's menu/code). A click test drives real clicks: `node clicks.mjs` in `/private/tmp/claude/board-cdp/` (lost on restart). The page is a full-window canvas in plain SVG, styled only by CSS classes. The agent writes `scene.js` (its header documents the syntax), and the page re-reads it every second. `grammar.js` stands for the team's grammar: zones as rough wished points, the flow direction. Its scene is a mock review walk: tax pulled out of checkout. `files.js` stands in for git: each file whole, in diff form (checkout and invoicing ~280 lines).
+  - The agent brings modules in one at a time: `name : zone [lane L] [under M] role ~ symbol`, or `name @ x,y` to override. Role is heart (where the change means something, blue-tinted card), ripple (changed because of it, light blue border) or context (unchanged, dashed grey). Wishes come from zone and lane; `solve()` nudges overlapping boxes and labels apart.
+  - The walk opens on the map: every module in view, nothing open. Each step puts one numbered chip on the box it opens (checkout carries 1 and 4). A chip click goes to its step, a box click to its first step, a context box opens its menu; `M` or the map button goes back to the map.
+  - Look: warm paper with a dot grid, white rounded cards, amber for "look here" (new box glow, current chip).
   - Links only as written: `from > to [: label]`. The label reminds a reader of the idea, naming the part the change touches: one call site, the function's name; a domain verb when it says it better; a plain use in many places, no label. Labels are bodies the solver nudges, links curves through them.
   - `open name` with the core lines: the box shows only that core; a `⤢ N lines` button opens the whole file, GitHub style, scrolled to the core (found by matching, no line numbers). A close-up frames the open box with the boxes it links to.
   - A click on a context box opens a menu inside it; `show code` opens the file on the agent's `~ symbol`.
@@ -59,16 +61,14 @@ A whiteboard beside the agent chat, where napkin drawing becomes the conversatio
 
 ## Steps
 
-- [ ] The walk opens on the map: the first step is the whole change, every place in view.
-- [ ] Click a box to go to its step.
-- [ ] One pin per change (hunk), the pins side by side on their box, in place of the count badge.
+- [ ] The user judges the navigation and the look. Open doubts: a click on the open box at step 4 jumps back to step 1 (staying put may be better); on step 1 the new checkout box shows no amber glow.
 - [ ] Mission brief: each change a red dot, a leader line out to a panel holding its short explanation; next shows where things happened and labels them. First version: every pin on the map with its title only; a click on one goes to its detail.
 - [ ] Install on a real project, OpenCode: a hand-run setup (how the project works, where the code is) writes its grammar; starting a review walk generates the page from it.
 - [ ] Route line: a faint dotted line through the chips in step order, Tube-like.
 - [ ] Crowded links, undecided whether worth it: in a crowded scene links cross each other and pass behind boxes, a short link runs through its label, links into one box fan out near-parallel.
 - [ ] Look, the user picks from proposals:
-  - Role colours stronger and more distinct, e.g. red for the real heart.
-  - A background colour so the boxes stand apart from the page; ideally a dark mode.
+  - Red for the real heart.
+  - A dark mode.
   - A label's text sits on its line with no background; the focus highlight hides the arrowhead into the focused box.
 - [ ] Miro-like navigation: drag to move around the board, zoom in and out "depending on the size of the stuff". Next/prev still moves the camera.
 - [ ] Interaction mode:
