@@ -30,7 +30,7 @@ A whiteboard beside the agent chat, where napkin drawing becomes the conversatio
      - a service handing off to another stays at the same level
      - a utility or implementation detail folds under its user, Wardley-like: folding under is the abstraction ladder
      - an isolated domain (FCIS, functional core / imperative shell): application, domain, then SPI, left to right
-  - Geography is stable but yielding: neighbours move out of the way when something is inserted.
+  - Geography is stable but yielding: neighbours move out of the way when something is inserted, and an appended step may shift what is placed, kept close enough for proprioception.
   - Genericity comes from reuse, the number of consumers, never a fixed position: supporting turns generic, then platform, as it gets reused.
 - **Spatialization memory** (part of the future skill): when a team corrects where something sits, the result is recorded, where things go, never the process or how it was reached. A correction must not come back up.
   - In doubt, ask whether the correction holds for this time or for good.
@@ -51,7 +51,7 @@ A whiteboard beside the agent chat, where napkin drawing becomes the conversatio
 - `12-layout-modes.md`: alternative layout modes the setup wizard can propose.
 - `proto/`: the whiteboard prototype (`open scratch/board-grammar/proto/index.html`; `#3` opens step 3, `#3f` its file, `#3m`/`#3c` a context box's menu/code). The page is a full-window canvas in plain SVG, styled only by CSS classes. The agent writes `scene.js`, and the page re-reads it every second. Its scene is a mock review walk: tax pulled out of checkout. `files.js` stands in for git: each file whole, in diff form (checkout and invoicing ~280 lines).
   - The agent brings modules in one at a time: `name : depth role ~ symbol`. Role is heart (where the change means something, strong blue), ripple (changed because of it, light blue) or context (unchanged, dashed grey).
-  - Links only as written, each labelled: `from > to : label`. No link without a label. A label is minimal, a verb or a few words: situational intelligence local to the change. Labels are bodies the solver nudges, links curves through them.
+  - Links only as written: `from > to : label`, the label optional. It reminds a reader of the idea, naming the part the change touches: one call site, the function's name; a domain verb when it says it better; a plain use in many places, no label. Labels are bodies the solver nudges, links curves through them.
   - `open name` with the core lines: the box shows only that core; a `⤢ N lines` button opens the whole file, GitHub style, scrolled to the core (found by matching, no line numbers).
   - A click on a context box opens a menu inside it; `show code` opens the file on the agent's `~ symbol`.
   - Code everywhere is GitHub style: syntax colours, red/green line backgrounds, the changed words of a paired -/+ line marked darker.
