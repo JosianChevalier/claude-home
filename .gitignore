@@ -35,6 +35,8 @@
 !/hooks/**
 !/plugins/
 !/plugins/*.ts
+!/plugins/private-tmpdir/
+!/plugins/private-tmpdir/index.js
 
 # Cloud sessions clone this repo as a project, not as ~/.claude: Claude Code then
 # only discovers config under .claude/. Symlinks point it back at the real folders.
