@@ -51,7 +51,7 @@ A whiteboard beside the agent chat, where napkin drawing becomes the conversatio
 - `12-layout-modes.md`: alternative layout modes the setup wizard can propose.
 - `proto/`: the whiteboard prototype (`open scratch/board-grammar/proto/index.html`; `#3` opens step 3, `#3f` its file, `#3m`/`#3c` a context box's menu/code). The page is a full-window canvas in plain SVG, styled only by CSS classes. The agent writes `scene.js`, and the page re-reads it every second. Its scene is a mock review walk: tax pulled out of checkout. `files.js` stands in for git: each file whole, in diff form (checkout and invoicing ~280 lines).
   - The agent brings modules in one at a time: `name : depth role ~ symbol`. Role is heart (where the change means something, strong blue), ripple (changed because of it, light blue) or context (unchanged, dashed grey).
-  - Links only as written, each with its sentence: `from > to : what goes along`. No link without a label.
+  - Links only as written, each labelled: `from > to : label`. No link without a label. A label is minimal, a verb or a few words: situational intelligence local to the change. Labels are bodies the solver nudges, links curves through them.
   - `open name` with the core lines: the box shows only that core; a `⤢ N lines` button opens the whole file, GitHub style, scrolled to the core (found by matching, no line numbers).
   - A click on a context box opens a menu inside it; `show code` opens the file on the agent's `~ symbol`.
   - Code everywhere is GitHub style: syntax colours, red/green line backgrounds, the changed words of a paired -/+ line marked darker.
