@@ -2,7 +2,7 @@ import assert from "node:assert/strict"
 import { test } from "node:test"
 import plugin from "./index.js"
 
-const reminder = '<system-reminder>\nFollow "extended mind" style and creative ascii visuals first\n</system-reminder>'
+const reminder = '<system-reminder>\nFollow "extended mind" style\n</system-reminder>'
 
 async function hooks() {
   const registered = {}
