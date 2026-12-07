@@ -1,4 +1,4 @@
-const reminder = '<system-reminder>\nFollow "extended mind" style and creative ascii visuals first\n</system-reminder>'
+const reminder = '<system-reminder>\nFollow "extended mind" style\n</system-reminder>'
 const promptMarker = "extended-mind.prompt"
 
 export default {
