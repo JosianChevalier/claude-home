@@ -1,0 +1,110 @@
+/* palette: plain warm paper, slate ink, one blue for the change, amber for "look here" */
+:root {
+  --paper: #f6f5f1; --card: #fff;
+  --ink: #1f2430; --ink-soft: #5c6170; --ink-faint: #a29d90;
+  --heart: #3b5bdb; --heart-tint: #eef2ff; --heart-deep: #2b44b0;
+  --ripple: #74a8f2;
+  --context: #a8a397;
+  --amber: #f2b93b; --amber-tint: rgba(250, 205, 90, .28);
+  --hover: #f4f3ee;
+  --font: system-ui, sans-serif;
+}
+
+html, body { margin: 0; height: 100%; overflow: hidden; background: var(--paper); font-family: var(--font); color: var(--ink); }
+svg { position: fixed; inset: 0; width: 100%; height: 100%; display: block; }
+
+/* zones */
+.guide-label { font: 600 16px var(--font); fill: var(--ink-faint); letter-spacing: .18em; text-transform: uppercase; }
+
+/* boxes */
+.box { fill: var(--card); stroke: var(--ink); stroke-width: 1.5; rx: 10px; filter: drop-shadow(0 3px 0 rgba(31, 36, 48, .07)); }
+.name { font: 600 20px var(--font); fill: var(--ink); text-anchor: middle; dominant-baseline: central; }
+.hl { fill: var(--amber-tint); stroke: var(--amber); stroke-width: 1.5; stroke-dasharray: 2 6; stroke-linecap: round; rx: 20px; }
+
+/* roles: heart = where the change means something, ripple = changed because of it, context = unchanged */
+.node.heart .box { stroke: var(--heart); stroke-width: 3.5; fill: var(--heart-tint); filter: drop-shadow(0 4px 0 rgba(59, 91, 219, .18)); }
+.node.heart .name { fill: var(--heart-deep); }
+.node.ripple .box { stroke: var(--ripple); stroke-width: 2.5; }
+.node.context .box { stroke: var(--context); stroke-width: 1.5; stroke-dasharray: 7 6; fill: rgba(255, 255, 255, .6); filter: none; }
+.node.context .name { fill: var(--ink-soft); font-weight: 500; }
+.node.open .box { fill: var(--card); }
+.node.open.heart .name { fill: var(--ink); }
+
+/* clicks: a closed box tints, a faded one comes forward, a chip swells */
+.node.clickable, .chip { cursor: pointer; }
+.node .code { cursor: default; }
+.node.clickable:not(.open):hover .box { fill: var(--hover); }
+.node.heart.clickable:not(.open):hover .box { fill: #e2e9ff; }
+.node.faded.clickable:hover { opacity: .6; }
+
+.chip circle { r: 13px; fill: var(--ink); stroke: var(--paper); stroke-width: 2.5; transition: r .12s, fill .12s; }
+.chip text { font: 700 14px var(--font); fill: #fff; text-anchor: middle; dominant-baseline: central; pointer-events: none; }
+.chip:hover circle { r: 15.5px; fill: var(--heart); }
+.chip.current circle { fill: var(--amber); stroke: var(--ink); stroke-width: 2; }
+.chip.current text { fill: var(--ink); }
+.chip.current:hover circle { fill: var(--amber); }
+
+/* a context box's menu, the open box's "lines" button */
+.menu rect, .more rect { fill: var(--card); stroke: #cfcabd; }
+.menu:hover rect, .more:hover rect { fill: var(--heart-tint); stroke: var(--heart); }
+.menu text, .more text { font: 13px system-ui, sans-serif; fill: var(--ink-soft); dominant-baseline: central; }
+.menu:hover text, .more:hover text { fill: var(--heart-deep); }
+.more { cursor: pointer; }
+
+/* links */
+.link { stroke: #9a958a; stroke-width: 1.4; fill: none; stroke-linecap: round; }
+#arrow path { fill: #9a958a; }
+.link-label { font: 14px system-ui, sans-serif; fill: var(--ink-soft); text-anchor: middle; dominant-baseline: central;
+  paint-order: stroke; stroke: var(--paper); stroke-width: 7px; stroke-linejoin: round; }
+
+/* code on the board, GitHub light */
+.code text { font: 15px ui-monospace, Menlo, monospace; fill: #1f2328; dominant-baseline: central; white-space: pre; }
+.code .sign.add { fill: #1a7f37; } .code .sign.del { fill: #cf222e; }
+.code .bg-add { fill: #e6ffec; } .code .bg-del { fill: #ffebe9; }
+.code .mk-add { fill: #abf2bc; } .code .mk-del { fill: #ffcecb; }
+
+/* syntax, GitHub light: on the board (fill) and in the file view (color) */
+.code .kw { fill: #cf222e; } .code .st { fill: #0a3069; } .code .nu { fill: #0550ae; }
+.code .fn { fill: #8250df; } .code .ty { fill: #953800; } .code .cm { fill: #6e7781; }
+#file-body .kw { color: #cf222e; } #file-body .st { color: #0a3069; } #file-body .nu { color: #0550ae; }
+#file-body .fn { color: #8250df; } #file-body .ty { color: #953800; } #file-body .cm { color: #6e7781; }
+#file-body tr.add .mk { background: #abf2bc; border-radius: 3px; } #file-body tr.del .mk { background: #ffcecb; border-radius: 3px; }
+
+/* nav: map apart, a solid pill while on the map */
+nav {
+  position: fixed; left: 50%; bottom: 22px; transform: translateX(-50%);
+  display: flex; align-items: center; gap: 10px;
+  padding: 8px 10px; border-radius: 16px; border: 1.5px solid var(--ink);
+  background: var(--card); box-shadow: 0 4px 0 rgba(31, 36, 48, .08);
+  font-size: 15px; user-select: none;
+}
+nav button {
+  font: 500 15px var(--font); color: var(--ink); border: 1.5px solid #cfcabd; border-radius: 10px; background: var(--card);
+  padding: 4px 12px; cursor: pointer; white-space: nowrap; display: inline-flex; align-items: center; gap: 8px;
+}
+nav button:hover:not(:disabled) { background: var(--hover); border-color: var(--ink-soft); }
+nav button:disabled { opacity: .35; cursor: default; }
+#map { margin-right: 8px; color: var(--heart-deep); border-color: var(--heart); background: var(--heart-tint); }
+#map:hover:not(:disabled) { background: #e2e9ff; border-color: var(--heart-deep); }
+#map:disabled { opacity: 1; color: #fff; background: var(--heart); border-color: var(--heart); }
+#map:disabled kbd { color: #fff; border-color: rgba(255, 255, 255, .6); }
+kbd { font: 12px system-ui, sans-serif; border: 1px solid #cfcabd; border-bottom-width: 2px; border-radius: 5px; padding: 0 5px; color: var(--ink-soft); }
+#where { min-width: 260px; max-width: 60vw; text-align: center; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-weight: 500; }
+#count { color: var(--ink-faint); margin-right: 10px; font-variant-numeric: tabular-nums; }
+
+/* the whole file, GitHub style */
+#file { position: fixed; inset: 0; background: rgba(31, 36, 48, .3); backdrop-filter: blur(2px); display: flex; align-items: center; justify-content: center; z-index: 10; }
+#file[hidden] { display: none; }
+.sheet { width: min(1000px, 88vw); height: 86vh; background: #fff; border: 1.5px solid var(--ink); border-radius: 12px; box-shadow: 0 6px 0 rgba(31, 36, 48, .12), 0 12px 40px rgba(31, 36, 48, .18); display: flex; flex-direction: column; overflow: hidden; }
+.sheet header { display: flex; align-items: center; gap: 14px; padding: 10px 14px; background: var(--paper); border-bottom: 1px solid #d8d4c8; font: 600 14px ui-monospace, Menlo, monospace; }
+#file-stat { font-weight: 400; } #file-stat .add { color: #1a7f37; } #file-stat .del { color: #cf222e; }
+#file-close { margin-left: auto; border: 0; background: none; font-size: 22px; line-height: 1; cursor: pointer; color: var(--ink-soft); border-radius: 6px; padding: 0 6px; }
+#file-close:hover { background: #e9e6dd; color: var(--ink); }
+#file-body { overflow: auto; flex: 1; }
+#file-body table { border-collapse: collapse; width: 100%; font: 12.5px/20px ui-monospace, Menlo, monospace; }
+#file-body td { padding: 0 8px; white-space: pre; vertical-align: top; }
+#file-body .num { width: 1%; text-align: right; color: #8c959f; user-select: none; }
+#file-body .mark { width: 1%; padding: 0 4px; user-select: none; }
+#file-body tr.add td { background: #e6ffec; } #file-body tr.add .num { background: #ccffd8; }
+#file-body tr.del td { background: #ffebe9; } #file-body tr.del .num { background: #ffd7d5; }
+#file-body tr.core td:first-child { box-shadow: inset 4px 0 var(--amber); }

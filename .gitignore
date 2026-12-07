@@ -76,6 +76,8 @@
 !/skills/*/**/*.md
 !/skills/*/scripts/
 !/skills/*/scripts/*.sh
+!/skills/review-walkthrough/board/
+!/skills/review-walkthrough/board/**
 
 # 3. Belt-and-suspenders: never track caches even if a rule above is loosened.
 __pycache__/
