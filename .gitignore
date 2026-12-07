@@ -37,6 +37,9 @@
 !/plugins/*.ts
 !/plugins/private-tmpdir/
 !/plugins/private-tmpdir/index.js
+!/plugins/extended-mind/
+!/plugins/extended-mind/index.js
+!/plugins/extended-mind/index.test.mjs
 
 # Cloud sessions clone this repo as a project, not as ~/.claude: Claude Code then
 # only discovers config under .claude/. Symlinks point it back at the real folders.
