@@ -14,11 +14,23 @@ A whiteboard beside the agent chat, where napkin drawing becomes the conversatio
 - **Grammar:** each project defines its own, not UML: its bounded contexts, which ones share a vertical slice, and a stable spatial layout. The project ships the rendering code. Each step, the agent writes only a few lines of *interface* (the text between agent and board), and those lines show that step and nothing else. Weaker OpenCode models have to manage this too.
 - **State:** a board section ("what is rendered now", never a log of moves) in the document the board serves: work file, study, plan, kaizen file or session notebook. A script reads the section and renders it. The board lives as long as that document does.
 - **Return channel:** a message bus (files or something else). On Claude Code, `Monitor` watches it and wakes the agent.
-- **Base map:**
-  - The vertical axis runs Wardley-like, core on top, what serves it below. The horizontal axis has no meaning.
-  - Genericity comes from reuse: the number of consumers. It is never a row, zone or position. Supporting turns generic, then platform, as it gets reused (platform emergence).
+- **Layout:** it puts the code where the team already sees it, to spare their spatial cognition. The order of authority, highest first:
+  1. The team's own picture of its project: each project and module brings its visual grammar, including how its bounded contexts relate.
+  2. The architecture sets which way the flow runs:
+     - vertical slices sit side by side, across the flow; platforms go underneath
+     - domains read Wardley-like inside one local context: core higher, supporting lower, platform under what it serves (clustering parked in `bc-clustering.work.md`)
+     - three-layer: top to bottom
+     - pipeline, ETL: left to right
+     - ACL (anti-corruption layer): follows what it translates, from one brick to the next
+     - hexagon: left to right, along the flow
+     - onion: fits whatever is local
+  3. Zoomed into one layer:
+     - peer services are parallel lanes, stacked
+     - a service handing off to another stays at the same level
+     - a utility or implementation detail folds under its user; this is the only abstraction step
+     - an isolated domain (FCIS, functional core / imperative shell): application, domain, then SPI, left to right
   - Geography is stable but yielding: neighbours move out of the way when something is inserted.
-  - "Core downtown" stays as an alternative view, still undecided.
+  - Genericity comes from reuse, the number of consumers, never a fixed position: supporting turns generic, then platform, as it gets reused.
 - **Claude Code mod facts** (demo in `/private/tmp/claude/board-demo/`, lost on restart):
   - The pane sits beside the transcript only in fullscreen rendering at ≥110 columns.
   - A `Box` takes no click. Only buttons and hotkeys do, and a hotkey shows only on a plain button.
