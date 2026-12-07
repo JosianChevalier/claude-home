@@ -40,8 +40,18 @@ A whiteboard beside the agent chat, where napkin drawing becomes the conversatio
 
 ## Steps
 
-- [ ] Walk large code in `proto/`: built (see Material), the user judges the look. Open: link labels collide and sit on row guides, a link crosses a box (step 5); folded-file option A (unfold in place on the board) untried; `ask why` on context boxes needs the return channel. The agent checks renders with headless Chrome (`--headless=new --screenshot`, `--virtual-time-budget`). ← next
-- [ ] Interaction mode, once the layout is approved: click a place on the board to point at it or validate it (sent to the agent), and a semantic zoom in and out of abstraction layers, inspired by C4 but without its fixed levels.
+- [ ] Layout logic, with the user: the user calls it one of the most important points and doesn't yet follow it. Explain today's logic first, drawn (`app.js`: `buildStates`, `assignHome`, `layout`), then redesign together. Known faults:
+  - The row labels (core / serves the core / toward infrastructure) come from row order, not meaning: tax, a heart, sits under "toward infrastructure". The user didn't understand the layers.
+  - Links cross boxes; labels sit at midpoints, collide and land on row guides (step 5).
+  - One open box makes its whole row tall.
+- [ ] Look, the user picks from proposals:
+  - Role colours stronger and more distinct, e.g. red for the real heart.
+  - A background colour so the boxes stand apart from the page; ideally a dark mode.
+- [ ] Miro-like navigation: drag to move around the board, zoom in and out "depending on the size of the stuff". Next/prev still moves the camera.
+- [ ] Interaction mode, unparked with the rest once the layout is approved:
+  - Click a place on the board to point at it or validate it, sent to the agent.
+  - `ask why` in a context box's menu: the click (module, symbol) goes on the message bus, `Monitor` wakes the agent, which answers in the chat and may rewrite `scene.js`.
+  - Semantic zoom in and out of abstraction layers, inspired by C4 but without its fixed levels.
+  - Folded file (GitHub's collapsed text, unfolded in place on the board), the user's other option, untried.
 - [ ] Take in the user's notes from the OpenCode plugin docs (panels, browser), then close the idea dump.
 - [ ] Sort `11-index.md` with the user, starting with the 20 open decisions. Bring each cluster or decision into the chat; the user doesn't open the files.
-
