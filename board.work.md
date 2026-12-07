@@ -18,7 +18,7 @@ A whiteboard beside the agent chat, where napkin drawing becomes the conversatio
   1. The team's own picture of its project: each project and module brings its visual grammar, including how its bounded contexts relate.
   2. The architecture sets which way the flow runs:
      - vertical slices sit side by side, across the flow; platforms go underneath
-     - domains read Wardley-like inside one local context: core higher, supporting lower, platform under what it serves (clustering parked in `bc-clustering.work.md`)
+     - domains read Wardley-like inside one local context: core higher, supporting lower, platform under what it serves (clustering parked in `bc-clustering.work.md`); "core downtown", core in the middle, stays an undecided alternative
      - three-layer: top to bottom
      - pipeline, ETL: left to right
      - ACL (anti-corruption layer): follows what it translates, from one brick to the next
