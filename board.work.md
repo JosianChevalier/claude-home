@@ -63,6 +63,8 @@ A whiteboard beside the agent chat, where napkin drawing becomes the conversatio
 - [ ] Click a box to go to its step.
 - [ ] One pin per change (hunk), the pins side by side on their box, in place of the count badge.
 - [ ] Mission brief: each change a red dot, a leader line out to a panel holding its short explanation; next shows where things happened and labels them. First version: every pin on the map with its title only; a click on one goes to its detail.
+- [ ] Install on a real project, OpenCode: a hand-run setup (how the project works, where the code is) writes its grammar; starting a review walk generates the page from it.
+- [ ] Route line: a faint dotted line through the chips in step order, Tube-like.
 - [ ] Crowded links, undecided whether worth it: in a crowded scene links cross each other and pass behind boxes, a short link runs through its label, links into one box fan out near-parallel.
 - [ ] Look, the user picks from proposals:
   - Role colours stronger and more distinct, e.g. red for the real heart.
