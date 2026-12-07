@@ -61,7 +61,7 @@ A whiteboard beside the agent chat, where napkin drawing becomes the conversatio
 
 ## Steps
 
-- [ ] The user judges the navigation and the look. Open doubts: a click on the open box at step 4 jumps back to step 1 (staying put may be better); on step 1 the new checkout box shows no amber glow.
+- [ ] The user judges the navigation and the look. Open doubts: the dot grid may be busy; the current step's box shows a pointer though a click on it stays put.
 - [ ] Mission brief: each change a red dot, a leader line out to a panel holding its short explanation; next shows where things happened and labels them. First version: every pin on the map with its title only; a click on one goes to its detail.
 - [ ] Install on a real project, OpenCode: a hand-run setup (how the project works, where the code is) writes its grammar; starting a review walk generates the page from it.
 - [ ] Route line: a faint dotted line through the chips in step order, Tube-like.
