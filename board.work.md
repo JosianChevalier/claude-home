@@ -18,7 +18,7 @@ A whiteboard beside the agent chat, where napkin drawing becomes the conversatio
   1. The team's own picture of its project: each project and module brings its visual grammar, including how its bounded contexts relate.
   2. The architecture sets which way the flow runs:
      - vertical slices sit side by side, across the flow; platforms go underneath
-     - domains read Wardley-like inside one local context: core higher, supporting lower, platform under what it serves (clustering parked in `bc-clustering.work.md`); "core downtown", core in the middle, stays an undecided alternative
+     - domains read Wardley-like inside one local context: core higher, supporting lower, platform under what it serves (clustering parked in `bc-clustering.work.md`); other modes in `12-layout-modes.md`
      - three-layer: top to bottom
      - pipeline, ETL: left to right
      - ACL (anti-corruption layer): follows what it translates, from one brick to the next
@@ -27,10 +27,15 @@ A whiteboard beside the agent chat, where napkin drawing becomes the conversatio
   3. Zoomed into one layer:
      - peer services are parallel lanes, stacked
      - a service handing off to another stays at the same level
-     - a utility or implementation detail folds under its user; this is the only abstraction step
+     - a utility or implementation detail folds under its user, Wardley-like: folding under is the abstraction ladder
      - an isolated domain (FCIS, functional core / imperative shell): application, domain, then SPI, left to right
   - Geography is stable but yielding: neighbours move out of the way when something is inserted.
   - Genericity comes from reuse, the number of consumers, never a fixed position: supporting turns generic, then platform, as it gets reused.
+- **Spatialization memory** (part of the future skill): when a team corrects where something sits, the result is recorded, where things go, never the process or how it was reached. A correction must not come back up.
+  - In doubt, ask whether the correction holds for this time or for good.
+  - Where it is recorded is chosen per project at setup: either inlined where relevant (the CLAUDE.md of the right folder, a README, a small dedicated file per folder), read only when relevant; or one file in the project's `.claude` directory.
+  - A project not yet set up: ask before running.
+- **Setup wizard:** installing the skill in a new project starts with a short wizard; short is essential. The team picks among the main layout decisions, each shown as visual proposals side by side ("this visual or that one?"), drawn from `12-layout-modes.md`. Further customization is offered, never imposed.
 - **Claude Code mod facts** (demo in `/private/tmp/claude/board-demo/`, lost on restart):
   - The pane sits beside the transcript only in fullscreen rendering at ≥110 columns.
   - A `Box` takes no click. Only buttons and hotkeys do, and a hotkey shows only on a plain button.
@@ -42,6 +47,7 @@ A whiteboard beside the agent chat, where napkin drawing becomes the conversatio
 - `00-brief.md`: the idea as briefed.
 - `01`–`10`: 143 brainstormed ideas, one angle per file.
 - `11-index.md`: the ideas in 10 clusters, with 20 open decisions and 2 pins. Unranked.
+- `12-layout-modes.md`: alternative layout modes the setup wizard can propose.
 - `proto/`: the whiteboard prototype (`open scratch/board-grammar/proto/index.html`; `#3` opens step 3, `#3f` its file, `#3m`/`#3c` a context box's menu/code). The page is a full-window canvas in plain SVG, styled only by CSS classes. The agent writes `scene.js`, and the page re-reads it every second. Its scene is a mock review walk: tax pulled out of checkout. `files.js` stands in for git: each file whole, in diff form (checkout and invoicing ~280 lines).
   - The agent brings modules in one at a time: `name : depth role ~ symbol`. Role is heart (where the change means something, strong blue), ripple (changed because of it, light blue) or context (unchanged, dashed grey).
   - Links only as written, each with its sentence: `from > to : what goes along`. No link without a label.
