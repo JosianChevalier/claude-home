@@ -5,10 +5,11 @@ rank: 1
 
 # review-walkthrough
 
-A review walked as a place: the chat is the console, a browser board beside it is the canvas. The skill is installable as it stands (`README.md`); everything in it past the doctrine is a first draft, unprobed.
+A review walked as a place: the chat is the console; the canvas is a browser board beside it, or drawn in the chat when no browser can be opened. The skill is installable as it stands (`README.md`); everything in it past the doctrine is a first draft, unprobed.
 
 ```
- SKILL.md     doctrine: validated          know-how: drafted, never run by an agent
+ SKILL.md     doctrine: validated          know-how: drafted, never run by an agent; a surface check sends to board.md or chat.md
+ scripts/     grab-walk.sh: the walk's private directory, made or reopened, passed on in a handover as kaizen's file
  README.md    validated text + install and board sections, new
  board/       the prototype rebuilt as small modules; a kickstart, checked on a throwaway repository only
 ```
@@ -20,25 +21,23 @@ Each one names what the draft does today.
 **The walk**
 
 1. Board and chat together. Today: with the board open the chat holds the console only, no code. Should the code stay in the chat too?
-2. The chat-drawn canvas (hexagon map, edge markers). Today: kept as the last section of SKILL.md, a fallback when there is no board. Keep it, or drop it now that the board exists? It is a quarter of the skill.
-3. What the walk reads the change against. Today: the request, from the session; else commits, pull request, ticket; else the reviewer is asked. Right order, right fallback?
-4. Depth. Today: every hunk. The two depths (regular: only where the domain's friction reaches the reviewer; deep: every hunk) are not written. Is regular the default for the demo?
-5. Wording never validated in a mock: the tags as `Glance.` / `Read it.`; a reordering or a loop-to-map is `Read it.` unless checked free of side effects; a better alternative offered as a second reading; the end of the walk as one line with the open ⚠.
-6. Placing a module. Today: three lines of base convention and a four-row table (hexagon, layers, slices, pipeline). Decided earlier: one drawn example per architecture, the same change in each; the onion is missing. Still wanted, for the board or only for the chat canvas?
+2. What the walk reads the change against. Today: the request, from the session; else commits, pull request, ticket; else the reviewer is asked. Right order, right fallback?
+3. Depth. Today: every hunk. The two depths (regular: only where the domain's friction reaches the reviewer; deep: every hunk) are not written. Is regular the default for the demo?
+4. Wording never validated in a mock: the tags as `Glance.` / `Read it.`; a reordering or a loop-to-map is `Read it.` unless checked free of side effects; a better alternative offered as a second reading; the end of the walk as one line with the open ⚠.
+5. Placing a module. Today: three lines of base convention and a four-row table (hexagon, layers, slices, pipeline). Decided earlier: one drawn example per architecture, the same change in each; the onion is missing. Still wanted, for the board or only for the chat canvas?
 
 **The board**
 
-7. Who moves the board. Today: the agent writes the stop's number in a step file and the page follows; the reviewer's own clicks and arrow keys move the board but never reach the chat. Good enough for the demo, until the return channel?
-8. When the scene is written. Today: whole, before the opening turn, because the map needs every module. It was meant as a few lines per step, for weak models. Which gives?
-9. What a module is. Today: one box, one file (`name = path`); a stop over several files opens several boxes. A file, a class, a bounded context?
-10. Where the walk's state lives. Today: a private temporary directory made by the server, lost at reboot. Earlier: a board section in the document the board serves. Which?
-11. Where a placement correction is kept (spatialization memory). Today: "in `board/grammar.js` or in SKILL.md", not chosen per project, no wizard.
-12. JavaScript with JSDoc types, no build step, no dependency: kept over TypeScript so that a clone runs with `node` alone. Keep?
-13. Dictation: "make it based on the utils that it will come" was read as "a skeleton each project adapts". Was it something else?
-14. A file's content is fetched again only when the scene changes: an edit to the code during the walk leaves the whole-file sheet stale until reload. Fetch at every poll?
-15. A wrong path in the scene shows only as a box without its `⤢` button, and a warning in the browser's console. Should the board say it on the box?
-16. Limits met, to rank: a renamed file shows as all added; a binary file is not handled; comment forms (`//`, `/*`) and the end of a declaration (braces or indent) are Kotlin-shaped beyond `board/language.js`; a bad `--base` or a folder that is no repository ends in a Node stack trace.
-17. `#3f`, `#3m`, `#3c` in the URL open a file sheet, a menu or a context box's code at load: kept from the prototype for headless screenshots. Keep?
+6. Who moves the board. Today: the agent writes the stop's number in a step file and the page follows; the reviewer's own clicks and arrow keys move the board but never reach the chat. Good enough for the demo, until the return channel?
+7. When the scene is written. Today: whole, before the opening turn, because the map needs every module. It was meant as a few lines per step, for weak models. Which gives?
+8. What a module is. Today: one box, one file (`name = path`); a stop over several files opens several boxes. A file, a class, a bounded context?
+9. Where a placement correction is kept (spatialization memory). Today: "in `board/grammar.js` or in SKILL.md", not chosen per project, no wizard.
+10. JavaScript with JSDoc types, no build step, no dependency: kept over TypeScript so that a clone runs with `node` alone. Keep?
+11. Dictation: "make it based on the utils that it will come" was read as "a skeleton each project adapts". Was it something else?
+12. A file's content is fetched again only when the scene changes: an edit to the code during the walk leaves the whole-file sheet stale until reload. Fetch at every poll?
+13. A wrong path in the scene shows only as a box without its `⤢` button, and a warning in the browser's console. Should the board say it on the box?
+14. Limits met, to rank: a renamed file shows as all added; a binary file is not handled; comment forms (`//`, `/*`) and the end of a declaration (braces or indent) are Kotlin-shaped beyond `board/language.js`; a bad `--base` or a folder that is no repository ends in a Node stack trace.
+15. `#3f`, `#3m`, `#3c` in the URL open a file sheet, a menu or a context box's code at load: kept from the prototype for headless screenshots. Keep?
 
 ## Steps
 
@@ -57,7 +56,8 @@ Each one names what the draft does today.
 - [ ] Placement beyond zones, on the same solver: rough coordinates as the agent's override, a little physics, drag-and-drop by hand. To try: the main model draws an ASCII diagram, a fast sub-agent turns it into placement.
 - [ ] Harness only: `old-claude/skills/mob-from-plan` repointed at this skill's opening turn; the mapping row in `sync-repo.work.md`; `old-claude/skills/review-walkthrough/` deleted.
 - Later: a gemba. A script rolls a die, and X% of walks show one folded area deeper, near what changed, so the reviewer stays in touch with it.
-- Later: a Claude Code mod as a second surface, a pane beside the transcript (fullscreen rendering, ≥110 columns; a `Box` takes no click, only buttons and hotkeys; `claude plugin test` catches what `validate` misses).
+- Later: a pane surface, `pane.md`. The home version's surface check becomes: a browser? the board; else Claude Code? a pane; else the chat. The pane is a Claude Code mod beside the transcript (fullscreen rendering, ≥110 columns; a `Box` takes no click, only buttons and hotkeys; `claude plugin test` catches what `validate` misses). Each project copies the skill and adapts the check to its own surfaces.
+- Later, harness-wide: a visualization as a companion file. A notebook, an ongoing work, a walk may have a visualization file beside it, not inside it, with the same life cycle: made with it, handed over with it, deleted with it. The walk's directory is the first case.
 
 ## What holds, not yet in the skill
 

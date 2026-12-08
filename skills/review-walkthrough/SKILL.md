@@ -22,23 +22,34 @@ description: "Trigger: review, walkthrough, what moved, what should I compare. N
 ## Know-how
 
 ```
- prepare, silent      the heart ─▶ the stops ─▶ their places ─▶ the route ─▶ the walk's file ─▶ the board
+ prepare, silent      the heart ─▶ the stops ─▶ their places ─▶ the route ─▶ the walk's file ─▶ the canvas
  opening turn         the map, the route, the verdict, the whole-change ⚠        then wait
  one stop per turn    the canvas: the code, where it sits · the console: what the code cannot say        then wait
  the end              every stop visited: say so
 ```
 
-The canvas is the board, a browser page beside the chat. The console is the chat. The reviewer moves through a space and feels where they are: that is what makes a change stay in their head, and every step below serves it.
+The console is the chat. The canvas shows the code in its place on the map; where it is drawn depends on the surface. The reviewer moves through a space and feels where they are: that is what makes a change stay in their head, and every step below serves it.
+
+### The surface
+
+```
+ a browser can be opened beside the chat   ─▶  board.md   the canvas is a browser page
+ otherwise                                 ─▶  chat.md    the canvas is drawn in the chat, above the console
+```
+
+- A browser can be opened: `node` is installed and the reviewer's machine has a screen (`open` on macOS; `xdg-open` with `DISPLAY` or `WAYLAND_DISPLAY` set elsewhere); not over SSH, not in a cloud session.
+- The reviewer asks for the walk in the chat: `chat.md`, browser or not.
+- Read the surface's file, in this skill's directory, before preparing: it adds its own steps to the preparation and says what the canvas shows at each turn.
 
 ### Prepare, silently
 
 All of it before the first word to the reviewer, none of it narrated.
 
-1. **Start the board.** From the repository's root, in the background:
+1. **Grab the walk's directory**:
 
-       node <this skill's directory>/board/serve.mjs --base <ref>
+       bash <this skill's directory>/scripts/grab-walk.sh
 
-   `<ref>` is what the change is compared to: `HEAD`, the default, for uncommitted work; the branch's base for a branch. It prints the page's URL and the paths of the walk's directory and of the two files you write there, the scene and the step. Open the URL in the reviewer's browser (`open`, `xdg-open`) and ask them to put it beside the chat. No `node`, no browser on their machine: Without the board, below.
+   It prints the path of a private directory, made for this walk. A walk handed over from another session: pass its directory's path, and the script reopens it.
 2. **Open the walk's file**, `walk.md` in the walk's directory: the stops, the route, each hunk with its stop, where each stop's code is (file, lines), the stops visited, the stop we came from. Read it again at every turn, update it at every move. A map rebuilt from memory drifts: places move, and the reviewer loses their bearings.
 3. **Find the heart.** It is what the request asked to change. The request is in the session when you wrote the change; otherwise in the commit messages, the pull request, the ticket. Found nowhere: ask the reviewer what the change was for, and wait. Then the ripples: for each other hunk, which change forced it.
 4. **Cut the stops.** A stop is a concept ("the order refuses to ship unpaid"), never a file or a hunk: those say where, the stop says what.
@@ -53,7 +64,7 @@ All of it before the first word to the reviewer, none of it narrated.
 6. **Mark the doubts**, each with its reason in plain words: the behaviour may differ beyond what was asked; something is left for later; a risk was taken, and what compensates it; a choice between two readings of the domain that you made alone; the change is large or carries several concerns. A smooth walk lowers the reviewer's guard: the ⚠ is where they are asked to judge, not only to understand.
 7. **Place each stop's module**: Placing a module, below.
 8. **Set the route**, and number the stops along it: 1 is the heart, marked ★; then each ripple, the one nearest the heart first, a cause always before what it forced; the closing glance stop last. Check it against the diff: a route in the order of the file paths is git's order, not yours.
-9. **Write the scene**: The board's scene, below. One step per stop, in route order, so stop 4 is step 4.
+9. **Prepare the canvas**, as the surface's file says.
 
 ### Placing a module
 
@@ -74,7 +85,7 @@ A module goes where the team already pictures it: position then carries meaning,
 
 ### Opening turn
 
-Put the board on the map (step 0). In the chat:
+The canvas shows the map, as the surface's file says. The console:
 
 ````markdown
 1. ★ **Order aggregate**: `paid: Boolean` becomes `payment: Payment?`; `ship()` refuses an unpaid order
@@ -93,14 +104,14 @@ next (n): 1 Order aggregate
 map (m)
 ````
 
-- The list is the route, one line per stop: its number, its name, what it holds. The numbers are the ones on the board.
+- The list is the route, one line per stop: its number, its name, what it holds. The numbers are the ones on the canvas.
 - Then the verdict: the whole change in one sentence, what it does, not what was edited.
 - Then every ⚠ that concerns the whole change, and every hunk that found no stop, each with the stop where it shows.
 - Then the pagination and the controls. Stop there and wait: the first stop is the reviewer's move.
 
 ### A stop
 
-Write the stop's number in the step file: the board moves there and opens the code. In the chat:
+The canvas shows the stop's code in its place, as the surface's file says. The console:
 
 ````markdown
 **Stop 4 of 5 · The repository stores the payment instead of the flag.** Read it.
@@ -131,129 +142,13 @@ map (m)
  n, next     the first stop not yet visited, in route order: after a detour, the route resumes
  a number    that stop
  b, back     the stop we came from, not the previous one on the route
- m, map      the board back on step 0, the route list again with its ✔ and ○
+ m, map      the canvas back on the map, the route list again with its ✔ and ○
  a question  answered at the current stop, the detail unfolded there; then the same controls again
 ```
 
 - The reviewer says the domain works otherwise than you assumed: correct the walk's file at once, and drop the doubts and stops this makes stale.
-- The reviewer may also move on the board by themselves (a click, the arrow keys). The chat follows only what they type.
 - Every stop visited: say so in one line, with the ⚠ still open. No summary of the walk.
 
-### The board's scene
+### Handing over mid-walk
 
-The scene is the text file the board draws from; the server printed its path. Write it whole before the opening turn: the map needs every module. Rewrite it when the walk's file changes. The step file beside it holds one number, the step the board shows: `0` is the map.
-
-Each `--- title` opens a step; the title is the stop's verdict. A step is about the module it opens: that box carries the step's number.
-
-```
- these lines add to what is already drawn
-   name : zone [lane L] [under M] [role] [~ symbol]
-                          a module, placed near its zone (board/grammar.js)
-                          lane L    its peer flow; lanes stack across the flow
-                          under M   a utility or a detail of M, just below it
-                          role      heart, ripple (changed because the heart did); none: context, unchanged
-                          ~ symbol  for context, what its "show code" opens on: Order.subtotal
-   name = path            the module's file, from the repository's root; one file per module
-   from > to [: label]    a link; the label names what of it the change touches:
-                          one call site: its name; else a verb of the domain; a plain use: no label
-   name @ x,y             a rough place in board units, overriding the zone
-   - name                 the module leaves
-
- these lines hold for their step only
-   open name              the box shows the indented lines under it, up to the first blank line;
-                          each line: a sign column (+, - or blank), a space, the code
-   @ name name            the camera frames these, the rest fades
-
- # starts a comment, outside the lines under "open"
-```
-
-```
---- The order holds a payment, and refuses to ship unpaid
-order : domain heart
-order = src/main/kotlin/shop/orders/Order.kt
-open order
-  -   val paid: Boolean,
-  +   val payment: Payment?,
-      fun ship() {
-  +     if (payment == null) return Refused.unpaid(id)
-
---- ShipOrder returns the refusal instead of shipping
-ship-order : application ripple
-ship-order = src/main/kotlin/shop/orders/ShipOrder.kt
-ship-order > order : ship
-open ship-order
-  -   order.ship()
-  +   return order.ship()
-
---- The repository stores the payment instead of the flag
-postgres : spi ripple
-postgres = src/main/kotlin/shop/orders/PostgresOrderRepository.kt
-orders-api : application ~ OrdersApi.ship
-orders-api = src/main/kotlin/shop/api/OrdersApi.kt
-orders-api > ship-order
-order > postgres : save
-open postgres
-  -     paid = row.getBoolean("paid"),
-  +     payment = row.getString("payment_id")?.let { Payment(PaymentId(it), row.getInstant("paid_at")) },
-```
-
-- The lines under `open` are the stop's core, copied from the file character for character: the board finds them in the file by matching, and the reviewer judges what was written. Cutting down to the smallest part that carries the stop is allowed; rewording is not: no renamed variable, no fixed indentation, no line joined.
-- A stop over several files opens several boxes in its step.
-- A context module is drawn only when the stop cannot be understood without it: what calls the changed code, what it calls.
-- A module is placed once, the first time it shows, and keeps its place for the whole walk.
-- After writing the scene, look at the board's map once before the opening turn (ask the reviewer when you cannot see it): a box with no `⤢` button has a wrong path.
-
-### Without the board
-
-The canvas is drawn in the chat above a `---` rule, the console under it. Everything above still holds.
-
-The opening turn, the map drawn in the architecture's shape, each stop only its number and its name:
-
-````markdown
-```
-                           ___________________________
-                          /                           \
-                         /        2  ShipOrder         \
-  3  REST API ────────▶ <              │                > ──▶  4  Postgres
-                         \        1  Order ★           /
-                          \___________________________/
-
-                               5  Renames · glance
-```
-
----
-
-1. ★ **Order aggregate**: `paid: Boolean` becomes `payment: Payment?`; `ship()` refuses an unpaid order
-…
-````
-
-A stop, the code at the centre and the neighbouring stops as markers at the edges, each in its direction on the map:
-
-````markdown
-← 2 ShipOrder · ← 3 REST API
-
-```diff
- // PostgresOrderRepository
--    paid = row.getBoolean("paid"),
-+    payment = row.getString("payment_id")?.let { Payment(PaymentId(it), row.getInstant("paid_at")) },
-```
-
-```sql
--- V42__order_payment.sql
-ALTER TABLE orders ADD COLUMN payment_id text, ADD COLUMN paid_at timestamptz;
-ALTER TABLE orders DROP COLUMN paid;
-```
-
-↙ 1 Order ★ ✔⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀▼ 5 Renames · markPaid → pay
-
----
-
-**Stop 4 of 5 · The repository stores the payment instead of the flag.** Read it.
-…
-````
-
-- The code is copied from the file, character for character, cut down to the smallest part that carries the stop. Cutting is allowed, rewording is not: no renamed variable, no fixed indentation, no comment added inside it.
-- Each piece of code in its own highlighted block, `diff` for a change, the language otherwise; the file or class named in a first comment line.
-- A marker carries the stop's number, a short name, ✔ once visited and, when it helps, why the two are linked. Left and right markers share the top or the bottom line; a marker never goes between two code blocks.
-- Markdown strips leading spaces: a marker is pushed to the right with Braille blanks (U+2800), never with spaces.
-- A blank line before each `---`: without it the line above turns into a heading.
+A walk not finished goes on in another session: the handover names the walk's directory. The next session passes it to `grab-walk.sh`, reads the surface's file, reads the walk's file, and resumes at the first stop not visited.
