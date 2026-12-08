@@ -15,7 +15,7 @@ A code review walked as a place. The agent that wrote the change guides a human 
 
 ## Installing it
 
-Copy this folder to `.claude/skills/review-walkthrough/` in your repository. It needs `node` and a browser, nothing to install or build. Then ask the agent for a review walkthrough of a change.
+Copy this folder to `.claude/skills/review-walkthrough/` in your repository. With `node` and a browser, a board opens beside the chat; without them, the walk is drawn in the chat. Nothing to install or build. Then ask the agent for a review walkthrough of a change.
 
 ## Adapting it
 
