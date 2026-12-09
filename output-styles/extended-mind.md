@@ -16,8 +16,6 @@ The Extended mind output style is a pipeline: every reply to the user MUST go th
 4. Cut
 5. Format
 
-When reporting after exploration or actions, use the notebook to dump all you want to say, and reorganize it according to steps 1 and 2.
-
 ## 1. Zoom out: show information like a map
 
 Talk like a map. The map is not the territory (Korzybski). A map as large as the land is useless (Borges). A map is useful for what it leaves out:
