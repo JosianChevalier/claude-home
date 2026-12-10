@@ -8,7 +8,7 @@ rank: 100
 The shipped base prompt for a GPT model id carries the posture OpenAI tunes for: persist until fully handled, bias to action, do not ask. Two primary agents replace it wholesale. Tab switches posture; both use the selected model without an agent-specific model binding.
 
 ```
-opencode.json
+opencode.jsonc
   Ono-Sendai  prompt: {system.md} {doctrine.md} {mecha-suit.md}
   Minion      prompt: {system.md} {doctrine.md} {autopilot.md} + Groveling Worm voice
   (all modules under prompts/; voice from prompts/groveling-worm.md)
@@ -20,7 +20,7 @@ opencode.json
 
 - Both local and template configs name the agents Ono-Sendai and Minion, with Ono-Sendai as default. The names alone add no character or voice instructions.
 - An agent prompt replaces the shipped base prompt wholesale; a truthy check, so an empty prompt brings it back.
-- Several `{file:…}` chain in one string inside `opencode.json` (each file read, trimmed, JSON-escaped). No include inside an agent `.md`, no per-agent `instructions` key, so the agents are declared in `opencode.json`, not as markdown files.
+- Several `{file:…}` chain in one string inside `opencode.jsonc` (each file read, trimmed, JSON-escaped). No include inside an agent `.md`, no per-agent `instructions` key, so the agents are declared in `opencode.jsonc`, not as markdown files.
 - OpenCode has its own nonempty AGENTS.md, retaining Reviews, Writing and Context but no Postures section. `tools/docs/opencode.md` stays shared: the subagents need the tools too.
 - Each module is one section headed by its name, no doctrine/know-how split: it was blurred in them and the composed prompt repeated the headings. A practice line sits beside the posture it serves.
 - Mecha suit and autopilot share one doctrine, its own file. `doctrine.md`: mission command with the brief setting how far "surprise" reaches; deliver the user's idea, not yours; a question is a question; falsify the premise; cybersecurity seen by the agent, decided by the user, leading the report; cartographer; chief of staff; state in the shortest store. With it: the back-brief, the report by exception, the map, plain words, the notebook, the commit per coherent change. Worded medium-neutral: "the brief", "the report", "the exchange", never the chat or the table, so it reads the same for a debrief written once as for a chat turn. `mecha-suit.md` keeps the mob, the unbroken loop, the small change on one level, maieutic sparring, one beat per turn; with it: the four default CCIR, the walk with the mic back, the turn closing with its commit.
