@@ -58,7 +58,7 @@
 !/old-claude/**
 !/settings.template.json
 !/opencode.template.json
-/opencode.json
+/opencode.jsonc
 
 !/widgets/
 !/widgets/*.py

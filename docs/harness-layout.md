@@ -19,7 +19,7 @@ Install this repository at `~/.claude` for Claude Code or `~/.config/opencode` f
 - **OpenCode only:** edit `opencode-rules/*.md`, outside Claude's rule tree.
 - **Client guidance:** root `CLAUDE.md` and `AGENTS.md` are distinct, not interchangeable.
 
-The home OpenCode `opencode.json` and its tracked template explicitly load `~/.config/opencode/rules/*.md`, `~/.config/opencode/opencode-rules/*.md`, and `~/.config/opencode/tools/docs/opencode.md`. The project adapter `.opencode/opencode.json` loads the same repository-relative paths plus `.opencode/AGENTS.md`.
+The home OpenCode `opencode.jsonc` and its tracked template explicitly load `~/.config/opencode/rules/*.md`, `~/.config/opencode/opencode-rules/*.md`, and `~/.config/opencode/tools/docs/opencode.md`. The project adapter `.opencode/opencode.jsonc` loads the same repository-relative paths plus `.opencode/AGENTS.md`.
 
 ## Project adapters
 
@@ -29,7 +29,7 @@ The home OpenCode `opencode.json` and its tracked template explicitly load `~/.c
 
 ## Configuration and tools
 
-`settings.template.json` and `opencode.template.json` are tracked starting points for local `settings.json` and `opencode.json`; the latter is untracked here. Edit templates for distributable defaults, local files for installation-specific configuration.
+`settings.template.json` and `opencode.template.json` are tracked starting points for local `settings.json` and `opencode.jsonc`; the latter is untracked here. Edit templates for distributable defaults, local files for installation-specific configuration.
 
 `tools/` holds what the agent calls, through the shared dispatcher `tools/run`; `hooks/` holds what Claude Code runs on its own events, OpenCode's counterpart being `plugins/`. OpenCode calls it through `tools/run.ts` and explicitly loads `tools/docs/opencode.md`; the Claude template's SessionStart hook invokes `~/.claude/tools/run doc claude`. See [tool loading](../tools/README.md).
 
