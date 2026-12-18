@@ -52,12 +52,16 @@
 # OpenCode uses the same project-adapter shape.
 !/.opencode/
 !/.opencode/**
+/.opencode/opencode.json
+/.opencode/opencode.jsonc
+/.opencode/local-instructions.md
 
 # Migration backlog: tracked until old-claude/ is empty (sync-repo.work.md), then the rule goes.
 !/old-claude/
 !/old-claude/**
 !/settings.template.json
 !/opencode.template.json
+/opencode.json
 /opencode.jsonc
 
 !/widgets/
