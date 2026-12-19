@@ -20,7 +20,6 @@ Each one names what the draft does today.
 
 **The walk**
 
-1. Board and chat together. Today: with the board open the chat holds the console only, no code. Should the code stay in the chat too?
 2. What the walk reads the change against. Today: the request, from the session; else commits, pull request, ticket; else the reviewer is asked. Right order, right fallback?
 3. Depth. Today: every hunk. The two depths (regular: only where the domain's friction reaches the reviewer; deep: every hunk) are not written. Is regular the default for the demo?
 4. Wording never validated in a mock: the tags as `Glance.` / `Read it.`; a reordering or a loop-to-map is `Read it.` unless checked free of side effects; a better alternative offered as a second reading; the end of the walk as one line with the open ⚠.
