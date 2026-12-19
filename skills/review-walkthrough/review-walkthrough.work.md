@@ -20,7 +20,6 @@ Each one names what the draft does today.
 
 **The walk**
 
-2. What the walk reads the change against. Today: the request, from the session; else commits, pull request, ticket; else the reviewer is asked. Right order, right fallback?
 3. Depth. Today: every hunk. The two depths (regular: only where the domain's friction reaches the reviewer; deep: every hunk) are not written. Is regular the default for the demo?
 4. Wording never validated in a mock: the tags as `Glance.` / `Read it.`; a reordering or a loop-to-map is `Read it.` unless checked free of side effects; a better alternative offered as a second reading; the end of the walk as one line with the open ⚠.
 5. Placing a module. Today: three lines of base convention and a four-row table (hexagon, layers, slices, pipeline). Decided earlier: one drawn example per architecture, the same change in each; the onion is missing. Still wanted, for the board or only for the chat canvas?
