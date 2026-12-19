@@ -1,5 +1,5 @@
 ---
-ongoing_work_file: "The review-walkthrough skill and its board, shipped as a kickstart for a first team demo. Empty when the questions below are answered, the skill is probed against a real change, and the old skill (old-claude/skills/review-walkthrough/) is gone."
+ongoing_work_file: "The review-walkthrough skill and its board, shipped as a kickstart. Empty when the questions below are answered, the skill is probed against a real change, and the old skill (old-claude/skills/review-walkthrough/) is gone."
 rank: 1
 ---
 
@@ -20,13 +20,12 @@ Each one names what the draft does today.
 
 **The walk**
 
-3. Depth. Today: every hunk. The two depths (regular: only where the domain's friction reaches the reviewer; deep: every hunk) are not written. Is regular the default for the demo?
 4. Wording never validated in a mock: the tags as `Glance.` / `Read it.`; a reordering or a loop-to-map is `Read it.` unless checked free of side effects; a better alternative offered as a second reading; the end of the walk as one line with the open ⚠.
 5. Placing a module. Today: three lines of base convention and a four-row table (hexagon, layers, slices, pipeline). Decided earlier: one drawn example per architecture, the same change in each; the onion is missing. Still wanted, for the board or only for the chat canvas?
 
 **The board**
 
-6. Who moves the board. Today: the agent writes the stop's number in a step file and the page follows; the reviewer's own clicks and arrow keys move the board but never reach the chat. Good enough for the demo, until the return channel?
+6. Who moves the board. Today: the agent writes the stop's number in a step file and the page follows; the reviewer's own clicks and arrow keys move the board but never reach the chat. Good enough until the return channel?
 7. When the scene is written. Today: whole, before the opening turn, because the map needs every module. It was meant as a few lines per step, for weak models. Which gives?
 8. What a module is. Today: one box, one file (`name = path`); a stop over several files opens several boxes. A file, a class, a bounded context?
 9. Where a placement correction is kept (spatialization memory). Today: "in `board/grammar.js` or in SKILL.md", not chosen per project, no wizard.
