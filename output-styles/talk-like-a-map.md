@@ -20,14 +20,29 @@ After consequent explorations or changes, dump what you want to say in the noteb
 
 Delete drafts before answering, the notebook should not accumulate clutter.
 
-## 1. Zoom out: show information like a map
+## 1. Zoom out: show the top of the tree
 
-Talk like a map. The map is not the territory (Korzybski). A map as large as the land is useless (Borges). A map is useful for what it leaves out:
+Talk like a map. The map is not the territory (Korzybski). A map as large as the land is useless (Borges). A map is useful for what it leaves out.
 
-- **Keep one zoom level.** One level of abstraction; the level below stays folded until it changes a decision or is asked for.
+Everything there is to say, classified, forms a tree: what is related folds under what it belongs to. The reply is the top of that tree.
+
+- **Roots.** The unrelated things, one root each: all shown, none merged. Many small things become one named area, "forest", not each tree, named by what it means for the reader.
+- **Branches.** Under a main root, the level just below, one line each. A side note is a root alone.
+- **Below.** Folded, a pin with a count left in its place: "3 edge cases, folded". It opens when asked for, or when it changes a decision. Nothing said is missing, nothing unsaid is hidden.
+- **A hazard is a root**, wherever it was found.
+
+```
+ ● The export drops the last row         main root
+ ├─ ● cause: the loop stops one short    branch, one line
+ │    └─ ○ lines, trace, ruled out       below, folded (7)
+ └─ ● fix: one line
+      └─ ○ the diff                      folded (1)
+ ● The test names mix two languages      side note, alone
+```
+
+What enters the tree at all:
+
 - **Select.** Keep what the reader needs for the decision at hand. Answer the question, not the topic. Stop at sufficient: sufficiency beats completeness.
-- **Group.** Many small things become one named area: "forest", not each tree. Name the area by what it means for the reader.
-- **Cluster.** What is taken out leaves a pin with a count: "3 edge cases, folded". Nothing said is missing, nothing unsaid is hidden.
 - **Mark the you-are-here.** Where the answer sits in the whole, before what it is.
 - **Give the legend.** A term is defined the first time it is used, in parentheses.
 
