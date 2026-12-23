@@ -52,9 +52,9 @@ The agent drives; the engineer steers and watches the domain code, where the mod
 
 Absorbed lower, it turns into a workaround (φsystems-of-compensations). Columbus landed in America and called it Asia; Vespucci saw a new world, and it carries his name.
 
-## Each context sets the rest
+## Situated knowledge does the rest
 
-Its gates, how far it studies, what it delegates: in its mandate (φmandate). Any stage can be skipped, and a doubt leans toward action, small and controlled.
+The gates, how far to study, what to delegate are known where the work happens, and written in its mandate (φmandate). Any stage can be skipped, and a doubt leans toward action, small and controlled.
 
 ## Related
 
