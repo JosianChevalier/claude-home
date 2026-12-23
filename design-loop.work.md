@@ -18,7 +18,7 @@ The whole unit of work lives on the branch `claude/zealous-ptolemy-gp5lwf`, draf
  the two loops, loosely tied to φmandate
 ```
 
-One idea per session, one file per concept: a single file for all of it was refused. All of it is contextual, the user says: no strict heuristic goes into the philosophy, and none into what is derived from it. "User" marks what they said; "agent" an inference they have not taken.
+One idea per session, one file per concept: a single file for all of it was refused. The user: the philosophy stays abstract and says so; there are gates, and each context may need to instantiate the exact heuristics and boundary conditions. "User" marks what they said; "agent" an inference they have not taken.
 
 ## 1. Philosophy
 

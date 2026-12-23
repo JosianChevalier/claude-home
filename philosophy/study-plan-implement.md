@@ -8,11 +8,11 @@ tags: [planning, probe-sense-respond, session-design, continuous-design]
 
 It runs on one increment (φbatch-slicing), cut before it enters, or on a small task settled with the agent on the spot.
 
-All of it guides and nothing gates: enabling constraints (φconstraint-types). Every stage is optional, and how far to take one depends on the context, which the engineer reads (φmetis-kairos). The bias is toward action: small, controlled, but action.
+This file is abstract on purpose. There are gates, and each context may need to instantiate its exact heuristics and boundary conditions: the mandate (φmandate) depends on many things. Every stage is optional. The bias is toward action: small, controlled, but action.
 
 ## Study
 
-Mostly strategic design: where we want to go, a way there, the boundaries of our model, and at times how something works inside it. Destination and way are intertwined: looking for small steps (φmake-the-change-easy) can shrink the increment itself. A functional prototype checks that the idea is good. A technical spike goes where the road forks: no way can be seen, or too many.
+The territory from a bird's-eye view, to identify the hazards and avoid them. It is mostly strategic design: where we want to go, a way there, the boundaries of our model, and at times how something works inside it. Destination and way are intertwined: looking for small steps (φmake-the-change-easy) can shrink the increment itself. A functional prototype checks that the idea is good. A technical spike goes where the road forks: no way can be seen, or too many.
 
 The study is worth its time while it teaches more than moving toward the destination. Settling the whole road before walking it is waterfall.
 
