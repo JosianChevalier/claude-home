@@ -13,7 +13,7 @@ tags: [sedimented-doctrine, workflow, planning, probe-sense-respond, feedback-lo
  ┌──────▶  STUDY       what to do, what could change it
  │            │  the rest is cheaper to do than to study
  │            ▼
- │  ┌───▶  PLAN        the way, in steps
+ │  ┌───▶  PLAN        the way, in small steps, each delivered
  │  │         │
  │  │         ▼
  │  │      IMPLEMENT   one step                   ◀──┐
@@ -41,13 +41,13 @@ Past that point, JUST DO IT (LaBeouf). Something will have been forgotten at tim
 
 ## Plan: a route, not a script
 
-Steps toward the destination, redrawn as the terrain shows.
+How is the change carried, adding value as early as possible and never breaking the system? The route alternates making the change easy and making the easy change (φmake-the-change-easy), in very small steps, continuous delivery assumed by default (φcontinuous-delivery). What adds value soonest goes first, and taking a risk away is sometimes the value. The route is redrawn as the terrain shows.
 
 **Why.** The work is complex (Snowden): the plan is made before the learning it is for (φplanning-is-everything). The common reading takes the plan for the decision and the implementation for its mechanical run; every question then has to be answered in the study, waterfall inside one task.
 
 ## Implement: the rest is designed on the way
 
-Each step makes the change easy, then makes the easy change (φmake-the-change-easy), and leaves the software deliverable (φcontinuous-delivery). The agent drives, the engineer steers and watches the domain code. Where the way forks, a spike on the spot.
+The agent drives, the engineer steers and watches the domain code. Where the way forks, a spike on the spot.
 
 **Why.** The domain code is where the model first shows its strain, and only someone holding the model can feel it (φcontinuous-design, φcollaborative-production).
 
