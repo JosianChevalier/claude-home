@@ -12,21 +12,20 @@ The whole unit of work lives on the branch `claude/zealous-ptolemy-gp5lwf`, draf
 ```
  1 philosophy ← here ──▶ 2 doctrine ──▶ 3 mechanisms ──▶ 4 know-how, probed
 
- study-plan-implement ──┐
+ development-loop ──────┐
    └ epistemic actions  ├──▶ defer each decision to its place
  optionality ───────────┘
  the two loops, loosely tied to φmandate
 ```
 
-One idea per session, one file per concept: a single file for all of it was refused. The user: the philosophy stays abstract and says so; there are gates, and each context may need to instantiate the exact heuristics and boundary conditions. The user's words are the source of the idea, not the wording: the agent formulates. "User" marks what they said; "agent" an inference they have not taken.
+One idea per session, one file per concept: `development-loop` prescribes, the others hold what it leans on. The user: the philosophy stays abstract and says so; there are gates, and each context may need to instantiate the exact heuristics and boundary conditions. The user's words are the source of the idea, not the wording: the agent formulates. "User" marks what they said; "agent" an inference they have not taken.
 
 ## 1. Philosophy
 
-- [ ] `study-plan-implement` as the high-level dev loop. ← next: the draft lists three stages and shows no loop; to redesign around the figure, the limit of ideation and the types of epistemic action inside it.
-  - User: the core idea is the high-level dev loop, and it sits in a wider one, their delivery diagram (Shodo): business priorities → kanban backlog → software teaming → CI/CD pipeline → production → instrumentation → business priorities. A task is 1 or 2 days, done means running in production.
-  - Agent: the dev loop is the inside of software teaming, a box the diagram leaves closed. Its returns: as expected, next step; the way is wrong, back to the plan; the destination is in question, back to the study; what the study cannot settle climbs to the priorities.
-  - User: strategic design ahead, tactical design as we go, anything downstream as we go; strategy can be challenged at any time by what the territory shows. The study often needs the boundaries of the model, and may define how something works inside it.
-  - Prior art told, not taken yet: Twin Peaks (Nuseibeh), the what and the how worked out together; satisficing (Simon), stopping at the first way that is good enough.
+- [ ] `development-loop`: the one file that prescribes the framework, each element with its why. ← next: drafted, waiting for the user's validation.
+  - User: this is doctrine sedimented into philosophy, tagged as the intermediate it is (`sedimented-doctrine`). Their delivery diagram predates agentic development: not a source for its stations.
+  - Open: `three-layer-harness` does not know this intermediate.
+  - Prior art told, not taken yet: Twin Peaks (Nuseibeh), satisficing (Simon).
 - [ ] Architecture as optionality; `sync-repo.work.md` already wants the file.
   - User: decisions pushed to the latest possible moment; behaviour validated before any technical decision, dependency inversion making it possible; the study stops at buying the optionality.
   - User: the difficult part is not finding the target but defining the path to it. `make-the-change-easy`, Finding the path, holds the path through models that are not the target, not that it is the harder part.

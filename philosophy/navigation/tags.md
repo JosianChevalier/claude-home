@@ -59,6 +59,7 @@ What each tag in `philosophy/*.md` gathers in this corpus, to choose which tag t
 | probe-sense-respond | Acting as the only way to learn; reshaping code as the cheapest probe. |
 | refactoring | Semantics-preserving moves that cost no understanding and make the change easy. |
 | reliability | Agent errors compound per decision; decision count as a design quantity. |
+| sedimented-doctrine | Doctrine settling into philosophy: what we prescribe, each element with its why. |
 | session-design | How sessions are shaped, chained and steered so variety reaches the engineer. |
 | session-state | Work state lives in a work file; the conversation is its echo. |
 | small-batches | Working in the smallest steps that still work, from commits to plans. |

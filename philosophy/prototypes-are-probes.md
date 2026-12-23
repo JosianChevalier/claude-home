@@ -18,7 +18,7 @@ What the loop leaves behind is not the prototype: kept, it becomes a published i
 
 ## Related
 
-- When to probe in a unit of work, ahead or on the road: φstudy-plan-implement.
+- When to probe in a unit of work, ahead or on the road: φdevelopment-loop.
 - Why acting is the only way to know: φplanning-is-everything.
 - Reshaping as the cheapest probe: φmake-the-change-easy.
 - The domain exposed to each next consumer only for the feedback it gives, semantics under review kept apart from decisions: φdomain-first-implementation.
