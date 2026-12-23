@@ -24,9 +24,7 @@ One idea per session, one file per concept: a single file for all of it was refu
 
 - [ ] Limit of ideation and types of epistemic action. ← next: drafted into `study-plan-implement`, limit and types both, waiting for the user's validation.
   - User: strategic design ahead, tactical design as we go, anything downstream as we go; strategy can be challenged at any time by what the territory shows.
-  - Open: the aggregate boundary, tactical by the book, yet the user places the most difficult problems there. Ahead, or as we go?
   - Prior art told, not taken yet: Twin Peaks (Nuseibeh), the what and the how worked out together; satisficing (Simon), stopping at the first way that is good enough.
-  - At landing: `prototypes-are-probes` links back to it.
 - [ ] Architecture as optionality; `sync-repo.work.md` already wants the file.
   - User: decisions pushed to the latest possible moment; behaviour validated before any technical decision, dependency inversion making it possible; the study stops at buying the optionality.
   - User: the difficult part is not finding the target but defining the path to it. `make-the-change-easy`, Finding the path, holds the path through models that are not the target, not that it is the harder part.

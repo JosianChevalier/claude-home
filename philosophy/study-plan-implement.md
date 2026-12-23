@@ -10,7 +10,7 @@ It runs on one increment (φbatch-slicing), cut before it enters, or on a small 
 
 ## Study
 
-Strategic design: where we want to go, and a way there. The two are intertwined: looking for small steps (φmake-the-change-easy) can shrink the increment itself. A functional prototype checks that the idea is good; a technical spike, that a way exists when none can be seen.
+Strategic design: where we want to go, and a way there. The two are intertwined: looking for small steps (φmake-the-change-easy) can shrink the increment itself. A functional prototype checks that the idea is good. A technical spike goes where the road forks: no way can be seen, or too many.
 
 Study only as long as it teaches more than moving toward the destination. Once we can see a way, we move. Tactical design and everything downstream of it are met on the road: settling them ahead is waterfall.
 
@@ -20,7 +20,7 @@ The way there, in steps, within the increment. It presupposes a destination, nev
 
 ## Implement
 
-Tactical design happens here, in the domain code, and the rest follows from it. A fork with no certainty gets its spike when we reach it.
+Tactical design happens here, in the domain code, and the rest follows from it. A fork met on the road is spiked there.
 
 At any time, what we see on the territory can challenge what was set ahead:
 
