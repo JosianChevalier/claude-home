@@ -35,7 +35,7 @@ The thinnest change worth something to someone, cut before the loop starts. A sm
 
 What should we do? And what would change what we do, or how we go about it: a doubt on feasibility, a hazard, a boundary of our model? Those questions shift left, each until studying it costs more than doing it, getting it wrong included: a hazard cheap to code and dear to undo shifts far left. A functional prototype answers the first, a technical spike the second (φprototypes-are-probes).
 
-Past that point, we go. Something will have been forgotten at times, and that is fine: the loop brings it back.
+Past that point, JUST DO IT (LaBeouf). Something will have been forgotten at times, and that is fine: the loop brings it back.
 
 **Why.** An early answer is worth the work it saves, less what it costs to get: value of information (Howard). Once doing is the cheaper way to learn, studying only delays it.
 

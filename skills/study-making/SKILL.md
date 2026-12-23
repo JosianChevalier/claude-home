@@ -37,7 +37,7 @@ first probe, mic back          findings, next probes  draft            distilled
 
 **Probe round.** A thread is worth a probe when being wrong would cost rework or a side step in the plan; what is clear enough is said, not checked, and a study may end in "do it this way". One thread per round. Then write as a colleague reporting back: what you found, what it closes, what you would look at next and why, and stop; the user picks. "Nothing surprising here" is a valid result; it closes a thread cheaply. A consequential assumption is surfaced in chat before it becomes a decision in the file; unconfirmed, it is an open question. The file is updated before each hand-back: chat carries the delta, the file the state.
 
-**Checkpoint.** When the user judges the picture sufficient, tighten the draft into a readable artifact and restate its key points in chat.
+**Checkpoint.** Once doing it costs less than the next probe, call it: JUST DO IT (LaBeouf), with what is left to learn on the way. When the user judges the picture sufficient, tighten the draft into a readable artifact and restate its key points in chat.
 
 **Evolve.** Follow-up questions reshape the study; the same file, distilled, never a transcript. Each turn that changes the model leaves the study resumable if the session dies now. The file is read as a map: skimmed, it shows at once the hazards, the directions open, and what the study is about; what stands out is structure, before brevity. A file that must be read to be skimmed is the process failing, not the topic being big: reshape it, and bring the understanding back into the rounds.
 
@@ -80,4 +80,4 @@ Silent guess: "study the retry mechanism", and the agent assumes the algorithm l
 
 Sharp: "Assuming you need the coupling, you mentioned refactoring this next sprint; if it is the algorithm's correctness you want argued, that is a different document, say so. Starting on coupling."
 
-Rationale: φcollaborative-production, φzoom-levels, φshape-and-substance, φsession-state-in-documents, φprototypes-are-probes, φtransmission-belt, φkairos-gates
+Rationale: φcollaborative-production, φzoom-levels, φshape-and-substance, φsession-state-in-documents, φprototypes-are-probes, φdevelopment-loop, φtransmission-belt, φkairos-gates
