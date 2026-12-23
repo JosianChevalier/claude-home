@@ -23,7 +23,7 @@ One idea per session, one file per concept: a single file for all of it was refu
 ## 1. Philosophy
 
 - [ ] Limit of ideation and types of epistemic action. ← next: drafted into `study-plan-implement`, limit and types both, waiting for the user's validation.
-  - User: strategic design ahead, tactical design as we go, anything downstream as we go; strategy can be challenged at any time by what the territory shows.
+  - User: strategic design ahead, tactical design as we go, anything downstream as we go; strategy can be challenged at any time by what the territory shows. The study dives deep enough to have the boundaries of the model.
   - Prior art told, not taken yet: Twin Peaks (Nuseibeh), the what and the how worked out together; satisficing (Simon), stopping at the first way that is good enough.
 - [ ] Architecture as optionality; `sync-repo.work.md` already wants the file.
   - User: decisions pushed to the latest possible moment; behaviour validated before any technical decision, dependency inversion making it possible; the study stops at buying the optionality.
