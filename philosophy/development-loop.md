@@ -37,13 +37,13 @@ What should we do? And what would change what we do, or how we go about it: a do
 
 Past that point, JUST DO IT (LaBeouf). Something will have been forgotten at times, and that is fine: the loop brings it back.
 
-**Why.** An early answer is worth the work it saves, less what it costs to get: value of information (Howard). Once doing is the cheaper way to learn, studying only delays it.
+**Why.** An early answer is worth the work it saves, less what it costs to get: value of information (Howard). Once doing is the cheaper way to learn, studying only delays it. A design that makes a wrong answer cheap brings that point closer (φarchitecture-as-optionality).
 
 ## Plan: a route, not a script
 
 Steps toward the destination, redrawn as the terrain shows.
 
-**Why.** The plan is made before the learning it is for (φplanning-is-everything).
+**Why.** The work is complex (Snowden): the plan is made before the learning it is for (φplanning-is-everything). The common reading takes the plan for the decision and the implementation for its mechanical run; every question then has to be answered in the study, waterfall inside one task.
 
 ## Implement: the rest is designed on the way
 

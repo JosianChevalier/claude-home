@@ -7,7 +7,7 @@ What each tag in `philosophy/*.md` gathers in this corpus, to choose which tag t
 | agentic-extreme-programming | XP practices extended to agents: mutually reinforcing, pushing one pays on all. |
 | agents | Several agents as concurrent committers sharing one trunk through worktrees. |
 | aggregates | The aggregate as consistency boundary: derived from invariants, held by structure, saved whole. |
-| architecture | Where to cut a system: by change inertia, and at model expression boundaries. |
+| architecture | Where to cut a system: by change inertia, at model expression boundaries, and where a decision should wait. |
 | artifacts | Documents in collaboration: crystallizing understood substance, carrying session state. |
 | atomic-commit | The smallest change that still works, as the floor of batch size. |
 | attractors | What sits in context pulls the next output, including across sessions. |
