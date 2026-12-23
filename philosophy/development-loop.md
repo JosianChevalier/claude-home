@@ -4,7 +4,7 @@ tags: [sedimented-doctrine, workflow, planning, probe-sense-respond, feedback-lo
 
 # The development loop
 
-**Thesis.** What we prescribe to develop software with agents, and why: every change is a bet, taken through study, plan and implementation (after Horthy), and what is learnt on the way goes back up to the level it contradicts.
+**Thesis.** How a change is developed with agents: when to stop studying, what a plan is for, what is left to the implementation, where a discovery goes. Research, plan, implement (Horthy), read as a learning loop.
 
 ```
         one increment
@@ -25,43 +25,36 @@ tags: [sedimented-doctrine, workflow, planning, probe-sense-respond, feedback-lo
  └────────────┘   the destination is in question
 ```
 
-## One increment at a time
+What enters is an increment, the thinnest change worth something to someone (φbatch-slicing), or a small task agreed on the spot.
 
-The thinnest change worth something to someone, cut before the loop starts. A small task agreed on the spot enters the same way.
+## Study: until it costs more than doing
 
-**Why.** Its worth is a hypothesis, and only its use settles it (φbatch-slicing).
+What to do, and what could change it or the way: a doubt on feasibility, a hazard, a boundary of the model. A functional prototype answers the first, a technical spike the second (φprototypes-are-probes).
 
-## Study: shift left until studying costs more than doing
+A question is studied while that costs less than doing it, getting it wrong included: value of information (Howard).
 
-What should we do? And what would change what we do, or how we go about it: a doubt on feasibility, a hazard, a boundary of our model? Those questions shift left, each until studying it costs more than doing it, getting it wrong included: a hazard cheap to code and dear to undo shifts far left. A functional prototype answers the first, a technical spike the second (φprototypes-are-probes).
+- Dear to undo: it shifts far left, however cheap to code.
+- Cheap to get wrong: JUST DO IT (LaBeouf). What was forgotten, the loop brings back.
 
-Past that point, JUST DO IT (LaBeouf). Something will have been forgotten at times, and that is fine: the loop brings it back.
+The design moves that line. A seam in the right place is an option (Baldwin & Clark): a wrong answer becomes cheap, so behaviour is validated first (φdomain-first-implementation) and the technical decision waits. Before a long study, look for that seam.
 
-**Why.** An early answer is worth the work it saves, less what it costs to get: value of information (Howard). Once doing is the cheaper way to learn, studying only delays it. A design that makes a wrong answer cheap brings that point closer (φarchitecture-as-optionality).
+## Plan: carry the change, never break the system
 
-## Plan: a route, not a script
+A route in very small steps, each making the change easy or making the easy change (φmake-the-change-easy), under continuous delivery by default (φcontinuous-delivery). Value comes as early as possible, and taking a risk away is sometimes the value. The terrain redraws the route (φplanning-is-everything).
 
-How is the change carried, adding value as early as possible and never breaking the system? The route alternates making the change easy and making the easy change (φmake-the-change-easy), in very small steps, continuous delivery assumed by default (φcontinuous-delivery). What adds value soonest goes first, and taking a risk away is sometimes the value. The route is redrawn as the terrain shows.
+## Implement: the design goes on
 
-**Why.** The work is complex (Snowden): the plan is made before the learning it is for (φplanning-is-everything). The common reading takes the plan for the decision and the implementation for its mechanical run; every question then has to be answered in the study, waterfall inside one task.
+The work is complex (Snowden), so the rest of the design is found here. A plan run mechanically is waterfall inside one task: every question has to be answered in the study.
 
-## Implement: the rest is designed on the way
+The agent drives; the engineer steers and watches the domain code, where the model first shows its strain (φcontinuous-design, φcollaborative-production). Where the way forks, a spike on the spot.
 
-The agent drives, the engineer steers and watches the domain code. Where the way forks, a spike on the spot.
+## A discovery goes up to the level it contradicts
 
-**Why.** The domain code is where the model first shows its strain, and only someone holding the model can feel it (φcontinuous-design, φcollaborative-production).
+Absorbed lower, it turns into a workaround (φsystems-of-compensations). Columbus landed in America and called it Asia; Vespucci saw a new world, and it carries his name.
 
-## What is learnt goes back up
+## Each context sets the rest
 
-As expected, the next step. The way is wrong, the plan is redrawn. The destination is in question, back to the study: an opportunity to understand before it changes anything. Columbus landed in America and called it Asia; Vespucci saw a new world, and it carries his name.
-
-**Why.** Absorbed too low, a discovery turns into a workaround, and the next step is built on it (φsystems-of-compensations).
-
-## What each context sets
-
-Which hazards are gates, how far the study goes, what is delegated: each context writes them in its mandate (φmandate). Any stage can be skipped, and a doubt leans toward action, small and controlled.
-
-**Why.** The loop holds from one context to the next; its exact heuristics do not.
+Its gates, how far it studies, what it delegates: in its mandate (φmandate). Any stage can be skipped, and a doubt leans toward action, small and controlled.
 
 ## Related
 

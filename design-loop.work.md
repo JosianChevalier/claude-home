@@ -23,11 +23,9 @@ One idea per session, one file per concept: `development-loop` prescribes, the o
 ## 1. Philosophy
 
 - [ ] `three-layer-harness` does not know doctrine sedimented into philosophy, the intermediate `development-loop` is tagged as (`sedimented-doctrine`).
-- [ ] Architecture as optionality; `sync-repo.work.md` already wants the file. ← next
-  - User: decisions pushed to the latest possible moment; behaviour validated before any technical decision, dependency inversion making it possible. The study ends where `development-loop` says, once studying costs more than doing.
-  - User: what each place of the loop looks like, and the references it ties together, is `development-loop`'s subject. This file answers how optionality is built: through model-driven design. The draft in `philosophy/architecture-as-optionality.md` has the wrong centre, a stage table; to recentre.
+- [ ] Architecture as optionality: how the option is built; `sync-repo.work.md` already wants the file. ← next
+  - User: through model-driven design. What optionality changes in the study and the plan is `development-loop`'s, a glue file pointing to the philosophy that holds each part.
   - Agent: an option is only as good as the model it is cut along. Technical decisions wait, the model's boundaries are what the study looks at.
-  - User: Horthy's stages are kept and their content changed. The plan is made for a complex system and the implementation is not a mechanical run of it; the industry mostly gets this wrong. `development-loop` holds both, not the misreading.
   - User: the difficult part is not finding the target but defining the path to it. `make-the-change-easy`, Finding the path, holds the path through models that are not the target, not that it is the harder part.
   - User: most difficult problems come from modeling, concurrency and sharding from aggregate boundaries. Held by `continuous-design`.
   - Prior art: value of information (Howard), taken by the user; real options (Baldwin & Clark), agent.
