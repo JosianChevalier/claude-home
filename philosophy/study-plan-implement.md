@@ -18,8 +18,8 @@ The way there, in steps. It presupposes a destination, never a known terrain.
 
 At each stop, where we are is compared with the plan: did what we learnt change the way, or the destination?
 
-- **Neither**: pax mongolica, the road is open, walk on.
-- **The way**: the destination stands, the plan is redrawn. Lewis and Clark sought a water route to the Pacific, met the Rockies, and crossed them on horses.
+- **Neither**: the road is open, walk on.
+- **The way**: the destination stands, the plan is redrawn.
 - **The destination**: an opportunity arises, and it has to be understood before it changes anything. Columbus landed in America and called it Asia; Vespucci saw a new world, and it carries his name.
 
 Design does not stop at the study.

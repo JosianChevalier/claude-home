@@ -22,8 +22,7 @@ One idea per session, one file per concept: a single file for all of it was refu
 
 ## 1. Philosophy
 
-- [ ] `philosophy/study-plan-implement.md`, drafted, to be validated. Open: whether the historical examples earn their place. ← next
-- [ ] Limit of ideation and types of epistemic action.
+- [ ] Limit of ideation and types of epistemic action. ← next
   - User: learning is the work (Naur). Study only until acting teaches more.
   - User: the nature of the work picks the action. What to do, modeling: spike, pretotype, prototype. How to do it: not ahead of time, just do it; at a fork between hypotheses with no certainty, spike. Two natures, the fork inside the second.
   - Agent: the limit belongs to `study-plan-implement`, the types to `prototypes-are-probes`. The user raised folding it whole into the first.
