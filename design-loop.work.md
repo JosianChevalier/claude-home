@@ -18,12 +18,12 @@ The whole unit of work lives on the branch `claude/zealous-ptolemy-gp5lwf`, draf
  the two loops, loosely tied to φmandate
 ```
 
-One idea per session, one file per concept: a single file for all of it was refused. "User" marks what they said; "agent" an inference they have not taken.
+One idea per session, one file per concept: a single file for all of it was refused. All of it is contextual, the user says: no strict heuristic goes into the philosophy, and none into what is derived from it. "User" marks what they said; "agent" an inference they have not taken.
 
 ## 1. Philosophy
 
 - [ ] Limit of ideation and types of epistemic action. ← next: drafted into `study-plan-implement`, limit and types both, waiting for the user's validation.
-  - User: strategic design ahead, tactical design as we go, anything downstream as we go; strategy can be challenged at any time by what the territory shows. The study dives deep enough to have the boundaries of the model.
+  - User: strategic design ahead, tactical design as we go, anything downstream as we go; strategy can be challenged at any time by what the territory shows. The study often needs the boundaries of the model, and may define how something works inside it.
   - Prior art told, not taken yet: Twin Peaks (Nuseibeh), the what and the how worked out together; satisficing (Simon), stopping at the first way that is good enough.
 - [ ] Architecture as optionality; `sync-repo.work.md` already wants the file.
   - User: decisions pushed to the latest possible moment; behaviour validated before any technical decision, dependency inversion making it possible; the study stops at buying the optionality.
