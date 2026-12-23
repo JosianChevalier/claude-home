@@ -23,6 +23,8 @@ One idea per session, one file per concept: a single file for all of it was refu
 ## 1. Philosophy
 
 - [ ] Limit of ideation and types of epistemic action. ← next: drafted into `study-plan-implement`, limit and types both, waiting for the user's validation.
+  - User: strategic design ahead, tactical design as we go, anything downstream as we go; strategy can be challenged at any time by what the territory shows.
+  - Open: the aggregate boundary, tactical by the book, yet the user places the most difficult problems there. Ahead, or as we go?
   - Prior art told, not taken yet: Twin Peaks (Nuseibeh), the what and the how worked out together; satisficing (Simon), stopping at the first way that is good enough.
   - At landing: `prototypes-are-probes` links back to it.
 - [ ] Architecture as optionality; `sync-repo.work.md` already wants the file.
@@ -31,7 +33,7 @@ One idea per session, one file per concept: a single file for all of it was refu
   - User: most difficult problems come from modeling, concurrency and sharding from aggregate boundaries. Held by `continuous-design`.
   - Prior art: value of information (Howard), taken by the user; real options (Baldwin & Clark), agent.
 - [ ] Deferring decisions to the right places, the consequence of the ideas above and the answer to what must be fixed.
-  - Agent: a question belongs to the step that needs its answer.
+  - Agent: a question belongs to the step that needs its answer. Strategic ahead, tactical as we go may already be the whole answer.
 - [ ] The two loops, loosely tied to `mandate`.
   - User: the design loop is always the top one, cascade control (control engineering). The user is always on the execution loop, once the mandate is clear and the execution bounded; in or on is about the design loop.
   - User: the loops are fractal, like making the change easy and making the easy change; their relative size depends on the limit of the mandate we can give. A clear mandate is enough to enter execution.
