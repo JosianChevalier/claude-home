@@ -24,15 +24,16 @@ One idea per session, one file per concept: `development-loop` prescribes, the o
 
 - [ ] `development-loop`: the one file that prescribes the framework, each element with its why. ← next: drafted, waiting for the user's validation.
   - User: this is doctrine sedimented into philosophy, tagged as the intermediate it is (`sedimented-doctrine`). Their delivery diagram predates agentic development: not a source for its stations.
+  - User: strategic ahead, tactical as we go is not true either. The study asks what to do, and what must be known first because it changes the what or the how, feasibility for one; the rest is mundane, we go, and forgetting something is fine.
   - Open: `three-layer-harness` does not know this intermediate.
-  - Prior art told, not taken yet: Twin Peaks (Nuseibeh), satisficing (Simon).
+  - Prior art told, not taken yet: Twin Peaks (Nuseibeh), satisficing (Simon), the risk-driven spiral (Boehm).
 - [ ] Architecture as optionality; `sync-repo.work.md` already wants the file.
   - User: decisions pushed to the latest possible moment; behaviour validated before any technical decision, dependency inversion making it possible; the study stops at buying the optionality.
   - User: the difficult part is not finding the target but defining the path to it. `make-the-change-easy`, Finding the path, holds the path through models that are not the target, not that it is the harder part.
   - User: most difficult problems come from modeling, concurrency and sharding from aggregate boundaries. Held by `continuous-design`.
   - Prior art: value of information (Howard), taken by the user; real options (Baldwin & Clark), agent.
 - [ ] Deferring decisions to the right places, the consequence of the ideas above and the answer to what must be fixed.
-  - Agent: a question belongs to the step that needs its answer. Strategic ahead, tactical as we go may already be the whole answer.
+  - Agent: a question belongs to the step that needs its answer. `development-loop`, Study, may already be the whole answer: only what could change the work is asked ahead.
 - [ ] The two loops, loosely tied to `mandate`.
   - User: the design loop is always the top one, cascade control (control engineering). The user is always on the execution loop, once the mandate is clear and the execution bounded; in or on is about the design loop.
   - User: the loops are fractal, like making the change easy and making the easy change; their relative size depends on the limit of the mandate we can give. A clear mandate is enough to enter execution.

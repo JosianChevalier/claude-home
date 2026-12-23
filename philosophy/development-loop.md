@@ -10,13 +10,13 @@ tags: [sedimented-doctrine, workflow, planning, probe-sense-respond, feedback-lo
         one increment
               │
               ▼
- ┌──────▶  STUDY       strategic design: where to, a way there
- │            │  a way can be seen
+ ┌──────▶  STUDY       what to do, what could change it
+ │            │  the rest is mundane: go
  │            ▼
  │  ┌───▶  PLAN        the way, in steps
  │  │         │
  │  │         ▼
- │  │      IMPLEMENT   one step, tactical design  ◀──┐
+ │  │      IMPLEMENT   one step                  ◀──┐
  │  │         │                                      │
  │  │         ▼                                      │
  │  │      what did it teach?                        │
@@ -31,11 +31,13 @@ The thinnest change worth something to someone, cut before the loop starts. A sm
 
 **Why.** Its worth is a hypothesis, and only its use settles it (φbatch-slicing).
 
-## Study: strategic design ahead
+## Study: what could change the work
 
-The terrain from above: the destination, the hazards, the boundaries of our model, a way through. The study goes inside the model where something there has to be defined first. A functional prototype tests whether the destination is worth reaching; a technical spike explores a fork, where no way shows or too many do (φprototypes-are-probes).
+What should we do? And what do we need to know first, because the answer would change what we do or how we go about it: a doubt on feasibility, a hazard, a boundary of our model? A functional prototype answers the first, a technical spike the second (φprototypes-are-probes).
 
-**Why.** Every later step inherits a wrong destination or a wrong boundary. **Why no more.** Past the point where moving teaches more than studying, the study decides without the code that would have informed it: waterfall.
+The rest is mundane, or unlikely to cause trouble: we go. Something will have been forgotten at times, and that is fine: the loop brings it back.
+
+**Why.** Knowing ahead is worth what it can change: value of information (Howard). Studying the rest delays the code that would have taught it.
 
 ## Plan: a route, not a script
 
@@ -43,9 +45,9 @@ Steps toward the destination, redrawn as the terrain shows.
 
 **Why.** The plan is made before the learning it is for (φplanning-is-everything).
 
-## Implement: tactical design on the way
+## Implement: the rest is designed on the way
 
-Each step makes the change easy, then makes the easy change (φmake-the-change-easy), and leaves the software deliverable (φcontinuous-delivery). The agent drives, the engineer steers and watches the domain code. A fork found on the way is spiked on the spot.
+Each step makes the change easy, then makes the easy change (φmake-the-change-easy), and leaves the software deliverable (φcontinuous-delivery). The agent drives, the engineer steers and watches the domain code. Where the way forks, a spike on the spot.
 
 **Why.** The domain code is where the model first shows its strain, and only someone holding the model can feel it (φcontinuous-design, φcollaborative-production).
 
