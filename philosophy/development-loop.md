@@ -16,7 +16,7 @@ tags: [sedimented-doctrine, workflow, planning, probe-sense-respond, feedback-lo
  │  ┌───▶  PLAN        the way, in steps
  │  │         │
  │  │         ▼
- │  │      IMPLEMENT   one step                  ◀──┐
+ │  │      IMPLEMENT   one step                   ◀──┐
  │  │         │                                      │
  │  │         ▼                                      │
  │  │      what did it teach?                        │
