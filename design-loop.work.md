@@ -42,5 +42,5 @@ One idea per session, one file per concept: `development-loop` prescribes, the o
 ## 2 to 4
 
 - [ ] Doctrine, derived once the philosophy is validated.
-- [ ] Mechanisms. No live planning skill, `write-plan` is still in `old-claude/`; agent's hypothesis: with nowhere to put later questions, the study absorbs them. `study-making` stops when a probe costs more than it saves, to compare with the limit above.
+- [ ] Mechanisms. No live planning skill, `write-plan` is still in `old-claude/`; agent's hypothesis: with nowhere to put later questions, the study absorbs them. `study-making` calls the end of a study once doing costs less than the next probe; still to probe on a real session.
 - [ ] Know-how, probed on: a clear mandate with ordinary uncertainty; an unresolved model choice; a fork needing evidence; a technical choice that can wait; an observation that breaks the mandate.
