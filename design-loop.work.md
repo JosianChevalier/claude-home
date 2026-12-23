@@ -22,10 +22,9 @@ One idea per session, one file per concept: a single file for all of it was refu
 
 ## 1. Philosophy
 
-- [ ] Limit of ideation and types of epistemic action. ← next
-  - User: learning is the work (Naur). Study only until acting teaches more.
-  - User: the nature of the work picks the action. What to do, modeling: spike, pretotype, prototype. How to do it: not ahead of time, just do it; at a fork between hypotheses with no certainty, spike. Two natures, the fork inside the second.
-  - Agent: the limit belongs to `study-plan-implement`, the types to `prototypes-are-probes`. The user raised folding it whole into the first.
+- [ ] Limit of ideation and types of epistemic action. ← next: drafted into `study-plan-implement`, limit and types both, waiting for the user's validation.
+  - Prior art told, not taken yet: Twin Peaks (Nuseibeh), the what and the how worked out together; satisficing (Simon), stopping at the first way that is good enough.
+  - At landing: `prototypes-are-probes` links back to it.
 - [ ] Architecture as optionality; `sync-repo.work.md` already wants the file.
   - User: decisions pushed to the latest possible moment; behaviour validated before any technical decision, dependency inversion making it possible; the study stops at buying the optionality.
   - User: the difficult part is not finding the target but defining the path to it. `make-the-change-easy`, Finding the path, holds the path through models that are not the target, not that it is the harder part.
@@ -36,6 +35,8 @@ One idea per session, one file per concept: a single file for all of it was refu
 - [ ] The two loops, loosely tied to `mandate`.
   - User: the design loop is always the top one, cascade control (control engineering). The user is always on the execution loop, once the mandate is clear and the execution bounded; in or on is about the design loop.
   - User: the loops are fractal, like making the change easy and making the easy change; their relative size depends on the limit of the mandate we can give. A clear mandate is enough to enter execution.
+  - User: the what and the how are fractal. A roadmap points to a distant dreamt future, a feature or large change to a capability, broken down into increments that each add a functional capability. All this is outside the agentic loop; one unit of work a stakeholder cares about, a card on the kanban board, enters it.
+  - Agent: `batch-slicing` holds the increment and its steps, nothing above.
   - User: domain code falls on either side; the heuristic is that it needs clear expressions of the model.
   - Agent: `mandate` uses "in the loop" as a mode per task; its wording would follow. In cascade control the inner loop never contests its target, here model tensions climb.
   - Not Argyris' double loop, nor a loop that improves the workflows: both readings were refused.
