@@ -4,7 +4,7 @@ tags: [sedimented-doctrine, workflow, planning, probe-sense-respond, feedback-lo
 
 # The development loop
 
-**Thesis.** How a change is developed with agents: when to stop studying, what a plan is for, what is left to the implementation, where a discovery goes. Research, plan, implement (Horthy), read as a learning loop.
+**Thesis.** The backbone of development with agents, from an increment to its delivery: study, plan, implement (after Horthy), what is learnt going back up. The other practices attach to it.
 
 ```
         one increment
