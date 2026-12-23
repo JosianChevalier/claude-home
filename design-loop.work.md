@@ -24,7 +24,8 @@ One idea per session, one file per concept: `development-loop` prescribes, the o
 
 - [ ] `three-layer-harness` does not know doctrine sedimented into philosophy, the intermediate `development-loop` is tagged as (`sedimented-doctrine`).
 - [ ] Architecture as optionality; `sync-repo.work.md` already wants the file. ← next
-  - User: decisions pushed to the latest possible moment; behaviour validated before any technical decision, dependency inversion making it possible; the study stops at buying the optionality.
+  - User: decisions pushed to the latest possible moment; behaviour validated before any technical decision, dependency inversion making it possible. The study ends where `development-loop` says, once studying costs more than doing.
+  - User: the file tells the harness which references to believe in; it needs nothing of the user's own.
   - User: the difficult part is not finding the target but defining the path to it. `make-the-change-easy`, Finding the path, holds the path through models that are not the target, not that it is the harder part.
   - User: most difficult problems come from modeling, concurrency and sharding from aggregate boundaries. Held by `continuous-design`.
   - Prior art: value of information (Howard), taken by the user; real options (Baldwin & Clark), agent.
