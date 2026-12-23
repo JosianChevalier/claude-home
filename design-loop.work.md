@@ -25,6 +25,8 @@ One idea per session, one file per concept: `development-loop` prescribes, the o
 - [ ] `development-loop`: the one file that prescribes the framework, each element with its why. ← next: drafted, waiting for the user's validation.
   - User: this is doctrine sedimented into philosophy, tagged as the intermediate it is (`sedimented-doctrine`). Their delivery diagram predates agentic development: not a source for its stations.
   - User: strategic ahead, tactical as we go is not true either. The study asks what to do, and what must be known first because it changes the what or the how, feasibility for one; the rest is mundane, we go, and forgetting something is fine.
+  - User, the heuristic: shift left until studying it costs more than doing it.
+  - Open: does the cost of doing count the cost of getting it wrong? A hazard is cheap to do and dear to undo.
   - Open: `three-layer-harness` does not know this intermediate.
   - Prior art told, not taken yet: Twin Peaks (Nuseibeh), satisficing (Simon), the risk-driven spiral (Boehm).
 - [ ] Architecture as optionality; `sync-repo.work.md` already wants the file.

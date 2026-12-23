@@ -11,7 +11,7 @@ tags: [sedimented-doctrine, workflow, planning, probe-sense-respond, feedback-lo
               │
               ▼
  ┌──────▶  STUDY       what to do, what could change it
- │            │  the rest is mundane: go
+ │            │  the rest is cheaper to do than to study
  │            ▼
  │  ┌───▶  PLAN        the way, in steps
  │  │         │
@@ -31,13 +31,13 @@ The thinnest change worth something to someone, cut before the loop starts. A sm
 
 **Why.** Its worth is a hypothesis, and only its use settles it (φbatch-slicing).
 
-## Study: what could change the work
+## Study: shift left until studying costs more than doing
 
-What should we do? And what do we need to know first, because the answer would change what we do or how we go about it: a doubt on feasibility, a hazard, a boundary of our model? A functional prototype answers the first, a technical spike the second (φprototypes-are-probes).
+What should we do? And what would change what we do, or how we go about it: a doubt on feasibility, a hazard, a boundary of our model? Those questions shift left, each until studying it costs more than doing it. A functional prototype answers the first, a technical spike the second (φprototypes-are-probes).
 
-The rest is mundane, or unlikely to cause trouble: we go. Something will have been forgotten at times, and that is fine: the loop brings it back.
+Past that point, we go. Something will have been forgotten at times, and that is fine: the loop brings it back.
 
-**Why.** Knowing ahead is worth what it can change: value of information (Howard). Studying the rest delays the code that would have taught it.
+**Why.** An early answer is worth the work it saves, less what it costs to get: value of information (Howard). Once doing is the cheaper way to learn, studying only delays it.
 
 ## Plan: a route, not a script
 
