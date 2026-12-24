@@ -1,20 +1,18 @@
 ---
-tags: [ddd, feedback-loops, hexagonal-architecture]
+tags: [ddd, feedback-loops, hexagonal-architecture, constraints]
 ---
 
 # Domain-first implementation
 
-**Thesis.** Driving from the domain, the engineer is the domain's first consumer; every exposure after that is chosen for the feedback it gives, and dependency inversion is what makes the exposure a choice.
+**Thesis.** What is built first sets the dispositions of what comes after, so the model comes first, constrained by nothing else; every exposure after that is a choice, taken for the feedback it gives.
 
-Driving from the domain (DDD), the first feedback an engineer gets is the domain expressed: whether the model holds with conceptual integrity or shows tensions (φmodel-phenomenology). The domain's first consumer is the engineer, at once. Its tests, written as the domain asks for them (TDD, Cooper's reading: at the use-case boundary), bring the fake driven adapters with them: domain and fakes grow entangled.
+The model is the enabling constraint of the software (Snowden, φcontinuous-design): what the software tends to become, as much as how it behaves, follows from it. Anything decided before the model constrains the model the same way, by accident. So it is built first, and dependency inversion (hexagonal architecture) keeps the rest out: the domain does not know which adapter drives it, which makes each exposure a choice. Its tests, written as the domain asks for them (TDD, Cooper's reading: at the use-case boundary), bring the fake driven adapters with them: domain and fakes grow entangled. A whole project can run as a CLI with no database until its algorithms are validated.
 
-From there each step exposes the domain to the next consumer that can answer a question, and no further:
+Driving from the domain (DDD), the engineer is its first consumer, at once: the first feedback is the domain expressed, whether the model holds with conceptual integrity or shows tensions (φmodel-phenomenology). From there each step exposes the domain to the next consumer that can answer a question, and no further:
 
 1. **Domain and fakes.** Consumer: the engineer. Answers whether the model holds.
 2. **Dark path.** An undocumented endpoint, a path open to chosen users. Consumer: us, chosen users. Answers whether it runs where it lives.
 3. **End-user consumable**, when useful: a front for stakeholders, an API for another team to test their flow, a CLI. Consumer: stakeholders, another team. Answers whether the behavior is right.
 4. **The rest plugged.** Consumer: everyone.
 
-A whole project can run as a CLI with no database until its algorithms are validated. Hexagonal architecture, dependency inversion, is what makes each exposure a choice: the domain does not know which adapter drives it. The outer loops, from deployment to the domain: φfeedback-loops.
-
-Releasability, the live path and the keystone: φcontinuous-delivery.
+The outer loops, from deployment to the domain: φfeedback-loops. Releasability, the live path and the keystone: φcontinuous-delivery.

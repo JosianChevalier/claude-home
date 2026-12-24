@@ -23,14 +23,11 @@ One idea per session, one file per concept: `development-loop` prescribes, the o
 ## 1. Philosophy
 
 - [ ] `three-layer-harness` does not know doctrine sedimented into philosophy, the intermediate `development-loop` is tagged as (`sedimented-doctrine`).
-- [ ] Architecture as optionality: how the option is built; `sync-repo.work.md` already wants the file. ← next
-  - User: through model-driven design. What optionality changes in the study and the plan is `development-loop`'s, a glue file pointing to the philosophy that holds each part.
-  - User: the model is the part that constrains the long-term evolution and the behaviour, an enabling constraint once in place. Nothing else may constrain it by accident: the options on the rest are for that, and it is worked first. Same rationale as BAPO (Bosch), which does not enter directly: what is put first sets the dispositions of the rest, tendencies as an enabling constraint gives them, so the important goes first. Its home is `domain-first-implementation`, no file of its own.
-  - Agent, not taken: tests constrain too, from outside and with holes (`continuous-design`); the mechanism of the accident is contamination (`model-expressions`) and weight (`change-inertia`).
-  - Open, user: the price of an option, not looked at yet. No file holds it.
+- [ ] The cost of an option: no file holds it, not looked at yet. ← next
+  - Held: why the model comes first and how the rest stays open, `domain-first-implementation`; what that changes in a study, `development-loop`.
+  - Agent, not taken: tests constrain too, from outside and with holes (`continuous-design`); a technical choice made first leaks into the model (contamination, `model-expressions`) and weighs on it (`change-inertia`).
   - User: the difficult part is not finding the target but defining the path to it. `make-the-change-easy`, Finding the path, holds the path through models that are not the target, not that it is the harder part.
-  - User: most difficult problems come from modeling, concurrency and sharding from aggregate boundaries. Held by `continuous-design`.
-  - Prior art: value of information (Howard), taken by the user; real options (Baldwin & Clark), agent.
+  - Prior art: value of information (Howard), taken by the user; real options (Baldwin & Clark), agent. BAPO (Bosch) shares the rationale of the model first and stays out of the files.
 - [ ] Deferring decisions to the right places, the consequence of the ideas above and the answer to what must be fixed.
   - Agent: a question belongs to the step that needs its answer. `development-loop`, Study, may already be the whole answer: only what could change the work is asked ahead.
 - [ ] The two loops, loosely tied to `mandate`.
