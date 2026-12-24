@@ -25,8 +25,8 @@ One idea per session, one file per concept: `development-loop` prescribes, the o
 - [ ] `three-layer-harness` does not know doctrine sedimented into philosophy, the intermediate `development-loop` is tagged as (`sedimented-doctrine`).
 - [ ] Architecture as optionality: how the option is built; `sync-repo.work.md` already wants the file. ← next
   - User: through model-driven design. What optionality changes in the study and the plan is `development-loop`'s, a glue file pointing to the philosophy that holds each part.
-  - User: the model does not buy the option. It is what constrains the whole, so the options are bought on the rest and the model is worked first. Its home is `domain-first-implementation`, no file of its own.
-  - Open, user: that sentence is not exactly true as said; to refine against `continuous-design`, where tests constrain too, from outside and with holes.
+  - User: the model is the part that constrains the long-term evolution and the behaviour, an enabling constraint once in place. Nothing else may constrain it by accident: the options on the rest are for that, and it is worked first. Pin: BAPO (Bosch), each level derived from the one before, never the reverse. Its home is `domain-first-implementation`, no file of its own.
+  - Agent, not taken: tests constrain too, from outside and with holes (`continuous-design`); the mechanism of the accident is contamination (`model-expressions`) and weight (`change-inertia`).
   - Open, user: the price of an option, not looked at yet. No file holds it.
   - User: the difficult part is not finding the target but defining the path to it. `make-the-change-easy`, Finding the path, holds the path through models that are not the target, not that it is the harder part.
   - User: most difficult problems come from modeling, concurrency and sharding from aggregate boundaries. Held by `continuous-design`.
