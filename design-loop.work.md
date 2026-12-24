@@ -25,13 +25,8 @@ One idea per session, one file per concept: `development-loop` prescribes, the o
 - [ ] `three-layer-harness` does not know doctrine sedimented into philosophy, the intermediate `development-loop` is tagged as (`sedimented-doctrine`).
 - [ ] Architecture as optionality: how the option is built; `sync-repo.work.md` already wants the file. ← next
   - User: through model-driven design. What optionality changes in the study and the plan is `development-loop`'s, a glue file pointing to the philosophy that holds each part.
-  - Agent: an option is only as good as the model it is cut along. Technical decisions wait, the model's boundaries are what the study looks at.
-  - Open, user: a file of its own, or already told by the model-driven files? To settle by reading them.
-    - `change-inertia`, Seams: where to cut so the light part moves alone; the database against the domain model is one of its rows.
-    - `domain-first-implementation`: domain and fakes first, dependency inversion makes each exposure a choice.
-    - `continuous-design`: persistence and concurrency trouble comes from boundaries left undefined.
-    - `aggregates`, `model-expressions`: how the boundaries themselves are found.
-    - No file is about model-driven design itself; the `clean-code-*` skills name it in one line.
+  - User: the model does not buy the option. It is what constrains the whole, so the options are bought on the rest and the model is worked first. Its home is `domain-first-implementation`, no file of its own.
+  - Open, user: that sentence is not exactly true as said; to refine against `continuous-design`, where tests constrain too, from outside and with holes.
   - Open, user: the price of an option, not looked at yet. No file holds it.
   - User: the difficult part is not finding the target but defining the path to it. `make-the-change-easy`, Finding the path, holds the path through models that are not the target, not that it is the harder part.
   - User: most difficult problems come from modeling, concurrency and sharding from aggregate boundaries. Held by `continuous-design`.
