@@ -64,7 +64,8 @@ What it buys, an agent included:
 - **That rule is a heuristic too.** Some concurrency and race-condition edges are hard to test and easy to guard against: not all get a test. The same goes for much defensive code. The root is elsewhere: make the invalid state or flow unrepresentable. With the right aggregate boundaries, saving, propagation and sagas get simple and such cases get rare: they are model tensions, prevented by larger-scale design. A system that has them is sometimes to be lived with, which does not mean testing them.
 - **Testable by design.** Untestable design is a big issue of its own.
 - **Emergence, told from where it comes: testability.** Asking what can be tested forces asking what can be observed: the direct outputs, the returns, and the indirect outputs (Meszaros), what the unit does to a dependency doing input and output. "Side effect" is too wide: it says a function is impure, not what to expect. These define the collaborators and how the calls to them are orchestrated, upstream; with that edge fixed, the classes inside are more prone to emerge naturally. It mattered less than said before agents and matters less now, though it can help.
-- **Where Freeman & Pryce go too far.** Same engine, pushed into mockism: collaborators defined as levels of abstraction, with spies, so that what should be a direct output is turned into an indirect one only to have a collaborator.
+- **Where Freeman & Pryce go too far.** Same engine, pushed into mockism: collaborators defined as levels of abstraction, with spies, so that what should be a direct output is turned into an indirect one only to have a collaborator. Named, they are named as the excessive case. The line between mockist and not: a collaborator is one of indirect output.
+- A pejorative for mockism, to pick, all from the weights and unverified: over-mocking, the plain one; Overspecified Software, cause of the Fragile Test smell (Meszaros); the Mockery (Carr, TDD anti-patterns); change-detector test (Google Testing Blog).
 - **The main one: the process itself yields reliable tests everywhere.** Each was seen to break. And with the unit as a unit of behaviour and the test first, everything is made testable and tested at the right boundary, without the mockism that tests at the wrong place and blocks the system from evolving.
 
 Practices and cognitive load:
@@ -109,10 +110,12 @@ The user's post from before agents coded effectively, a source to check against 
 - Application descends, top-down, since the philosophy produces the doctrine and the doctrine the know-how: does it touch the philosophy; then the doctrine, in a new bounded context or an existing one; then the know-how, updated accordingly.
 - The skill is codified into those steps, with the consolidation at the end.
 
-## Open questions, one per round
+## Open questions, placed once the content is in
+
+Where a thing lives is asked last: the content is gathered first, then mapped and remapped whole.
 
 1. Which file is drafted first. Candidate: testing, since file 5 and kaizen's consolidation rest on it.
-2. Where the claim and the philosophy-as-exploration paragraph live: file 2, or a sixth file the five hang from.
+2. Where the claim and the philosophy-as-exploration paragraph live: file 2, or a sixth file the five hang from. The sixth file makes sense to the user, not decided.
 3. Always-on rules sit in every agent's context: are they a context every other depends on, or outside the contexts?
 4. The harness elements (rule, skill, agent, tool) as the tactical building blocks, the place `philosophy/harness-elements.md` takes in this reading.
 5. `philosophy/three-layer-harness.md` defines the layers by pace of change: does it take the problem space and solution space reading, or only point here?
