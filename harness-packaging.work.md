@@ -9,4 +9,4 @@ Not started; how to do it is unknown. The reading it follows from is in `harness
 
 - Today the harness is laid out by kind of file: `skills/`, `rules/`, `agents/`, as the old frameworks put all models in one folder and all services in another. Wanted: a screaming architecture (Martin), one package per bounded context.
 - Packages depend on each other: session design holds handover and its tooling; kaizen builds on session design.
-- Plugins are one candidate mechanism, untested.
+- Plugins are one candidate mechanism, untested. From a web scout, to verify with `claude-code-guide`: Claude Code plugins declare a `dependencies` array in `.claude-plugin/plugin.json`, with version constraints and name-only bundle plugins. Microsoft APM (github.com/microsoft/apm) resolves transitive dependencies over skills, rules and agents with a lockfile. Böckeler warns that bundles drift from their upstream.

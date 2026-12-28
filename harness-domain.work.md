@@ -19,7 +19,18 @@ Session flow: `writing-philosophy`. Current step: **the draft below is shown to 
 
 ## After the file stands
 
-- Prior art told to the user: Evans, Vernon, Brooks, Martin, Cooper, and what the web scout found.
+- Prior art, from a web scout, unverified beyond its report; the user picks the ones to hear more of:
+  - Böckeler, "Harness engineering for coding agent users" (martinfowler.com, Apr 2026): guides and sensors, "harness templates" bundled by service topology; asks how a harness stays coherent as it grows, without answering.
+  - Heimeshoff, "The Agentic Developer Masterclass" (ddd.academy): the business domain's bounded contexts scope the agents; the harness is not itself modelled.
+  - Russ Miles, "Domain Driven Agent Design" (Oct 2025): one agent, one bounded context, which this file rejects.
+  - Nonnenmacher, "Your agent skill is not an anti-corruption layer" (Thoughtworks, Jun 2026): context-mapping patterns on skills and MCP, for upstream integration.
+  - Mullen & Gunderman, "The Anatomy of Harness Engineering" (Google, Sep 2026): end-to-end benchmarks and micro behavioural evals; no level for a group of elements.
+  - Skill evals at element level only: Anthropic skill-creator (Mar 2026), OpenAI "Testing Agent Skills Systematically with Evals", Schmid (Mar 2026).
+  - Yan et al., "One Skill Too Many" (arXiv 2610.11647): a co-installed similar skill takes about one run in five while the task still passes; weakens an element tested alone and a workflow scored on completion, supports the context level.
+  - SkillJuror (arXiv 2606.11543): how skills are organised changes behaviour at fixed content; why the context level is blind to the split.
+  - Cautions: the loss between skills is mostly routing to a near-duplicate, not contradiction; one merged file can beat two skills (arXiv 2610.25064); a pass rate is a product decision (Husain).
+  - Found nowhere: the harness as its own solution space with the philosophy as problem space; a context designed whole and read in parts by several agents; the compatibility rule; a test level whose unit is the bounded context; Cooper's unit of behaviour applied to a prompt or skill.
+  - From the weights: Evans, Vernon, Brooks, Martin (screaming architecture), Cooper.
 - Neighbours to repoint: `three-layer-harness`, `level-design`, `harness-elements`, `harness-shape`, `kaizen`, `fractal-bounded-contexts`; they are cited by the skills `kaizen`, `writing-philosophy`, `strategic-design`, `decision-records` and the rules `documents`, `session-design`.
 - Landing chores of `writing-philosophy`: tags, index, φ links resolve.
 - Packaging is another work: `harness-packaging.work.md`.
