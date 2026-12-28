@@ -27,7 +27,9 @@ The philosophy carries no boundaries, only a disposition for them. It is the exp
 
 Why first: the whole flow rests on the ability to test it, so the testing skills, the code-writing skills and the process all build on it; and it is the core of the exaptation of craft practices to harness development.
 
-No home in `philosophy/` today, four scattered lines (`continuous-design`, `domain-first-implementation`, `feedback-loops`, `atomic-commit`). Sources: `old-claude/skills/test/`, `old-claude/rules/test-types.md`, `~/Projects/kickstart-harness/skills/testing/SKILL.md`. Held so far, from the user:
+No home in `philosophy/` today, four scattered lines (`continuous-design`, `domain-first-implementation`, `feedback-loops`, `atomic-commit`). Sources: `old-claude/skills/test/`, `old-claude/rules/test-types.md`, `~/Projects/kickstart-harness/skills/testing/SKILL.md`. Two files: the craft doctrine in a testing file with no harness in it (unit of behaviour, two kinds of tests, consolidation, loose levels); its exaptation in file 5 (the probe, what decides it stays, kaizen's consolidation, the three scopes).
+
+Held so far, from the user:
 
 - The unit is a unit of behaviour: the test hits a use case or a port and replaces only the driven side; several elements may be integrated inside it.
 - Test-driven development writes two kinds of tests, acceptance tests apart. One sits at the boundary of the behaviour. The other guides the inside of a flow, an arbitrarily small sub-part cut to manage the internals when they are tricky: cheaper than rerunning something bigger, and it lets the thing be built progressively.
@@ -55,8 +57,7 @@ No home in `philosophy/` today, four scattered lines (`continuous-design`, `doma
 3. Always-on rules sit in every agent's context: are they a context every other depends on, or outside the contexts?
 4. The harness elements (rule, skill, agent, tool) as the tactical building blocks, the place `philosophy/harness-elements.md` takes in this reading.
 5. `philosophy/three-layer-harness.md` defines the layers by pace of change: does it take the problem space and solution space reading, or only point here?
-6. The five files' names.
-7. How many files the testing section becomes, and their names.
+6. The five files' names, and the testing file's.
 
 ## After the file stands
 
