@@ -18,4 +18,5 @@ Not a priority. One line per idea; picked up with `writing-philosophy`.
   - Toward action, and more precisely toward autonomous action, orthogonal to our harness, in wording still to find.
   - Toward an output shaped like its input, the analog of Conway's law in an organisation: three files given and a summary asked, three paragraphs come back. Patchwriting (Howard) is that bias.
   - Toward compensation, tied to the additive bias and distinct from it: beyond adding, ad hoc measures taken constantly, which lead into rabbit holes and yak shaving.
+  - Surveyed against the harness, 2026-12-29: `harness-domain-survey.work.md`, seventh report, mapped in `harness-domain.work.md` under "Survey". A `biases` tag already exists in the index; "bias" against "attractor" is to settle first.
   - Toward mockism, strongly held. Left alone, an agent replaces every dependency, one test class per class, the habit of the mass of its training corpus; the result is overspecified tests that block the system from evolving. The doctrine it goes against is in `harness-domain.work.md`, "Testing": only the collaborators of indirect output are replaced.

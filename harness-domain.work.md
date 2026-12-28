@@ -5,7 +5,71 @@ rank: 9
 
 # harness-domain
 
-Current step: **nothing is drafted. Next, a survey of the existing harness: sub-agents fanned out on every question this file raises, to find all that is relevant in `philosophy/`, the rules and the skills. What changes is decided on their findings: this work modifies the current harness before it adds files.**
+Current step: **nothing is drafted; the survey of the existing harness is in, mapped under "Survey". Next: its themes walked one at a time, the user picking; in each, every premise found off and every contradiction is settled explicitly, in this file or in the harness file it concerns. This work modifies the current harness before it adds files.**
+
+## Survey: what the current harness says, to settle theme by theme
+
+Seven sub-agents read `philosophy/`, the rules and the skills against this file. Their raw reports, with every quote and line number: `harness-domain-survey.work.md`. Unverified, run on Fable where Opus was wanted, part of `philosophy/` swept by grep: a theme may be surveyed again on Opus before it is settled. The user expects most of what follows to resolve easily; found by a cold reader, it is to be made explicit all the same.
+
+| # | theme | says it | contradicts | would change | premises off |
+|---|---|---|---|---|---|
+| 1 | problem space / solution space, the philosophy as exploration | 19 | 9 | 15 | 2 |
+| 2 | a context is a level; designed whole, read in parts | 21 | 14 | 15 | 3 |
+| 3 | contexts depend on each other; always-on rules, elements | 14 | 10 | 9 | 3 |
+| 4 | testing, the craft doctrine | 22 | 4 | 9 | 1 |
+| 5 | test-first for agents; practices and cognitive load | 47 | 12 | 26 | 1 |
+| 6 | the kaizen skill and the tests of the harness | 21 | 9 | 14 | 2 |
+| 7 | the five agent biases (`philosophy-ideas.work.md`) | 34 | 16 | 14 | 3 |
+
+Counts are each surveyor's own; a passage may be counted by two.
+
+Two words collide, met by themes 2, 3 and 6, and wait on a decision before the rest is written:
+
+- "Context" is the agent's window across the corpus (`context-splitting`, the `kaizen` skill); the draft uses it bare for the bounded context.
+- "Level" is what one reader has loaded (`level-design`, `dreamt-agent`, the `kaizen` skill: "what loads together"); the draft says a context is a level and is not what loads together.
+
+The premises found off, each to confirm or to reword:
+
+1. Theme 1. The philosophy is framed as the rationale of the solution (`three-layer-harness`, Rittel and Kunz; `harness-elements`; `docs/harness-layout.md`; `CLAUDE.md`), and as the anchor and hard core, not as the problem or the exploration. "Problem space" and "solution space" appear nowhere; the only problem and solution split is Vernon's, for software (`fractal-bounded-contexts`, the `strategic-design` skill).
+2. Theme 1. "Sedimented" is a pejorative: `systems-of-compensations`, `compensations-in-software` and the compensation rule call "the accepted way of doing taken as the problem" anchoring.
+3. Theme 1, open question 5. `three-layer-harness` defines only the philosophy's seam by pace; the seam between doctrine and know-how is commodification.
+4. Theme 2. "A context is a level": the collision above.
+5. Theme 2. "Inside a context the design goes from strategy to tactics": `fractal-bounded-contexts` and the `strategic-design` skill say the inside has no strategic existence. Doctrine is owned per file today (`harness-shape`: "Every rule and skill carries a doctrine").
+6. Theme 2. "A mandate is cut the same way": both sides sit in one text, loaded by the session and the sub-agent. And "an agent holds nothing of the contexts its own does not talk to" is false of the harness as it loads: rules, `CLAUDE.md` and every skill description reach every agent.
+7. Theme 3. "Kaizen builds on session design": not in the files. The `kaizen` skill carries its own state file and handover line; the one written edge runs from the `handover` skill to kaizen.
+8. Theme 3. "Handover is the model" of session design: `session-state-in-documents` gives that place to the work file.
+9. Theme 3, open question 3. "Always-on rules sit in every agent's context": four tiers of reach (`rules/`, `CLAUDE.md`, the output style, a scoped rule). Both answers to the question are live and unstated.
+10. Theme 3. "Neighbours to repoint" lists the rule `session-design` as citing the six neighbours: it cites none.
+11. Themes 4 and 5. "No home, four scattered lines": no file has testing as its thesis, but the four hold about ten passages, some fourteen philosophy files speak of tests as process, and `continuous-design` already carries the acceptance-test half. Cooper is already cited, in `domain-first-implementation`.
+12. Theme 5. "The testing skills, the code-writing skills build on it": no testing skill exists and the three clean-code skills carry only the word "testable". Test-first reaches no agent writing code.
+13. Theme 6. "Diagnosis climbs, as written today": the skill's doctrine says it, `philosophy/kaizen.md` asks "doctrine violated?" before "know-how wrong?", and "know-how with no doctrine above it, go up" is written nowhere.
+14. Theme 6. Testing the harness has a home this file does not list: `level-design`, section "Probes".
+15. Theme 7. The biases have a `biases` tag in the philosophy index and one file under it; "bias" against "attractor" has two readings (`attractors`: a basin in the weights, a kind of attractor; `context-economics`: the weights against each attractor); compensation and autonomous action are not framed as dispositions of the agent.
+
+Confirmed as written: the `kaizen` skill has no closing step and no stored evaluation.
+
+The strongest contradictions, beyond the premises:
+
+- `context-splitting` holds the only agentic form of test-driven development: "test-writer, green implementor, refactorer", one move per context, a dedicated green.
+- `agentic-extreme-programming`: "the knob is at 10", and the practices explained by economics, cognitive load one holding cost among several, against practices applied to the measure.
+- `continuous-design`: "each object specified from its own outside", the per-object style, with no word that such tests go.
+- The `kaizen` skill probes after the committed edit ("edit, commit ──▶ probe, when possible"), on "a pointer to the edited element alone": the probe drives nothing, is never seen red, and its unit is the element. Its sub-agents load `CLAUDE.md`; `tools/bare-claude`, the one blank-context runner, is cited nowhere.
+- `level-design`: "Running the real task is rarely the cheaper test", against the workflow scope.
+
+Where the changes would land, by number of themes:
+
+- `philosophy/three-layer-harness.md`: themes 1, 2, 3, 5, 6; the centre of theme 1 (thesis and table, "Why the layers", "Two directions", which already states feedback up and consequence down).
+- `skills/kaizen/SKILL.md`: themes 2, 5, 6, 7; eight of theme 6's fourteen changes.
+- `philosophy/harness-shape.md`: themes 1, 2, 3, 7.
+- `philosophy/harness-elements.md`: themes 1, 2, 3; elements are "a loading decision first", open questions 3 and 4 land here.
+- `philosophy/level-design.md`: themes 2, 3, 6.
+- `philosophy/continuous-design.md`: themes 4, 5; the strongest host for the testing doctrine and for what test-first buys.
+- `philosophy/context-splitting.md`: themes 2, 4, 5.
+- `philosophy/agentic-extreme-programming.md`: themes 4, 5; the host for practices and cognitive load.
+- `philosophy/attractors.md`, `philosophy/context-economics.md`: themes 2, 7; candidate homes for the biases, with the `biases` tag.
+- `philosophy/fractal-bounded-contexts.md`: themes 1, 2; the existing home of idea 1 on the software side.
+
+Also in the reports: a dependency map of the harness as it stands (about twenty written edges, five clusters), seventeen biases the harness names beyond the five, seven candidate homes for them. Seen in passing, not read: `design-loop.work.md` sketches a descent from philosophy to know-how.
 
 ## The claim
 
