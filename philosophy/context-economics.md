@@ -10,11 +10,13 @@ Degradation is gradual, with a soft limit that depends on the model class:
 
 | Model class | Soft limit |
 |---|---|
-| Sonnet / terra | 50k tokens |
-| Opus / sol | 80k tokens |
-| Fable / astra | 100k tokens |
+| Opus / sol | 100k tokens |
+| Fable / astra | 120k to 130k tokens |
+| Sonnet / terra, Haiku | unknown: too little recent use to tell |
 
 About 20k past the soft limit, output is considered really unreliable.
+
+The soft limit is not where the model gets dumb. It is where the system of contexts the harness builds gets less reliable against the weights. The harness asks for ways of working that go against several of the model's biases (listed in the work file `philosophy-ideas.work.md`, to point at once they have a home). As the context grows, attention is diluted across it: each instruction, each attractor (φattractors) weighs less, and the dispositions of the weights get relatively stronger. The first thing to go is following the instructions on how to communicate.
 
 The same economy on the human side, the user's cognitive load, is another subject: φzoom-levels.
 
