@@ -21,7 +21,13 @@ One idea per session, one file per concept: `development-loop` prescribes, the o
 ## 1. Philosophy
 
 - [ ] `three-layer-harness` does not know doctrine sedimented into philosophy, the intermediate `development-loop` is tagged as (`sedimented-doctrine`).
-- [ ] The cost of an option: no file holds it, not looked at yet. ← next
+- [ ] The cost of an option: no file holds it; the ledger below is not drafted, its home not chosen (clauses in `development-loop`, or its own file). ← next
+  - User, an option is an abstraction at a seam, and a trade:
+    - Paid: the premium, the abstraction and its overhead, always; the risk of the wrong abstraction, chance times damage: the premium paid and still tied to what is below, through an indirection.
+    - The chance follows where it is drawn: low around the domain, a natural seam, and on known ground such as storage. The damage follows how hard it is drawn: decoupling has a price and can be done wrong, so an interface with a direct call is a small option on the split itself, to experiment and step back; the network comes later.
+    - Bought: time, the decision waits; feedback and value sooner, feedback being a good with a price (market studies, industrial prototypes); containment, a chosen debt stays cheap (a direct call standing in for the network between two future microservices, or for a queue) and coupling does not spread.
+    - Not buying is not free: the modules melt together, design debt, a system that cannot be split.
+  - Agent, not taken: chance and damage as the two levers on the risk; prior art for the risk, the wrong abstraction (Metz), and for the premium, real options.
   - Held: why the model comes first and how the rest stays open, `domain-first-implementation`; what that changes in a study, `development-loop`.
   - Agent, not taken: tests constrain too, from outside and with holes (`continuous-design`); a technical choice made first leaks into the model (contamination, `model-expressions`) and weighs on it (`change-inertia`).
   - User: the difficult part is not finding the target but defining the path to it. `make-the-change-easy`, Finding the path, holds the path through models that are not the target, not that it is the harder part.
