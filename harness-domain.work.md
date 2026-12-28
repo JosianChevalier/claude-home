@@ -1,0 +1,84 @@
+---
+ongoing_work_file: "The philosophy file reading the harness through domain-driven design, and the rewrites it forces in its neighbours. Empty when the file is validated and landed, each open question below is settled, and the neighbours are repointed."
+rank: 9
+---
+
+# harness-domain
+
+Session flow: `writing-philosophy`. Current step: **the draft below is shown to the user; question 1 is asked.**
+
+## Open questions, one per round
+
+1. Is the philosophy itself cut into subdomains (session design, harness improvement), each context answering one, or does one philosophy file feed several contexts as the `Rationale:` lines do today?
+2. `philosophy/level-design.md`, Probes: "Running the real task is rarely the cheaper test". Test levels 2 and 3 run real tasks: one of the two changes.
+3. Always-on rules sit in every agent's context: are they a context every other depends on, or outside the contexts?
+4. The harness elements (rule, skill, agent, tool) as the tactical building blocks, the place `philosophy/harness-elements.md` takes in this reading.
+5. `philosophy/three-layer-harness.md` defines the layers by pace of change: does it take the problem space and solution space reading, or only point here?
+6. The file's name; `harness-bounded-contexts` is the working one.
+7. A file of its own for testing, the unit as a unit of behaviour: no home today, four scattered lines (`continuous-design`, `domain-first-implementation`, `feedback-loops`, `atomic-commit`); sources in `old-claude/skills/test/`, `old-claude/rules/test-types.md`, `~/Projects/kickstart-harness/skills/testing/SKILL.md`.
+
+## After the file stands
+
+- Prior art told to the user: Evans, Vernon, Brooks, Martin, Cooper, and what the web scout found.
+- Neighbours to repoint: `three-layer-harness`, `level-design`, `harness-elements`, `harness-shape`, `kaizen`, `fractal-bounded-contexts`; they are cited by the skills `kaizen`, `writing-philosophy`, `strategic-design`, `decision-records` and the rules `documents`, `session-design`.
+- Landing chores of `writing-philosophy`: tags, index, φ links resolve.
+- Packaging is another work: `harness-packaging.work.md`.
+
+## Draft: `philosophy/harness-bounded-contexts.md`
+
+```markdown
+---
+tags: [harness-design, ddd, bounded-contexts, conceptual-integrity]
+---
+
+# Harness bounded contexts
+
+**Thesis.** A harness is designed as software is in domain-driven design (Evans): the philosophy is the problem space, the harness the solution space, cut into bounded contexts. Each context is one level, one model for one kind of problem; its boundary says what an agent may hold together and what a test covers.
+
+## Problem space, solution space
+
+The philosophy is the problem space: my understanding of the activity, what I want to do and how I need it to operate. The harness is the solution space.
+
+The two sediment, in a harness as in software. A solution once accepted is the problem of the next layer: the business wants revenue, the process is its solution, and the process is the problem the software is written for. The line between the spaces is never sharp; the accepted way of doing is taken as the problem, and the work starts there.
+
+The loop closes as it does in software, where what was crystallized in the code comes back up into the process. The harness's elements and their constraints change the way I work; when they do, I revise the philosophy, because how I conceive the work has changed.
+
+## A context is a level
+
+A bounded context is the limit of applicability of one model (φfractal-bounded-contexts). In a harness it is a level (φlevel-design): it has conceptual integrity (Brooks), it answers one kind of problem, and everything in it pushes the agent toward the same approach.
+
+Inside a context the design goes from strategy to tactics, and the layers follow (φthree-layer-harness):
+
+- The doctrine is the strategic side: how I want to work with an agent on this problem, and how the agent operates to solve it. The agent cannot guess it and does not change it.
+- The know-how is the tactical side, the fine implementation.
+- Between the two, the doctrine is dispatched over elements: rules, skills, sub-agents, prompts (φharness-elements).
+
+## Designed whole, read in parts
+
+A context is designed at once and divided into units that different agents read. The agent that writes a handover is not the one that reads it; designing the two sides apart would break the model they share. One agent could read both and little would be lost. A mandate is cut the same way, between the session that briefs and the agent that receives.
+
+So the context is not what loads together, as a bounded context is not a deployment unit: a module of a front and a part of a back are expressions of one model (φmodel-expressions), and no run executes a whole context, only one workflow on its entities.
+
+What the boundary decides is compatibility. An agent on a workflow holds elements of that workflow's context and of the contexts it depends on. It holds nothing of the contexts its own does not talk to: they pull in other directions.
+
+## Contexts depend on each other
+
+Session design is a kind of problem; handover is the model and the tooling that answer it. Kaizen builds on session design, which is supporting for it: a direct dependency.
+
+A harness laid out by kind of element, every skill in one folder and every rule in another, hides its contexts, as the old frameworks did with their models and their services.
+
+## Tests follow the boundaries
+
+- **One element**, a skill, a rule, a prompt, on one task: how that element changes the outcome. The unit is a unit of behaviour (Cooper), bounded by where it applies, not by a file: several elements may be integrated inside it.
+- **One context**, on a whole kind of problem, blind to how the doctrine is divided among elements. The acceptance test of software, taken at the boundary of a bounded context.
+- **A whole workflow**, across contexts, the closest to end-to-end.
+
+The classification is loose on purpose: what a level means depends on the team and on its scope of autonomy.
+
+## Related
+
+- The limit of applicability of one model: φfractal-bounded-contexts.
+- The level, designed from where the reader stands: φlevel-design.
+- The layers a context is written in: φthree-layer-harness.
+- One model across several media: φmodel-expressions.
+```
