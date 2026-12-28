@@ -5,7 +5,7 @@ rank: 9
 
 # harness-domain
 
-Session flow: `writing-philosophy`, one file per session. Current step: **nothing is drafted as a philosophy file; next, the testing file, from the section "Testing" below. The open questions are answered as the file they bear on is drafted.**
+Current step: **nothing is drafted. Next, a survey of the existing harness: sub-agents fanned out on every question this file raises, to find all that is relevant in `philosophy/`, the rules and the skills. What changes is decided on their findings: this work modifies the current harness before it adds files.**
 
 ## The claim
 
@@ -20,6 +20,13 @@ One step meta: not that an agent works better in a codebase designed with domain
 | 3 | Designed whole, read in parts: the boundary decides compatibility, not loading | |
 | 4 | Contexts depend on each other: kaizen on session design, handover its model | packaging stays in `harness-packaging.work.md` |
 | 5 | Tests follow the boundaries: element, context, workflow | two purposes kept apart: the probe, test-first, drives an agreed change of behaviour in the know-how or doctrine of one part and acts as a unit test, the cheapest; evaluation is non-regression testing, and the three levels are its scopes |
+
+The cut into five is a first sketch, questioned by the user:
+
+- The split is simply strategic and tactical. "Contexts depend on each other" sits on both: there are strategic and tactical patterns for it.
+- "Designed whole, read in parts" is not liked as a file: it is about level design and the bounded context, and tied to the dependencies between contexts.
+- The philosophy defines the domain problem. That is strategic design, so it goes with "a context is a level", since the move is from the philosophy to the contexts; or it is `philosophy/three-layer-harness.md` that is reopened and modified.
+- The bridge to level design is easy, handled when needed.
 
 The philosophy carries no boundaries, only a disposition for them. It is the exploration: as an EventStorming maps a business operation, the way the action is wanted, and the bounded contexts are found by analysing the map. It may be cut into layers of what it is about, not into contexts. Home among the five: to place, with the claim.
 
