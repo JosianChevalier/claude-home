@@ -5,7 +5,7 @@ rank: 9
 
 # harness-domain
 
-Session flow: `writing-philosophy`. Current step: **the cut into five files is decided; the user is weighing question 1 before any file is drafted from the material below.**
+Session flow: `writing-philosophy`, one file per session. Current step: **nothing is drafted as a philosophy file; next, the testing file, from the section "Testing" below. The open questions are answered as the file they bear on is drafted.**
 
 ## The claim
 
@@ -36,11 +36,17 @@ No home in `philosophy/` today, four scattered lines (`continuous-design`, `doma
 - The guiding kind is probably of little use to an agent: it serves advantages of test-driven development that agentic development needs less. To talk through.
 - Classification stays loose: what a level means depends on the team and its scope of autonomy.
 - In the harness, the probe is the unit test. The name may be replaced by it; the idea is reintegrated, not erased. A probe may be a higher test or a smaller one. What decides whether it stays is what it tests, not how it checks: a tweak toward a local attractor, tied to the way the know-how was written and decomposed, is an implementation detail and would get in the way of the next change; a new flow or a consequent change to one is a unit of behaviour, and mostly modifies existing tests, sometimes adds one.
-- Consolidation in test-driven development: each step may leave a test; at the end the tests left are looked at as a set. Most low-level, guiding tests go. Tests on one behaviour merge: a discount not applied under 50 euros, applied above, then the boundary at exactly 50, written as three because the steps were small, are one test on one behaviour. The old skill's step holds the merging half (`old-claude/skills/test-driven-development/SKILL.md`, "Test Consolidation — After ALL Cycles": never during the cycles, once after them); removing the tests that anchor an implementation choice is not written there.
-- One assert per test, so that a failure names its line: rejected. Red in an area is enough to find it.
+- Consolidation in test-driven development: each step may leave a test; at the end the tests left are looked at as a set. Most low-level, guiding tests go. Correlated tests merge, those regarding the same thing: a discount not applied under 50 euros, applied above, then the boundary at exactly 50, are one test on one behaviour. The criterion is the correlation, not the size of the steps that produced them. The old skill's step holds the merging half (`old-claude/skills/test-driven-development/SKILL.md`, "Test Consolidation — After ALL Cycles": never during the cycles, once after them); removing the tests that anchor an implementation choice is not written there.
+- "One assert per test" is a rule that tried to cover a heuristic and replaced it. The heuristic: one test tests one specific piece of behaviour. That a failure should name its line is no reason: red in an area is enough to find it.
 - Test-driven development is a discovery process. Held too close to the letter it is a beginner's practice, doctrinal in the bad sense; knowing its limit gives a fluent one: several tests written at once and made to pass at once, a change made with no test asked first.
 - Kaizen is the same. Within a round, a first judgment already tells the tests that will stay from those that will not. At the end the iterations force a stop: all the tests rechecked, three questions asked: keep them all? merge some? is one missing? Kaizen leaves two things behind: a changed harness and a changed harness evaluation. The `kaizen` skill has no such step and no evaluation to change: to add once the philosophy stands.
 - Prior art: Cooper, "TDD, Where Did It All Go Wrong", for the unit of behaviour and for deleting the tests that drove implementation details; the user's reading of DDD is founded on it.
+
+## The kaizen skill, later: cut into steps, two directions
+
+- Diagnosis climbs, bottom-up, as written today in `philosophy/kaizen.md` and the skill: only the know-how changes, stay down; know-how added with no doctrine above it, or the doctrine itself changes, go up; up to the philosophy. The suspension, the steering, the destination; the hard core and its protective belt (Lakatos), both in `philosophy/three-layer-harness.md`.
+- Application descends, top-down, since the philosophy produces the doctrine and the doctrine the know-how: does it touch the philosophy; then the doctrine, in a new bounded context or an existing one; then the know-how, updated accordingly.
+- The skill is codified into those steps, with the consolidation at the end.
 
 ## Open questions, one per round
 
