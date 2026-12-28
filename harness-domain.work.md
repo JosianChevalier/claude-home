@@ -25,6 +25,8 @@ The philosophy carries no boundaries, only a disposition for them. It is the exp
 
 ## Testing, high priority: a lot to write, before file 5 can stand
 
+Why first: the whole flow rests on the ability to test it, so the testing skills, the code-writing skills and the process all build on it; and it is the core of the exaptation of craft practices to harness development.
+
 No home in `philosophy/` today, four scattered lines (`continuous-design`, `domain-first-implementation`, `feedback-loops`, `atomic-commit`). Sources: `old-claude/skills/test/`, `old-claude/rules/test-types.md`, `~/Projects/kickstart-harness/skills/testing/SKILL.md`. Held so far, from the user:
 
 - The unit is a unit of behaviour: the test hits a use case or a port and replaces only the driven side; several elements may be integrated inside it.
@@ -33,11 +35,13 @@ No home in `philosophy/` today, four scattered lines (`continuous-design`, `doma
 - "A test written first stays" is false as a rule.
 - The guiding kind is probably of little use to an agent: it serves advantages of test-driven development that agentic development needs less. To talk through.
 - Classification stays loose: what a level means depends on the team and its scope of autonomy.
-- In the harness, the probe is the unit test. The name may be replaced by it; the idea is reintegrated, not erased.
+- In the harness, the probe is the unit test. The name may be replaced by it; the idea is reintegrated, not erased. A probe may be a higher test or a smaller one. What decides whether it stays is what it tests, not how it checks: a tweak toward a local attractor, tied to the way the know-how was written and decomposed, is an implementation detail and would get in the way of the next change; a new flow or a consequent change to one is a unit of behaviour, and mostly modifies existing tests, sometimes adds one.
+- Kaizen ends with a consolidation, as test-driven development does (`old-claude/skills/test-driven-development/SKILL.md`, "Test Consolidation — After ALL Cycles": never during the cycles, once after them, a separate commit). Kaizen leaves two things behind: a changed harness and a changed harness evaluation. The `kaizen` skill has no such step and no evaluation to change: to add once the philosophy stands.
+- Prior art: Cooper, "TDD, Where Did It All Go Wrong", for the unit of behaviour and for deleting the tests that drove implementation details; the user's reading of DDD is founded on it.
 
 ## Open questions, one per round
 
-1. In the harness, what is the guiding test that goes and the boundary test that stays? A candidate: the walkthrough of `philosophy/level-design.md` ("what do you understand?") guides and goes; the probe judged on the output stays as the level 1 evaluation.
+1. Which file is drafted first. Candidate: testing, since file 5 and kaizen's consolidation rest on it.
 2. Where the claim and the philosophy-as-exploration paragraph live: file 2, or a sixth file the five hang from.
 3. Always-on rules sit in every agent's context: are they a context every other depends on, or outside the contexts?
 4. The harness elements (rule, skill, agent, tool) as the tactical building blocks, the place `philosophy/harness-elements.md` takes in this reading.
