@@ -5,8 +5,6 @@ rank: 111
 
 # design-loop
 
-The whole unit of work lives on the branch `claude/zealous-ptolemy-gp5lwf`, drafts included, and reaches `main` at the end: the user's exception to trunk-based.
-
 **What it must fix.** A session stayed far too long in study, asking questions that belonged several steps into the implementation of the plan. A rule against that one question would be tampering: the work session is what is being designed, studies and plans are its instruments.
 
 ```
