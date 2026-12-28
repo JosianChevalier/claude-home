@@ -5,16 +5,32 @@ rank: 9
 
 # harness-domain
 
-Session flow: `writing-philosophy`. Current step: **the draft below is shown to the user; question 1 is asked.**
+Session flow: `writing-philosophy`. Current step: **the cut into five files is decided; the user is weighing question 1 before any file is drafted from the material below.**
+
+## The claim
+
+One step meta: not that an agent works better in a codebase designed with domain-driven design, but how domain-driven design applies to the agentic system being built, the harness itself.
+
+## Five files, one per idea
+
+| # | idea | notes |
+|---|---|---|
+| 1 | The dialectic of problem and solution, sedimented: an accepted solution is the next layer's problem | a DDD file, not a harness one |
+| 2 | A context is a level: the bridge from level design to the strategic design of a harness | name open; doctrine strategic, know-how tactical |
+| 3 | Designed whole, read in parts: the boundary decides compatibility, not loading | |
+| 4 | Contexts depend on each other: kaizen on session design, handover its model | packaging stays in `harness-packaging.work.md` |
+| 5 | Tests follow the boundaries: element, context, workflow | |
+
+The philosophy carries no boundaries, only a disposition for them. It is the exploration: as an EventStorming maps a business operation, the way the action is wanted, and the bounded contexts are found by analysing the map. It may be cut into layers of what it is about, not into contexts. Home among the five: to place, with the claim.
 
 ## Open questions, one per round
 
-1. Is the philosophy itself cut into subdomains (session design, harness improvement), each context answering one, or does one philosophy file feed several contexts as the `Rationale:` lines do today?
-2. `philosophy/level-design.md`, Probes: "Running the real task is rarely the cheaper test". Test levels 2 and 3 run real tasks: one of the two changes.
+1. `philosophy/level-design.md`, Probes: "Running the real task is rarely the cheaper test". Its two reasons, the task does not repeat and it costs the human, are about a live session; a task frozen into a brief with an expected output, as the `kaizen` skill's probe already does, escapes both. Does the line get scoped to the live session, with the walkthrough kept as the cheapest check below the three test levels?
+2. Where the claim and the philosophy-as-exploration paragraph live: file 2, or a sixth file the five hang from.
 3. Always-on rules sit in every agent's context: are they a context every other depends on, or outside the contexts?
 4. The harness elements (rule, skill, agent, tool) as the tactical building blocks, the place `philosophy/harness-elements.md` takes in this reading.
 5. `philosophy/three-layer-harness.md` defines the layers by pace of change: does it take the problem space and solution space reading, or only point here?
-6. The file's name; `harness-bounded-contexts` is the working one.
+6. The five files' names.
 7. A file of its own for testing, the unit as a unit of behaviour: no home today, four scattered lines (`continuous-design`, `domain-first-implementation`, `feedback-loops`, `atomic-commit`); sources in `old-claude/skills/test/`, `old-claude/rules/test-types.md`, `~/Projects/kickstart-harness/skills/testing/SKILL.md`.
 
 ## After the file stands
@@ -35,7 +51,7 @@ Session flow: `writing-philosophy`. Current step: **the draft below is shown to 
 - Landing chores of `writing-philosophy`: tags, index, φ links resolve.
 - Packaging is another work: `harness-packaging.work.md`.
 
-## Draft: `philosophy/harness-bounded-contexts.md`
+## Material: one draft, to cut into the five files
 
 ```markdown
 ---
