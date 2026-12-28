@@ -47,6 +47,60 @@ Held so far, from the user:
 - Kaizen is the same. Within a round, a first judgment already tells the tests that will stay from those that will not. At the end the iterations force a stop: all the tests rechecked, three questions asked: keep them all? merge some? is one missing? Kaizen leaves two things behind: a changed harness and a changed harness evaluation. The `kaizen` skill has no such step and no evaluation to change: to add once the philosophy stands.
 - Prior art: Cooper, "TDD, Where Did It All Go Wrong", for the unit of behaviour and for deleting the tests that drove implementation details; the user's reading of DDD is founded on it.
 
+## Test-first, for agents too: material for later files
+
+The exaptation of craft practices to harness development is a thesis to write, after the files that explain what it stands on. Dictated ahead, to consolidate then; its file or files are open.
+
+The claim: those who call test-driven development useless in the age of agents did not understand what it was about.
+
+What it buys, an agent included:
+
+- **The interface seen from outside.** Test and implementation sit in different contexts, mental or agent. The test is the first consumer: the signature of everything built is thought from its side, less biased by the internal mechanics. The focus is the behaviour, the what and not the how.
+- **The red tests the test.** A test never seen red is not proven breakable; trusting it is trusting an agent's code never run.
+- **The green tests that the test can pass.** Breakable, then passable: the test is fine, and the real code starts. From there the live status is a stop condition: at any point everything works and the work can stop, or the inside be tinkered with until it satisfies, on shape and cleanliness alone, without asking at each step whether it works.
+- **The green is usually skipped by an agent.** The clean solution costs it no more than the fastest green, the one that excuses every sin. A deeper refactoring phase may still follow. The green keeps its place, as it did for the fluent engineer who often skips it.
+- **Immediate, localized feedback.** No whole workflow to build, no combinatorics to run on it, to know which piece works: everything needed is there when the code is written.
+- **The minimum of code.** Small iterations write what the behaviour requires and nothing else; agents over-engineer. "Only the code a test asks for" is not first about covering every case. In a system designed test-first, what cannot be tested is hard to observe: it takes something very weird to happen, or it cannot happen, so the case is probably not needed. It makes useless code hard to write.
+- **That rule is a heuristic too.** Some concurrency and race-condition edges are hard to test and easy to guard against: not all get a test. The same goes for much defensive code. The root is elsewhere: make the invalid state or flow unrepresentable. With the right aggregate boundaries, saving, propagation and sagas get simple and such cases get rare: they are model tensions, prevented by larger-scale design. A system that has them is sometimes to be lived with, which does not mean testing them.
+- **Testable by design.** Untestable design is a big issue of its own.
+- **The main one: the process itself yields reliable tests everywhere.** Each was seen to break. And with the unit as a unit of behaviour and the test first, everything is made testable and tested at the right boundary, without the mockism that tests at the wrong place and blocks the system from evolving.
+
+Practices and cognitive load:
+
+- Most practices of software craftsmanship and of XP, test-driven development among them, aim to reduce the cognitive load of developing.
+- An engineer fluent in the language, the system and the domain carries little load from friction and spends the energy on the work. Rested, in flow, the conditions right, they can skip much of the practices: not dropping them, applying them to the measure of what they can do.
+- How strictly the letter is kept is set by the state: unfamiliar ground or language, hard thinking, tiredness: smaller steps.
+- The practices are a system, synergizing when each is gone deep into; in use, fluent and adaptive.
+- This is what is aimed at with the agent: knowing the heuristics well enough to see when each applies. An agent usually does not benefit from the green; it does not never benefit.
+
+The user's post from before agents coded effectively, a source to check against the above:
+
+> Le TDD est une approche de développement qui vise, entre autre, à faire émerger un design et avoir un feedback rapide.
+>
+> Déjà, pour être sûr qu'on parle de la même chose: le TDD ce n'est pas d'écrire les tests avant l'implémentation pour flexer qu'on est fort. C'est un processus de développement récursif en 3 étapes:
+> - RED: on prend le plus petit comportement que l'on souhaite implémenter, et on écrit un test, qui casse (donc rouge).
+> - GREEN: on va trouver le moyen le plus rapide de faire passer le code de production pour ce test.
+> - REFACTOR (ou yellow): on prend de la hauteur sur notre code, et on refactor pour que cela reste propre.
+> - on retourne au RED pour le comportement suivant.
+>
+> Entre autre, ça sert à :
+> - Avoir un feedback immédiat sans attendre que notre code soit intégré dans un flow complet qu'on galèrera à débugger.
+> - Concevoir de meilleures interfaces. Notre test est le premier code client. On design en outside-in en adoptant le point de vue de ceux qui nous appellent.
+> - Le processus, et le red en particulier, teste nos tests. On ne considère qu'un test est valide que si on l'a vu casser avant de passer.
+> - Le green nous permet de valider la faisabilité de notre test avant de partir dans un tunnel.
+> - Le yellow nous permet de se lancer dans du code propre avec un feedback immédiat sur la validité de notre code, pour qu'on sache quand s'arrêter.
+> - Les petites itérations nous permettent d'écrire que ce qui est nécessaire pour le comportement souhaité.
+> - Le code est testable by design, pas besoin de galérer après coup.
+> - Enfin, petit bonus pas dégueulasse, tout notre code est couvert par des tests FIABLES.
+>
+> Et pour casser les mythes que je vois passer:
+> - On ne teste pas chaque méthode de chaque classe en isolation, on teste ce qui a vocation à être utilisé de l'extérieur, ou composable à l'intérieur.
+> - On hésite pas à supprimer des tests une fois qu'on a fini où à en combiner certains. Les tests sont un l'échafaudage sur lequel on s'appuie pour aller plus vite et tous n'ont pas vocation à perdurer.
+> - On ne part pas à poil sans architecture ni modélisation. On fait seulement émerger les interfaces, les détails de composition, les "internals" en tout genre.
+> - Les tests ne verrouillent pas le design, mais le comportement. Ils ont justement vocation à nous permettre de refactor en toute sécurité.
+>
+> On peut aller plus loin avec la double boucle ATDD, pour vraiment se guider vers l'objectif d'une itération produit, mais j'en parlerais peut être plus tard.
+
 ## The kaizen skill, later: cut into steps, two directions
 
 - Diagnosis climbs, bottom-up, as written today in `philosophy/kaizen.md` and the skill: only the know-how changes, stay down; know-how added with no doctrine above it, or the doctrine itself changes, go up; up to the philosophy. The suspension, the steering, the destination; the hard core and its protective belt (Lakatos), both in `philosophy/three-layer-harness.md`.
