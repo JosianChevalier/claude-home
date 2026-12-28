@@ -19,13 +19,13 @@ One step meta: not that an agent works better in a codebase designed with domain
 | 2 | A context is a level: the bridge from level design to the strategic design of a harness | name open; doctrine strategic, know-how tactical |
 | 3 | Designed whole, read in parts: the boundary decides compatibility, not loading | |
 | 4 | Contexts depend on each other: kaizen on session design, handover its model | packaging stays in `harness-packaging.work.md` |
-| 5 | Tests follow the boundaries: element, context, workflow | |
+| 5 | Tests follow the boundaries: element, context, workflow | two purposes kept apart: the probe, test-first, drives an agreed change of behaviour in the know-how or doctrine of one part and acts as a unit test, the cheapest; evaluation is non-regression testing, and the three levels are its scopes |
 
 The philosophy carries no boundaries, only a disposition for them. It is the exploration: as an EventStorming maps a business operation, the way the action is wanted, and the bounded contexts are found by analysing the map. It may be cut into layers of what it is about, not into contexts. Home among the five: to place, with the claim.
 
 ## Open questions, one per round
 
-1. `philosophy/level-design.md`, Probes: "Running the real task is rarely the cheaper test". Its two reasons, the task does not repeat and it costs the human, are about a live session; a task frozen into a brief with an expected output, as the `kaizen` skill's probe already does, escapes both. Does the line get scoped to the live session, with the walkthrough kept as the cheapest check below the three test levels?
+1. Does a probe that passed stay as a non-regression test, as a test written first does in TDD, or are the two suites built apart? Then `philosophy/level-design.md`, Probes, is reworded on the answer: its line "Running the real task is rarely the cheaper test" speaks of the probe only, and holds there.
 2. Where the claim and the philosophy-as-exploration paragraph live: file 2, or a sixth file the five hang from.
 3. Always-on rules sit in every agent's context: are they a context every other depends on, or outside the contexts?
 4. The harness elements (rule, skill, agent, tool) as the tactical building blocks, the place `philosophy/harness-elements.md` takes in this reading.
