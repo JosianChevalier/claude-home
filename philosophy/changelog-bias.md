@@ -4,9 +4,9 @@ tags: [biases, artifacts, session-state, attractors]
 
 # Changelog bias
 
-**Thesis.** An agent records whatever it finishes, and in context a done line pulls like any other: a file says what is left.
+**Thesis.** Agents record everything they finish, a bias that never lets up, and each record is a pink elephant: it reopens the settled matter, sabotage by the book.
 
-The changelog takes many forms: a done section, a ticked item, a backlog line rewritten as what was done, a case written up with all its details. The habit comes from engineers afraid of forgetting, and the agent learnt it from the corpus. A team archives on purpose, an agent by default. Most of what was done need not stay auditable.
+The changelog takes many forms: a done section, a ticked item, a backlog line rewritten as what was done, a case written up with all its details. The habit comes from engineers afraid of forgetting, and the agent learnt it from the corpus. A team archives on purpose, an agent by default: no bias in it is stronger, and named in a rule it still shows in every session. Most of what was done need not stay auditable.
 
 A settled matter on record is a pink elephant (φattractors): the agent brings it up again and again, the same inconsequential thing. This is the Simple Sabotage Field Manual (OSS, 1944) carried out: refer back to the matter decided at the last meeting, and reopen it.
 
