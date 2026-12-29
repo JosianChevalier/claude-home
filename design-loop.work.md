@@ -26,9 +26,11 @@ One idea per session, one file per concept: `development-loop` prescribes, the o
   - User: the difficult part is not finding the target but defining the path to it. `make-the-change-easy`, Finding the path, holds the path through models that are not the target, not that it is the harder part.
   - Agent, not taken: tests constrain too, from outside and with holes (`continuous-design`); a technical choice made first leaks into the model (contamination, `model-expressions`) and weighs on it (`change-inertia`).
 - [ ] Deferring decisions to the right places, the consequence of the ideas above and the answer to what must be fixed. ← next
-  - User: a question has two fates. Worth answering at this point, it is asked and answered; otherwise it is dropped, neither parked nor announced. One on the critical path is met again at the step that needs it ("which storage?").
-  - Open: the fate of an observation off the path, that nothing would bring back.
-  - Agent: `development-loop`, Study, holds the first fate and "what was forgotten, the loop brings back"; that nothing is parked is in no file.
+  - User: the subject is a bias. The agent wants a design document covering every aspect of every step, so it asks at every turn and writes the rest down; each question and each note is a pink elephant.
+  - User: on the critical path nothing is asked or announced, the step that needs the answer brings the question ("which storage?").
+  - User: off the path, a thing noticed that will matter gets one question, whether to keep it for later. It is parked only on the user's word: in the study, or in the plan once there is one. The rest is removed.
+  - Agent: pink elephants are in `attractors`, waterfall and spec-driven in `continuous-design`; the bias itself is in no file.
+  - Open: where the bias comes from, heard unclearly. Agent's reading: specification up front, the dominant paradigm in what the model learnt from.
 - [ ] The two loops, loosely tied to `mandate`.
   - User: the design loop is always the top one, cascade control (control engineering). The user is always on the execution loop, once the mandate is clear and the execution bounded; in or on is about the design loop.
   - User: the loops are fractal, like making the change easy and making the easy change; their relative size depends on the limit of the mandate we can give. A clear mandate is enough to enter execution.
