@@ -21,7 +21,7 @@ One idea per session, one file per concept: `development-loop` prescribes, the o
 ## 1. Philosophy
 
 - [ ] `three-layer-harness` does not know doctrine sedimented into philosophy, the intermediate `development-loop` is tagged as (`sedimented-doctrine`).
-- [ ] The cost of an option: no file holds it; the ledger below is not drafted, its home not chosen (clauses in `development-loop`, or its own file). ← next
+- [ ] The cost of an option: drafted in `optionality`, not validated; once it is, `development-loop` points to it and the lines below go. ← next
   - User, an option is an abstraction at a seam, and a trade:
     - Paid: the premium, the abstraction and its overhead, always; the risk of the wrong abstraction, chance times damage: the premium paid and still tied to what is below, through an indirection.
     - The chance follows what it is drawn on, low around the domain, a natural seam, and on known ground such as storage; when, an abstraction drawn early against one drawn once the cases have come; and the complexity. The damage follows how hard it is drawn: decoupling has a price and can be done wrong, so an interface with a direct call is a small option on the split itself, to experiment and step back; the network comes later. Drawn hard and wrong, it is a distributed big ball of mud, far dearer to untangle than no line at all.
