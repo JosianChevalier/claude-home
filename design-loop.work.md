@@ -26,7 +26,9 @@ One idea per session, one file per concept: `development-loop` prescribes, the o
   - User: the difficult part is not finding the target but defining the path to it. `make-the-change-easy`, Finding the path, holds the path through models that are not the target, not that it is the harder part.
   - Agent, not taken: tests constrain too, from outside and with holes (`continuous-design`); a technical choice made first leaks into the model (contamination, `model-expressions`) and weighs on it (`change-inertia`).
 - [ ] Deferring decisions to the right places, the consequence of the ideas above and the answer to what must be fixed. ← next
-  - Agent: a question belongs to the step that needs its answer. `development-loop`, Study, with `optionality`, may already be the whole answer: only what could change the work is asked ahead.
+  - User: a question has two fates. Worth answering at this point, it is asked and answered; otherwise it is dropped, neither parked nor announced. One on the critical path is met again at the step that needs it ("which storage?").
+  - Open: the fate of an observation off the path, that nothing would bring back.
+  - Agent: `development-loop`, Study, holds the first fate and "what was forgotten, the loop brings back"; that nothing is parked is in no file.
 - [ ] The two loops, loosely tied to `mandate`.
   - User: the design loop is always the top one, cascade control (control engineering). The user is always on the execution loop, once the mandate is clear and the execution bounded; in or on is about the design loop.
   - User: the loops are fractal, like making the change easy and making the easy change; their relative size depends on the limit of the mandate we can give. A clear mandate is enough to enter execution.
@@ -39,5 +41,5 @@ One idea per session, one file per concept: `development-loop` prescribes, the o
 ## 2 to 4
 
 - [ ] Doctrine, derived once the philosophy is validated.
-- [ ] Mechanisms. No live planning skill, `write-plan` is still in `old-claude/`; agent's hypothesis: with nowhere to put later questions, the study absorbs them. `study-making` calls the end of a study once doing costs less than the next probe; still to probe on a real session.
+- [ ] Mechanisms. No live planning skill, `write-plan` is still in `old-claude/`. `study-making` calls the end of a study once doing costs less than the next probe; still to probe on a real session.
 - [ ] Know-how, probed on: a clear mandate with ordinary uncertainty; an unresolved model choice; a fork needing evidence; a technical choice that can wait; an observation that breaks the mandate.
