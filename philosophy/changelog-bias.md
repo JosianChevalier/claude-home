@@ -4,21 +4,20 @@ tags: [biases, artifacts, session-state, attractors]
 
 # Changelog bias
 
-**Thesis.** An agent writes down what it has finished, and what is written is read: the next context takes the record for a premise and brings the finished back. A file says what is left; the history goes to git, where nobody loads it.
+**Thesis.** An agent records whatever it finishes, and in context a done line pulls like any other: a file says what is left.
 
-Whatever ends gets its record: a done section, a ticked item, a backlog line turned into what was done, the case with all its details. The habit is ours, engineers afraid of forgetting, learnt from the corpus. A team archives on purpose, an agent every time. Most of what was done need not stay auditable.
+The changelog takes many forms: a done section, a ticked item, a backlog line rewritten as what was done, a case written up with all its details. The habit comes from engineers afraid of forgetting, and the agent learnt it from the corpus. A team archives on purpose, an agent by default. Most of what was done need not stay auditable.
 
-A record does not stay in the past: a line in context pulls like any other, done or not (φattractors).
+A settled matter on record is a pink elephant (φattractors): the agent brings it up again and again, the same inconsequential thing. This is the Simple Sabotage Field Manual (OSS, 1944) carried out: refer back to the matter decided at the last meeting, and reopen it.
 
-- **The closed comes back.** The record of a settled matter is a pink elephant (φattractors): the agent raises it again, session after session, the same inconsequential thing. Simple sabotage by the book (OSS, 1944).
-- **The present drowns.** Ten stages done and one left read as ten parts past, one part present: the agent cannot weigh them apart, and the landscape designed for it is flat (φlevel-design).
+The past also outweighs the present. Ten stages done, one left: the agent cannot weigh them apart, the landscape designed for it is flattened (φlevel-design), and the context spent on what was done is lost to what is left.
 
-So a done line is removed, or rewritten as what remains. A stage done leaves at most one line, where the next stage needs it; a finding stays only where it changes the work ahead. The history goes in the commit message, and the file dies with the work (φsession-state-in-documents).
+So a file is a backlog.
 
-Two records are kept on purpose: the done stages on a plan's map, position being state (φplanning-is-everything); and decision records, the one log, of which the agent reads the projection (φdecision-records).
+- A done line is removed, or rewritten as what is left.
+- A stage done leaves at most one short line, where the next stage needs it.
+- A finding stays only where it changes upcoming work.
+- The history lives in commit messages, loaded by nobody by default.
+- The file is deleted when the work ends (φsession-state-in-documents).
 
-## Related
-
-- What is in context pulls what comes next: φattractors.
-- The landscape, designed from where the agent stands: φlevel-design.
-- State in the shortest store that outlives it: φsession-state-in-documents.
+Kept on purpose: the done stages on a plan's map, position being state (φplanning-is-everything); decision records, the one log, of which the agent reads only the projection (φdecision-records).
