@@ -9,7 +9,7 @@ After a risky action (history rewrite, force push), the agent's reply to the use
 
 ## Shape
 
-The hazards are counted just under the whole point, and each risk sits in its own part, its consequence as the ⚠ heading, the explanation under it. Written in `output-styles/extended-mind.md`, section 2.
+The hazards are counted just under the whole point, and each risk sits in its own part, its consequence as the ⚠ heading, the explanation under it. Written in `output-styles/talk-like-a-map.md`, section 2.
 
 ```
 <the whole point, one sentence>

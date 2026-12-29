@@ -21,6 +21,6 @@ To try it: `claude --plugin-dir <spike folder>` from a trusted folder. Docs: cod
 - [ ] Rebuild the spike. ← next
 - [ ] Look at the spike on a real screen: the look, the background width (text only), a reply still streaming, wrapped lines, several blocks, the alignment of a last one-line change.
 - [ ] The opencode plugin.
-- [ ] Once adopted, the three diff lines of the chat section of `output-styles/extended-mind.md` become one: a change is shown in a `diff` block, the old line directly above the new one.
+- [ ] Once adopted, the three diff lines of the chat section of `output-styles/talk-like-a-map.md` become one: a change is shown in a `diff` block, the old line directly above the new one.
 - [ ] To weigh: colouring headings only, through the same kind of mod.
 
