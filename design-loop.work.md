@@ -27,7 +27,7 @@ One idea per session, one file per concept: `development-loop` prescribes, the o
   - Agent, not taken: tests constrain too, from outside and with holes (`continuous-design`); a technical choice made first leaks into the model (contamination, `model-expressions`) and weighs on it (`change-inertia`).
 - [ ] Deferring decisions to the right places, the consequence of the ideas above and the answer to what must be fixed. ← next
   - User: overall the development loop fights an agent bias: the wrong question at the wrong time, everything settled before the information is there. Three things, the first two here:
-    1. Why decisions are deferred.
+    1. Why decisions are deferred. Agent: two reasons are held, the information is not there yet and the work brings it (`development-loop`), waiting can be made cheap (`optionality`). Open, asked and unanswered: a third reason, or is 1 held and only the triage left to write.
     2. The triage of a question: worth asking now? worth writing down for later? droppable without consequence? On the critical path nothing is asked or announced, the step that needs the answer brings the question ("which storage?"). Off the path, a thing noticed that will matter gets one question, whether to keep it for later; it is parked only on the user's word, in the study, or in the plan once there is one. The rest is removed.
     3. The bias toward the complete specification: a file of its own in the series of biases, listed in `sync-repo.work.md`.
   - Agent: where 1 and 2 go, a file or lines in `development-loop`, is not decided.
