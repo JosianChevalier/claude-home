@@ -4,23 +4,39 @@ tags: [biases, artifacts, session-state, attractors]
 
 # Changelog bias
 
-**Thesis.** Agents historicize everything they finish, and every file turns into a changelog that biases the next context toward the past. A backlog says what is left; git holds the history.
+**Thesis.** An agent writes down what it has finished, and what is written is read: the next context takes the record for a premise and brings the finished back. A file says what is left; the history goes to git, where nobody loads it.
 
-The bias: a stage done, the agent historicizes it, the case with all its details, a done section, a ticked item, a backlog line rewritten as what was done, where being done with it would do. The habit is ours, engineers afraid of forgetting, and agents learned it from the corpus. A team archives on purpose; an agent archives by default. Most of what was done need not stay auditable.
+```
+ a matter is closed
+        │
+        ├─▶ recorded in the file ───▶ read by the next context ──▶ raised again,
+        │   "done: X, because Y"      as a premise                 session after session
+        │
+        └─▶ recorded in the commit ─▶ loaded by nobody ──────────▶ the file holds what is left
+```
 
-What it costs: a done line sits in context like any other and biases the next token like any other (φattractors).
+## The agent archives by default
 
-- **The present drowns.** A plan with ten stages done and one left is ten parts past, one part present; the agent cannot weigh them apart, and the landscape designed for it is flattened (φlevel-design). The context spent reading what was done is lost to what is left.
-- **The closed comes back.** The record of a settled matter is a pink elephant (φattractors): the agent brings it up again, session after session, the same inconsequential thing. Simple sabotage by the book (OSS, 1944).
+Whatever ends gets its record: a done section, a ticked item, a backlog line turned into what was done, the case with all its details. The habit is ours, engineers afraid of forgetting, learnt from the corpus. A team archives on purpose, an agent every time. Most of what was done need not stay auditable.
 
-The practice: a done line is rewritten to what is left, or removed; a stage done leaves at most one short line, where the next stage needs it; a finding stays only where it changes upcoming work. The changelog lives in commit messages, loaded by nobody by default. The file is deleted when the work ends (φsession-state-in-documents).
+## A record does not stay in the past
 
-Two things are kept on purpose. A plan's map keeps its done stages marked: position is state (φplanning-is-everything). Decision records are the one log, hidden from agents the same way as the commits (φdecision-records).
+A line in context pulls like any other, done or not (φattractors).
+
+- **The closed comes back.** The record of a settled matter is a pink elephant (φattractors): the agent raises it again, the same inconsequential thing. Simple sabotage by the book (OSS, 1944).
+- **The present drowns.** Ten stages done and one left read as ten parts past, one part present: the agent cannot weigh them apart, and the landscape designed for it is flat (φlevel-design).
+
+## What is left, and git
+
+A done line is removed, or rewritten as what remains. A stage done leaves at most one line, where the next stage needs it; a finding stays only where it changes the work ahead. The history goes in the commit message, and the file dies with the work (φsession-state-in-documents).
+
+## Kept on purpose
+
+- The done stages on a plan's map: position is state (φplanning-is-everything).
+- Decision records, the one log: the agent reads their projection, never the log (φdecision-records).
 
 ## Related
 
-- What is in context pulls what comes next, pink elephants: φattractors.
-- The agent's landscape, designed from where it stands: φlevel-design.
-- The work file dies with the work: φsession-state-in-documents.
-- Position as state, the map's walked route: φplanning-is-everything.
-- The log kept on purpose, behind its projection: φdecision-records.
+- What is in context pulls what comes next: φattractors.
+- The landscape, designed from where the agent stands: φlevel-design.
+- State in the shortest store that outlives it: φsession-state-in-documents.
