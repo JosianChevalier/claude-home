@@ -36,7 +36,7 @@ A question is studied while that costs less than doing it, getting it wrong incl
 - Dear to undo: it shifts far left, however cheap to code.
 - Cheap to get wrong: JUST DO IT (LaBeouf). What was forgotten, the loop brings back.
 
-The design moves that line. A seam in the right place is an option (Baldwin & Clark): a wrong answer becomes cheap, so behaviour is validated first (φdomain-first-implementation) and the technical decision waits. Before a long study, look for that seam.
+The design moves that line: an option (φoptionality) makes a wrong answer cheap, so behaviour is validated first (φdomain-first-implementation) and the technical decision waits. Before a long study, look for it.
 
 ## Plan: carry the change, never break the system
 
