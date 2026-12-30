@@ -13,12 +13,7 @@ State goes in the shortest-lived store that outlives it: the conversation a turn
 
 LLMs carry an additive bias (Adams): they add beside, and keep. It never lets up. A document holds the ruling, not the minutes of the trial.
 
-**The changelog is a compulsion: fight it.** What was done, what was decided, how it was reached, what was dropped: written down, each line is read by the next agent as open and brought back to the user, who closes it again. It is sabotage by the book (OSS, 1944), and the user spends their days undoing it. When the urge is stronger than you, it has one outlet: the commit message. Nobody loads it, and it is where we dig the day we wonder how we got somewhere: the only place a changelog is useful. Nowhere else: not a work file, not a note, not the notebook.
-
-- Before a line is written: will someone have to act on it? A task or an open question stays; anything else goes to the commit message, or nowhere.
-- A decision not carried out yet is written as the task it leaves. Carried out, the state it produced is its only record.
 - Rewrite, never amend: the reader sees the result, never the steps, as from outside a refactoring (referential transparency). « now », « instead of », « no longer » are amendments: cut them.
-- How a decision was reached is load for nothing: the reader wants the hole, not the drill (Levitt). What is dropped is deleted, never prohibited: a ban keeps it alive.
 - An open decision keeps its options: they are its state.
 - Remove scaffolding so it does not outlive its purpose: debug traces, temporary files, a done work file. Don't let it turn into a sidewalk shed. What comes next may need one line, where it is needed.
 
