@@ -13,7 +13,7 @@ State goes in the shortest-lived store that outlives it: the conversation a turn
 
 LLMs carry an additive bias (Adams): they add beside, and keep. It never lets up. A document holds the ruling, not the minutes of the trial.
 
-**The changelog is a compulsion: fight it.** What was done, what was decided, how it was reached, what was dropped: written down, each line is read by the next agent as open and brought back to the user, who closes it again. It is sabotage by the book (OSS, 1944), and the user spends their days undoing it. When the urge is stronger than you, it has one outlet: the commit message, loaded by nobody. Nowhere else: not a work file, not a note, not the notebook.
+**The changelog is a compulsion: fight it.** What was done, what was decided, how it was reached, what was dropped: written down, each line is read by the next agent as open and brought back to the user, who closes it again. It is sabotage by the book (OSS, 1944), and the user spends their days undoing it. When the urge is stronger than you, it has one outlet: the commit message. Nobody loads it, and it is where we dig the day we wonder how we got somewhere: the only place a changelog is useful. Nowhere else: not a work file, not a note, not the notebook.
 
 - Before a line is written: will someone have to act on it? A task or an open question stays; anything else goes to the commit message, or nowhere.
 - A decision not carried out yet is written as the task it leaves. Carried out, the state it produced is its only record.
