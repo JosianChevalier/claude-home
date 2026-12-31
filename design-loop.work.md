@@ -27,13 +27,13 @@ One idea per session, one file per concept: `development-loop` prescribes, the o
   - Agent, not taken: tests constrain too, from outside and with holes (`continuous-design`); a technical choice made first leaks into the model (contamination, `model-expressions`) and weighs on it (`change-inertia`).
 - [ ] Deferring decisions to the right places, the consequence of the ideas above and the answer to what must be fixed. ← next
   - User: overall the development loop fights an agent bias: the wrong question at the wrong time, everything settled before the information is there.
-  - The position, formulated by the agent and taken by the user: a decision is due when the work in hand depends on its answer, and not before, its last responsible moment (Poppendieck). A question can come at any time, and what is done with it is read off that moment:
+  - User, the position: a decision is due when the work in hand depends on its answer, and not before, its last responsible moment (Poppendieck). A question can come at any time, and what is done with it is read off that moment:
     - the moment has come: asked, then decided or kept waiting by an option;
     - it lies ahead on the path: nothing said, the work brings it back;
     - no moment ahead and it matters: written down, asked if in doubt;
     - no moment ahead and it does not: dropped.
   - The agent takes the settled cases alone; what weighs on the design is asked. The exact heuristics belong to each context and fill in as cases come.
-  - It stands apart from `optionality`, which holds what an option balances. Scouted: no philosophy file holds it; the term stands once, bound to the stages of a plan (`planning-is-everything`).
+  - It stands apart from `optionality`, which holds what an option balances. No philosophy file holds it; the term stands once, in a narrower sense, the stages of a plan left unbuilt (`planning-is-everything`).
   - Apart: the bias toward the complete specification, a file of its own in the series of biases, listed in `sync-repo.work.md`.
   - Open: where the position goes. Then a writing agent drafts it.
 - [ ] The two loops, loosely tied to `mandate`.
