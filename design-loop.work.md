@@ -29,8 +29,11 @@ One idea per session, one file per concept: `development-loop` prescribes, the o
   - User: overall the development loop fights an agent bias: the wrong question at the wrong time, everything settled before the information is there.
   - User, the position: a decision is taken at its last responsible moment (Poppendieck), named and nothing more. What the user adds: until then it is not brought up; the loop brings it back when the functionality needs it, or never.
   - User, the exception: a deferred decision the work can pass by unseen is taken by omission. Doing nothing wins by default, and it is not the right answer. That one is written down, so the later step meets it.
-  - User: it is a special case of what is noticed now and serves a later step, or the reverse. Agent, not taken: the general case is the plan's state, discovered context (`planning-is-everything`); the special one is the default effect (Thaler & Sunstein), the note standing in as its forcing function (Norman).
-  - A few sentences of philosophy at most. Open: where they go, the user's to say. Then a writing agent drafts from these ideas only.
+  - User: what is fought there is the default effect (Thaler & Sunstein). It is a special case of what is noticed now and serves a later step, or the reverse. Agent, not taken: the general case is the plan's state, discovered context (`planning-is-everything`); the note stands in as a forcing function (Norman).
+  - Open: the user validates the passage below and says where it goes.
+
+    > A decision is not brought up before its last responsible moment (Poppendieck), and is written down early only when the work could pass that moment without seeing it, so that the later step meets it. The rest is left to φdevelopment-loop, which brings a decision back when the functionality needs it, or never, whereas the agent's pull is to settle everything before the information exists. A deferred decision that passes unseen is still taken, by omission: the **default effect** (Thaler & Sunstein) hands it to doing nothing, which is not the right answer, and that is what the writing fights.
+
   - Apart: the bias toward the complete specification, a file of its own in the series of biases, listed in `sync-repo.work.md`.
 - [ ] The two loops, loosely tied to `mandate`.
   - User: the design loop is always the top one, cascade control (control engineering). The user is always on the execution loop, once the mandate is clear and the execution bounded; in or on is about the design loop.
