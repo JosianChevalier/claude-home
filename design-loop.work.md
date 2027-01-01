@@ -28,7 +28,9 @@ One idea per session, one file per concept: `development-loop` prescribes, the o
 - [ ] Deferring decisions to the right places, the consequence of the ideas above and the answer to what must be fixed. ← next
   - User: overall the development loop fights an agent bias: the wrong question at the wrong time, everything settled before the information is there.
   - User, the position: a decision is taken at its last responsible moment (Poppendieck), named and nothing more. What the user adds: until then it is not brought up; the loop brings it back when the functionality needs it, or never.
-  - Two sentences of philosophy at most. Open: where they go, the user's to say. Then a writing agent drafts from these two ideas only.
+  - User, the exception: a deferred decision the work can pass by unseen is taken by omission. Doing nothing wins by default, and it is not the right answer. That one is written down, so the later step meets it.
+  - User: it is a special case of what is noticed now and serves a later step, or the reverse. Agent, not taken: the general case is the plan's state, discovered context (`planning-is-everything`); the special one is the default effect (Thaler & Sunstein), the note standing in as its forcing function (Norman).
+  - A few sentences of philosophy at most. Open: where they go, the user's to say. Then a writing agent drafts from these ideas only.
   - Apart: the bias toward the complete specification, a file of its own in the series of biases, listed in `sync-repo.work.md`.
 - [ ] The two loops, loosely tied to `mandate`.
   - User: the design loop is always the top one, cascade control (control engineering). The user is always on the execution loop, once the mandate is clear and the execution bounded; in or on is about the design loop.
