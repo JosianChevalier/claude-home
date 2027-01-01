@@ -35,7 +35,37 @@ One idea per session, one file per concept: `development-loop` prescribes, the o
   - The agent takes the settled cases alone; what weighs on the design is asked. The exact heuristics belong to each context and fill in as cases come.
   - It stands apart from `optionality`, which holds what an option balances. No philosophy file holds it; the term stands once, in a narrower sense, the stages of a plan left unbuilt (`planning-is-everything`).
   - Apart: the bias toward the complete specification, a file of its own in the series of biases, listed in `sync-repo.work.md`.
-  - It goes in a file of its own, `development-loop` pointing to it with one line. A writing agent drafts it; the user validates, and names the file.
+  - It goes in a file of its own, `development-loop` pointing to it with one line. The user names the file and validates the draft below, once what it raises is settled, one question per turn:
+    - Poppendieck's last responsible moment is the point past which an alternative is lost, which can come before the work depends on the answer: the name kept and the wording widened, the gap spelled out, or the name dropped.
+    - `development-loop`, "dear to undo: it shifts far left", can read against "not before": is it the study that shifts, not the decision?
+    - "The question is asked" against "the agent takes the settled cases alone": asked of whom; "settled" and "in doubt" about what.
+    - Big Design Up Front could name the bias; it covers the early settling more than the badly timed question.
+
+    ```markdown
+    ---
+    tags: [planning, workflow]
+    ---
+
+    # Decision timing
+
+    **Thesis.** A question has no timing of its own and can come at any time: what is done with it is read off the moment of the decision it feeds, which is due when the work in hand depends on its answer and not before, its **last responsible moment** (Poppendieck).
+
+    The bias fought is the agent's: the wrong question at the wrong time, everything settled before the information is there.
+
+    - The moment has come: the question is asked, then the decision is taken, or kept waiting by an option (φoptionality).
+    - The moment lies ahead on the path: nothing is said, the work brings the question back.
+    - No such moment lies ahead and the question does not matter: it is dropped.
+    - No such moment lies ahead and the question matters: it is written down, and asked if in doubt.
+
+    The agent takes the settled cases alone; what weighs on the design is asked.
+
+    This stays abstract: the exact heuristics and boundary conditions belong to each context, and fill in as cases come.
+
+    ## Related
+
+    - Whether a question is worth studying, by its cost: φdevelopment-loop.
+    - What an option balances: φoptionality.
+    ```
   - Agent, not taken: the four cases read as doctrine more than philosophy.
 - [ ] The two loops, loosely tied to `mandate`.
   - User: the design loop is always the top one, cascade control (control engineering). The user is always on the execution loop, once the mandate is clear and the execution bounded; in or on is about the design loop.
