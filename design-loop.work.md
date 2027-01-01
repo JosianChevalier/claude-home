@@ -35,7 +35,8 @@ One idea per session, one file per concept: `development-loop` prescribes, the o
   - The agent takes the settled cases alone; what weighs on the design is asked. The exact heuristics belong to each context and fill in as cases come.
   - It stands apart from `optionality`, which holds what an option balances. No philosophy file holds it; the term stands once, in a narrower sense, the stages of a plan left unbuilt (`planning-is-everything`).
   - Apart: the bias toward the complete specification, a file of its own in the series of biases, listed in `sync-repo.work.md`.
-  - Open: where the position goes. Then a writing agent drafts it.
+  - It goes in a file of its own, `development-loop` pointing to it with one line. A writing agent drafts it; the user validates, and names the file.
+  - Agent, not taken: the four cases read as doctrine more than philosophy.
 - [ ] The two loops, loosely tied to `mandate`.
   - User: the design loop is always the top one, cascade control (control engineering). The user is always on the execution loop, once the mandate is clear and the execution bounded; in or on is about the design loop.
   - User: the loops are fractal, like making the change easy and making the easy change; their relative size depends on the limit of the mandate we can give. A clear mandate is enough to enter execution.
